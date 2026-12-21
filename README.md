@@ -10,6 +10,10 @@ An independent research and development project focused on local LLM inference o
 
 ## Downloads and Gate34 source
 
+**[Download Gate34 for Windows x64 (SM86)](https://github.com/Alexander-Widmer/Bonsai-Inference-Lab-Public/releases/download/v0.1.0-gate34-win-sm86/Gate34-Windows-x64-SM86.zip)** · [Release notes](https://github.com/Alexander-Widmer/Bonsai-Inference-Lab-Public/releases/tag/v0.1.0-gate34-win-sm86) · [SHA-256](https://github.com/Alexander-Widmer/Bonsai-Inference-Lab-Public/releases/download/v0.1.0-gate34-win-sm86/SHA256SUMS.txt)
+
+Experimental build for the RTX 3060 Ti. Install a compatible NVIDIA driver, CUDA 13.x with cuBLAS and the Visual C++ v14 x64 Redistributable. Extract the entire ZIP and follow README.txt. The basic text example uses the third model below.
+
 For the MTP setup, download the first file. Add the BF16 projector for image inputs. Choose the third file instead of the first for standard text inference.
 
 | Component | Official Prism ML download | Size |
