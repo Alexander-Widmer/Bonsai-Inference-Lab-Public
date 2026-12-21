@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="495" viewBox="0 0 1120 495" role="img"><title>Where the request time went</title><g font-family="DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="1120.00" height="495" rx="22" fill="#0a1722"/>
+<text x="42" y="44" font-size="17" fill="#68edb4" font-weight="700" text-anchor="start">V43   /   200 W CAP    •    1,024 GENERATED TOKENS    •    MEAN OF SIX RUNS</text>
+<text x="42" y="99" font-size="36" fill="#f6fbff" font-weight="700" text-anchor="start">Where the request time went</text>
+<rect x="43" y="132" width="18.00" height="18" rx="5" fill="#56baff"/>
+<text x="72" y="149" font-size="21" fill="#f6fbff" font-weight="400" text-anchor="start">Prompt processing</text>
+<rect x="365" y="132" width="18.00" height="18" rx="5" fill="#68edb4"/>
+<text x="394" y="149" font-size="21" fill="#f6fbff" font-weight="400" text-anchor="start">Decoding</text>
+<text x="1076" y="149" font-size="18" fill="#b2c6d6" font-weight="400" text-anchor="end">Seconds  /  lower is better</text>
+<text x="43" y="215" font-size="19" fill="#f6fbff" font-weight="700" text-anchor="start">A    PrismML defaults</text>
+<rect x="267" y="184" width="96.90" height="46" rx="2" fill="#56baff"/>
+<text x="315.449061375" y="214" font-size="17" fill="#0a1722" font-weight="700" text-anchor="middle">6.78</text>
+<rect x="363.9" y="184" width="609.55" height="46" rx="2" fill="#68edb4"/>
+<text x="668.6751786666666" y="214" font-size="17" fill="#0a1722" font-weight="700" text-anchor="middle">42.63</text>
+<text x="988.4522345833334" y="215" font-size="21" fill="#f6fbff" font-weight="700" text-anchor="start">49.50 s</text>
+<text x="43" y="295" font-size="19" fill="#f6fbff" font-weight="700" text-anchor="start">B    PrismML tuned</text>
+<rect x="267" y="264" width="64.38" height="46" rx="2" fill="#56baff"/>
+<text x="299.1921457" y="294" font-size="17" fill="#0a1722" font-weight="700" text-anchor="middle">4.50</text>
+<rect x="331.38" y="264" width="157.81" height="46" rx="2" fill="#68edb4"/>
+<text x="410.2913565416667" y="294" font-size="17" fill="#0a1722" font-weight="700" text-anchor="middle">11.04</text>
+<text x="504.1984216833333" y="295" font-size="21" fill="#f6fbff" font-weight="700" text-anchor="start">15.63 s</text>
+<text x="43" y="375" font-size="19" fill="#f6fbff" font-weight="700" text-anchor="start">C    Gate34 tuned</text>
+<rect x="267" y="344" width="65.30" height="46" rx="2" fill="#56baff"/>
+<text x="299.65161185" y="374" font-size="17" fill="#0a1722" font-weight="700" text-anchor="middle">4.57</text>
+<rect x="332.3" y="344" width="147.54" height="46" rx="2" fill="#68edb4"/>
+<text x="406.0756486166667" y="374" font-size="17" fill="#0a1722" font-weight="700" text-anchor="middle">10.32</text>
+<text x="494.8480735333334" y="375" font-size="21" fill="#f6fbff" font-weight="700" text-anchor="start">14.98 s</text>
+<text x="43" y="433" font-size="20" fill="#b2c6d6" font-weight="400" text-anchor="start">Bars show server timings. Totals include request overhead and exclude warmup.</text>
+<text x="43" y="468" font-size="20" fill="#68edb4" font-weight="700" text-anchor="start">Tuning the official binary alone cut mean decode time from 42.63 s to 11.04 s.</text>
+</g></svg>

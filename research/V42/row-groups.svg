@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="534" viewBox="0 0 1120 534" role="img"><title>Same eight rows, smaller groups</title><g font-family="DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="1120.00" height="534" rx="22" fill="#0a1722"/>
+<text x="42" y="44" font-size="17" fill="#68edb4" font-weight="700" text-anchor="start">V42   /   SM86    •    FUSED GATE AND UP PROJECTIONS    •    FOUR OUTPUT COLUMNS</text>
+<text x="42" y="99" font-size="36" fill="#f6fbff" font-weight="700" text-anchor="start">Same eight rows, smaller groups</text>
+<rect x="42" y="132" width="501.00" height="313" rx="14" fill="#142839"/>
+<text x="66" y="176" font-size="25" fill="#56baff" font-weight="700" text-anchor="start">Parent</text>
+<rect x="63" y="197" width="166.00" height="106" rx="4" fill="#56baff"/>
+<rect x="67" y="200" width="37.00" height="19" rx="2" fill="#142839"/>
+<rect x="107" y="200" width="37.00" height="19" rx="2" fill="#142839"/>
+<rect x="147" y="200" width="37.00" height="19" rx="2" fill="#142839"/>
+<rect x="187" y="200" width="37.00" height="19" rx="2" fill="#142839"/>
+<rect x="67" y="227" width="37.00" height="19" rx="2" fill="#142839"/>
+<rect x="107" y="227" width="37.00" height="19" rx="2" fill="#142839"/>
+<rect x="147" y="227" width="37.00" height="19" rx="2" fill="#142839"/>
+<rect x="187" y="227" width="37.00" height="19" rx="2" fill="#142839"/>
+<rect x="67" y="254" width="37.00" height="19" rx="2" fill="#142839"/>
+<rect x="107" y="254" width="37.00" height="19" rx="2" fill="#142839"/>
+<rect x="147" y="254" width="37.00" height="19" rx="2" fill="#142839"/>
+<rect x="187" y="254" width="37.00" height="19" rx="2" fill="#142839"/>
+<rect x="67" y="281" width="37.00" height="19" rx="2" fill="#142839"/>
+<rect x="107" y="281" width="37.00" height="19" rx="2" fill="#142839"/>
+<rect x="147" y="281" width="37.00" height="19" rx="2" fill="#142839"/>
+<rect x="187" y="281" width="37.00" height="19" rx="2" fill="#142839"/>
+<rect x="63" y="305" width="166.00" height="106" rx="4" fill="#56baff"/>
+<rect x="67" y="308" width="37.00" height="19" rx="2" fill="#142839"/>
+<rect x="107" y="308" width="37.00" height="19" rx="2" fill="#142839"/>
+<rect x="147" y="308" width="37.00" height="19" rx="2" fill="#142839"/>
+<rect x="187" y="308" width="37.00" height="19" rx="2" fill="#142839"/>
+<rect x="67" y="335" width="37.00" height="19" rx="2" fill="#142839"/>
+<rect x="107" y="335" width="37.00" height="19" rx="2" fill="#142839"/>
+<rect x="147" y="335" width="37.00" height="19" rx="2" fill="#142839"/>
+<rect x="187" y="335" width="37.00" height="19" rx="2" fill="#142839"/>
+<rect x="67" y="362" width="37.00" height="19" rx="2" fill="#142839"/>
+<rect x="107" y="362" width="37.00" height="19" rx="2" fill="#142839"/>
+<rect x="147" y="362" width="37.00" height="19" rx="2" fill="#142839"/>
+<rect x="187" y="362" width="37.00" height="19" rx="2" fill="#142839"/>
+<rect x="67" y="389" width="37.00" height="19" rx="2" fill="#142839"/>
+<rect x="107" y="389" width="37.00" height="19" rx="2" fill="#142839"/>
+<rect x="147" y="389" width="37.00" height="19" rx="2" fill="#142839"/>
+<rect x="187" y="389" width="37.00" height="19" rx="2" fill="#142839"/>
+<text x="254" y="232" font-size="21" fill="#f6fbff" font-weight="700" text-anchor="start">2 groups × 4 rows</text>
+<text x="254" y="278" font-size="18" fill="#b2c6d6" font-weight="400" text-anchor="start">Temporary array</text>
+<text x="254" y="311" font-size="22" fill="#56baff" font-weight="700" text-anchor="start">float dots[4][4]</text>
+<text x="254" y="366" font-size="20" fill="#f6fbff" font-weight="400" text-anchor="start">16 floats  ·  64 bytes</text>
+<rect x="574" y="132" width="501.00" height="313" rx="14" fill="#142839"/>
+<text x="598" y="176" font-size="25" fill="#68edb4" font-weight="700" text-anchor="start">Gate34</text>
+<rect x="595" y="197" width="166.00" height="52" rx="4" fill="#68edb4"/>
+<rect x="599" y="200" width="37.00" height="19" rx="2" fill="#142839"/>
+<rect x="639" y="200" width="37.00" height="19" rx="2" fill="#142839"/>
+<rect x="679" y="200" width="37.00" height="19" rx="2" fill="#142839"/>
+<rect x="719" y="200" width="37.00" height="19" rx="2" fill="#142839"/>
+<rect x="599" y="227" width="37.00" height="19" rx="2" fill="#142839"/>
+<rect x="639" y="227" width="37.00" height="19" rx="2" fill="#142839"/>
+<rect x="679" y="227" width="37.00" height="19" rx="2" fill="#142839"/>
+<rect x="719" y="227" width="37.00" height="19" rx="2" fill="#142839"/>
+<rect x="595" y="251" width="166.00" height="52" rx="4" fill="#68edb4"/>
+<rect x="599" y="254" width="37.00" height="19" rx="2" fill="#142839"/>
+<rect x="639" y="254" width="37.00" height="19" rx="2" fill="#142839"/>
+<rect x="679" y="254" width="37.00" height="19" rx="2" fill="#142839"/>
+<rect x="719" y="254" width="37.00" height="19" rx="2" fill="#142839"/>
+<rect x="599" y="281" width="37.00" height="19" rx="2" fill="#142839"/>
+<rect x="639" y="281" width="37.00" height="19" rx="2" fill="#142839"/>
+<rect x="679" y="281" width="37.00" height="19" rx="2" fill="#142839"/>
+<rect x="719" y="281" width="37.00" height="19" rx="2" fill="#142839"/>
+<rect x="595" y="305" width="166.00" height="52" rx="4" fill="#68edb4"/>
+<rect x="599" y="308" width="37.00" height="19" rx="2" fill="#142839"/>
+<rect x="639" y="308" width="37.00" height="19" rx="2" fill="#142839"/>
+<rect x="679" y="308" width="37.00" height="19" rx="2" fill="#142839"/>
+<rect x="719" y="308" width="37.00" height="19" rx="2" fill="#142839"/>
+<rect x="599" y="335" width="37.00" height="19" rx="2" fill="#142839"/>
+<rect x="639" y="335" width="37.00" height="19" rx="2" fill="#142839"/>
+<rect x="679" y="335" width="37.00" height="19" rx="2" fill="#142839"/>
+<rect x="719" y="335" width="37.00" height="19" rx="2" fill="#142839"/>
+<rect x="595" y="359" width="166.00" height="52" rx="4" fill="#68edb4"/>
+<rect x="599" y="362" width="37.00" height="19" rx="2" fill="#142839"/>
+<rect x="639" y="362" width="37.00" height="19" rx="2" fill="#142839"/>
+<rect x="679" y="362" width="37.00" height="19" rx="2" fill="#142839"/>
+<rect x="719" y="362" width="37.00" height="19" rx="2" fill="#142839"/>
+<rect x="599" y="389" width="37.00" height="19" rx="2" fill="#142839"/>
+<rect x="639" y="389" width="37.00" height="19" rx="2" fill="#142839"/>
+<rect x="679" y="389" width="37.00" height="19" rx="2" fill="#142839"/>
+<rect x="719" y="389" width="37.00" height="19" rx="2" fill="#142839"/>
+<text x="786" y="232" font-size="21" fill="#f6fbff" font-weight="700" text-anchor="start">4 groups × 2 rows</text>
+<text x="786" y="278" font-size="18" fill="#b2c6d6" font-weight="400" text-anchor="start">Temporary array</text>
+<text x="786" y="311" font-size="22" fill="#68edb4" font-weight="700" text-anchor="start">float dots[4][2]</text>
+<text x="786" y="366" font-size="20" fill="#f6fbff" font-weight="400" text-anchor="start">8 floats  ·  32 bytes</text>
+<text x="42" y="485" font-size="19" fill="#b2c6d6" font-weight="400" text-anchor="start">Illustration of row grouping only. Other dimensions are held constant.</text>
+<text x="42" y="514" font-size="19" fill="#b2c6d6" font-weight="400" text-anchor="start">Array sizes describe source code. Actual register use depends on the compiler.</text>
+</g></svg>

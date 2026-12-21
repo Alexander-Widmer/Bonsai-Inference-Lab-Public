@@ -19,3 +19,26 @@ Windows x64, GeForce RTX 3060 Ti 8 GB, driver 621.24, CUDA 13.5.37. Ternary Bons
 - [Verification and replay instructions](../Replay.md)
 
 Match GPU rows to requests by cap and Sequence. Each trace retains relative seconds and drops the absolute clock timestamp. Output text and private logs are excluded.
+
+## From the selector to the GPU
+
+1. [Select the tile](https://github.com/Alexander-Widmer/llama.cpp/blob/e2888392b4bacba381fca9846a67fe56316062fd/ggml/src/ggml-cuda/mmvq-ptq1_0.cuh#L291-L313). The additional branch requires a gate pointer, compute capability 8.6 (`cc == 860`), three or four destination columns and the four-row default. The SM61 two-column rule and the SM86 single-column rule remain separate.
+2. [Check shared memory](https://github.com/Alexander-Widmer/llama.cpp/blob/e2888392b4bacba381fca9846a67fe56316062fd/ggml/src/ggml-cuda/mmvq.cu#L1968-L1979). The existing eligibility check calls the same selector with the gate enabled. It tests the resulting shared-memory requirement against the device limit.
+3. [Launch the specialization](https://github.com/Alexander-Widmer/llama.cpp/blob/e2888392b4bacba381fca9846a67fe56316062fd/ggml/src/ggml-cuda/mmvq-ptq1_0.cuh#L598-L644). Cases 3 and 4 select the compiled `<3, 2>` or `<4, 2>` variant when the selector returns two. Otherwise the default template remains in use.
+4. [Compute the partial sums](https://github.com/Alexander-Widmer/llama.cpp/blob/e2888392b4bacba381fca9846a67fe56316062fd/ggml/src/ggml-cuda/mmvq-ptq1_0.cuh#L341-L397). The kernel uses `float dots[ncols][ROWS]` for the up calculation, stores the result, then reuses the array for the gate calculation. The partial sums are stored separately.
+
+![Four-column example of the row grouping](row-groups.svg)
+
+[Source diff](https://github.com/Alexander-Widmer/llama.cpp/commit/e2888392b4bacba381fca9846a67fe56316062fd) · [Test arguments](configuration.json) · [All measured requests](results.csv)
+
+Holding other dimensions fixed, 1,024 rows form 256 groups of four or 512 groups of two. At three columns, the array goes from 48 to 24 bytes. At four it goes from 64 to 32 bytes. These are source-level sizes. The kernel also chooses rows per thread block and iterates over weight blocks. The simplified group count does not predict the number of GPU threads, blocks or physical registers.
+
+## Reading the measurements
+
+![All 30 within-pair changes in decode throughput](pairs.svg)
+
+[Pair data](results.csv) · [100 W trace](gpu-100W.csv) · [150 W trace](gpu-150W.csv) · [200 W trace](gpu-200W.csv) · [GPU summary](telemetry.md)
+
+The 100 W first pair and 150 W eighth pair were slower with Gate34. At 200 W all ten improved, from +2.06% to +4.37%. These end-to-end changes include other model operations. Measuring register pressure, achieved occupancy, memory stalls and kernel dispatch frequency would require additional profiling.
+
+On 21 December 2026, GPU samples covered approximately 20:27–20:44, 21:12–21:25 and 21:40–21:53 in workstation time, respectively. At 200 W, the software thermal slowdown flag appeared in three reference samples and two Gate34 samples. The software power-cap flag appeared simultaneously in each of those samples. The traces establish neither sustained throttling nor its cause.

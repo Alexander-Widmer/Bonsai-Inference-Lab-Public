@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="641" viewBox="0 0 1120 641" role="img"><title>What the GPU actually drew</title><g font-family="DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="1120.00" height="641" rx="22" fill="#0a1722"/>
+<text x="42" y="44" font-size="17" fill="#68edb4" font-weight="700" text-anchor="start">V43   /   RTX 3060 Ti    •    IN-REQUEST TELEMETRY    •    500 ms SAMPLING</text>
+<text x="42" y="99" font-size="36" fill="#f6fbff" font-weight="700" text-anchor="start">What the GPU actually drew</text>
+<text x="41" y="150" font-size="18" fill="#b2c6d6" font-weight="700" text-anchor="start">Cap</text>
+<text x="150" y="150" font-size="18" fill="#b2c6d6" font-weight="700" text-anchor="start">Profile</text>
+<text x="384" y="150" font-size="18" fill="#b2c6d6" font-weight="700" text-anchor="start">GPU power</text>
+<text x="771" y="150" font-size="18" fill="#b2c6d6" font-weight="700" text-anchor="start">Core</text>
+<text x="929" y="150" font-size="18" fill="#b2c6d6" font-weight="700" text-anchor="start">Temperature</text>
+<text x="150" y="190" font-size="19" fill="#b2c6d6" font-weight="700" text-anchor="start">PrismML defaults</text>
+<rect x="384" y="171" width="250.00" height="22" rx="5" fill="#233747"/>
+<rect x="384" y="171" width="85.97" height="22" rx="5" fill="#b2c6d6"/>
+<text x="735" y="190" font-size="19" fill="#f6fbff" font-weight="400" text-anchor="end">68.8 W</text>
+<text x="875" y="190" font-size="18" fill="#f6fbff" font-weight="400" text-anchor="end">808 MHz</text>
+<text x="1045" y="190" font-size="19" fill="#f6fbff" font-weight="400" text-anchor="end">48.5 °C</text>
+<text x="41" y="230" font-size="20" fill="#f6fbff" font-weight="700" text-anchor="start">100 W</text>
+<text x="150" y="230" font-size="19" fill="#56baff" font-weight="700" text-anchor="start">PrismML tuned</text>
+<rect x="384" y="211" width="250.00" height="22" rx="5" fill="#233747"/>
+<rect x="384" y="211" width="120.78" height="22" rx="5" fill="#56baff"/>
+<text x="735" y="230" font-size="19" fill="#f6fbff" font-weight="400" text-anchor="end">96.6 W</text>
+<text x="875" y="230" font-size="18" fill="#f6fbff" font-weight="400" text-anchor="end">971 MHz</text>
+<text x="1045" y="230" font-size="19" fill="#f6fbff" font-weight="400" text-anchor="end">51.9 °C</text>
+<text x="150" y="270" font-size="19" fill="#68edb4" font-weight="700" text-anchor="start">Gate34 tuned</text>
+<rect x="384" y="251" width="250.00" height="22" rx="5" fill="#233747"/>
+<rect x="384" y="251" width="120.68" height="22" rx="5" fill="#68edb4"/>
+<text x="735" y="270" font-size="19" fill="#f6fbff" font-weight="400" text-anchor="end">96.5 W</text>
+<text x="875" y="270" font-size="18" fill="#f6fbff" font-weight="400" text-anchor="end">1,010 MHz</text>
+<text x="1045" y="270" font-size="19" fill="#f6fbff" font-weight="400" text-anchor="end">52.0 °C</text>
+<text x="150" y="329" font-size="19" fill="#b2c6d6" font-weight="700" text-anchor="start">PrismML defaults</text>
+<rect x="384" y="310" width="250.00" height="22" rx="5" fill="#233747"/>
+<rect x="384" y="310" width="85.96" height="22" rx="5" fill="#b2c6d6"/>
+<text x="735" y="329" font-size="19" fill="#f6fbff" font-weight="400" text-anchor="end">68.8 W</text>
+<text x="875" y="329" font-size="18" fill="#f6fbff" font-weight="400" text-anchor="end">806 MHz</text>
+<text x="1045" y="329" font-size="19" fill="#f6fbff" font-weight="400" text-anchor="end">48.3 °C</text>
+<text x="41" y="369" font-size="20" fill="#f6fbff" font-weight="700" text-anchor="start">150 W</text>
+<text x="150" y="369" font-size="19" fill="#56baff" font-weight="700" text-anchor="start">PrismML tuned</text>
+<rect x="384" y="350" width="250.00" height="22" rx="5" fill="#233747"/>
+<rect x="384" y="350" width="171.72" height="22" rx="5" fill="#56baff"/>
+<text x="735" y="369" font-size="19" fill="#f6fbff" font-weight="400" text-anchor="end">137.4 W</text>
+<text x="875" y="369" font-size="18" fill="#f6fbff" font-weight="400" text-anchor="end">1,572 MHz</text>
+<text x="1045" y="369" font-size="19" fill="#f6fbff" font-weight="400" text-anchor="end">55.5 °C</text>
+<text x="150" y="409" font-size="19" fill="#68edb4" font-weight="700" text-anchor="start">Gate34 tuned</text>
+<rect x="384" y="390" width="250.00" height="22" rx="5" fill="#233747"/>
+<rect x="384" y="390" width="174.21" height="22" rx="5" fill="#68edb4"/>
+<text x="735" y="409" font-size="19" fill="#f6fbff" font-weight="400" text-anchor="end">139.4 W</text>
+<text x="875" y="409" font-size="18" fill="#f6fbff" font-weight="400" text-anchor="end">1,603 MHz</text>
+<text x="1045" y="409" font-size="19" fill="#f6fbff" font-weight="400" text-anchor="end">55.4 °C</text>
+<text x="150" y="468" font-size="19" fill="#b2c6d6" font-weight="700" text-anchor="start">PrismML defaults</text>
+<rect x="384" y="449" width="250.00" height="22" rx="5" fill="#233747"/>
+<rect x="384" y="449" width="85.32" height="22" rx="5" fill="#b2c6d6"/>
+<text x="735" y="468" font-size="19" fill="#f6fbff" font-weight="400" text-anchor="end">68.3 W</text>
+<text x="875" y="468" font-size="18" fill="#f6fbff" font-weight="400" text-anchor="end">806 MHz</text>
+<text x="1045" y="468" font-size="19" fill="#f6fbff" font-weight="400" text-anchor="end">47.1 °C</text>
+<text x="41" y="508" font-size="20" fill="#f6fbff" font-weight="700" text-anchor="start">200 W</text>
+<text x="150" y="508" font-size="19" fill="#56baff" font-weight="700" text-anchor="start">PrismML tuned</text>
+<rect x="384" y="489" width="250.00" height="22" rx="5" fill="#233747"/>
+<rect x="384" y="489" width="183.19" height="22" rx="5" fill="#56baff"/>
+<text x="735" y="508" font-size="19" fill="#f6fbff" font-weight="400" text-anchor="end">146.6 W</text>
+<text x="875" y="508" font-size="18" fill="#f6fbff" font-weight="400" text-anchor="end">1,592 MHz</text>
+<text x="1045" y="508" font-size="19" fill="#f6fbff" font-weight="400" text-anchor="end">55.4 °C</text>
+<text x="150" y="548" font-size="19" fill="#68edb4" font-weight="700" text-anchor="start">Gate34 tuned</text>
+<rect x="384" y="529" width="250.00" height="22" rx="5" fill="#233747"/>
+<rect x="384" y="529" width="185.78" height="22" rx="5" fill="#68edb4"/>
+<text x="735" y="548" font-size="19" fill="#f6fbff" font-weight="400" text-anchor="end">148.6 W</text>
+<text x="875" y="548" font-size="18" fill="#f6fbff" font-weight="400" text-anchor="end">1,627 MHz</text>
+<text x="1045" y="548" font-size="19" fill="#f6fbff" font-weight="400" text-anchor="end">55.2 °C</text>
+<text x="41" y="606" font-size="18" fill="#b2c6d6" font-weight="400" text-anchor="start">Each bar averages six requests. The scale runs from 0 to 200 W. Caps were set manually.</text>
+</g></svg>

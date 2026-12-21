@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="469" viewBox="0 0 1120 469" role="img"><title>Gate34 vs parent, pair by pair</title><g font-family="DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="1120.00" height="469" rx="22" fill="#0a1722"/>
+<text x="42" y="44" font-size="17" fill="#68edb4" font-weight="700" text-anchor="start">V42   /   DECODE RATE CHANGE    •    2,048 GENERATED TOKENS    •    ALL 30 PAIRS</text>
+<text x="42" y="99" font-size="36" fill="#f6fbff" font-weight="700" text-anchor="start">Gate34 vs parent, pair by pair</text>
+<text x="43" y="155" font-size="19" fill="#b2c6d6" font-weight="400" text-anchor="start">Pair</text>
+<text x="179" y="155" font-size="19" fill="#b2c6d6" font-weight="400" text-anchor="middle">1</text>
+<text x="272" y="155" font-size="19" fill="#b2c6d6" font-weight="400" text-anchor="middle">2</text>
+<text x="365" y="155" font-size="19" fill="#b2c6d6" font-weight="400" text-anchor="middle">3</text>
+<text x="458" y="155" font-size="19" fill="#b2c6d6" font-weight="400" text-anchor="middle">4</text>
+<text x="551" y="155" font-size="19" fill="#b2c6d6" font-weight="400" text-anchor="middle">5</text>
+<text x="644" y="155" font-size="19" fill="#b2c6d6" font-weight="400" text-anchor="middle">6</text>
+<text x="737" y="155" font-size="19" fill="#b2c6d6" font-weight="400" text-anchor="middle">7</text>
+<text x="830" y="155" font-size="19" fill="#b2c6d6" font-weight="400" text-anchor="middle">8</text>
+<text x="923" y="155" font-size="19" fill="#b2c6d6" font-weight="400" text-anchor="middle">9</text>
+<text x="1016" y="155" font-size="19" fill="#b2c6d6" font-weight="400" text-anchor="middle">10</text>
+<text x="43" y="210" font-size="21" fill="#f6fbff" font-weight="700" text-anchor="start">100 W</text>
+<rect x="135" y="176" width="88.00" height="54" rx="7" fill="#ffb794"/>
+<text x="179" y="210" font-size="17" fill="#0a1722" font-weight="700" text-anchor="middle">-1.46%</text>
+<rect x="228" y="176" width="88.00" height="54" rx="7" fill="#68edb4"/>
+<text x="272" y="210" font-size="17" fill="#0a1722" font-weight="700" text-anchor="middle">+4.30%</text>
+<rect x="321" y="176" width="88.00" height="54" rx="7" fill="#68edb4"/>
+<text x="365" y="210" font-size="17" fill="#0a1722" font-weight="700" text-anchor="middle">+3.00%</text>
+<rect x="414" y="176" width="88.00" height="54" rx="7" fill="#68edb4"/>
+<text x="458" y="210" font-size="17" fill="#0a1722" font-weight="700" text-anchor="middle">+3.15%</text>
+<rect x="507" y="176" width="88.00" height="54" rx="7" fill="#68edb4"/>
+<text x="551" y="210" font-size="17" fill="#0a1722" font-weight="700" text-anchor="middle">+3.40%</text>
+<rect x="600" y="176" width="88.00" height="54" rx="7" fill="#68edb4"/>
+<text x="644" y="210" font-size="17" fill="#0a1722" font-weight="700" text-anchor="middle">+3.18%</text>
+<rect x="693" y="176" width="88.00" height="54" rx="7" fill="#68edb4"/>
+<text x="737" y="210" font-size="17" fill="#0a1722" font-weight="700" text-anchor="middle">+3.02%</text>
+<rect x="786" y="176" width="88.00" height="54" rx="7" fill="#a7d9e9"/>
+<text x="830" y="210" font-size="17" fill="#0a1722" font-weight="700" text-anchor="middle">+2.95%</text>
+<rect x="879" y="176" width="88.00" height="54" rx="7" fill="#a7d9e9"/>
+<text x="923" y="210" font-size="17" fill="#0a1722" font-weight="700" text-anchor="middle">+2.88%</text>
+<rect x="972" y="176" width="88.00" height="54" rx="7" fill="#68edb4"/>
+<text x="1016" y="210" font-size="17" fill="#0a1722" font-weight="700" text-anchor="middle">+3.10%</text>
+<text x="43" y="275" font-size="21" fill="#f6fbff" font-weight="700" text-anchor="start">150 W</text>
+<rect x="135" y="241" width="88.00" height="54" rx="7" fill="#68edb4"/>
+<text x="179" y="275" font-size="17" fill="#0a1722" font-weight="700" text-anchor="middle">+3.05%</text>
+<rect x="228" y="241" width="88.00" height="54" rx="7" fill="#68edb4"/>
+<text x="272" y="275" font-size="17" fill="#0a1722" font-weight="700" text-anchor="middle">+3.33%</text>
+<rect x="321" y="241" width="88.00" height="54" rx="7" fill="#a7d9e9"/>
+<text x="365" y="275" font-size="17" fill="#0a1722" font-weight="700" text-anchor="middle">+2.82%</text>
+<rect x="414" y="241" width="88.00" height="54" rx="7" fill="#68edb4"/>
+<text x="458" y="275" font-size="17" fill="#0a1722" font-weight="700" text-anchor="middle">+3.04%</text>
+<rect x="507" y="241" width="88.00" height="54" rx="7" fill="#68edb4"/>
+<text x="551" y="275" font-size="17" fill="#0a1722" font-weight="700" text-anchor="middle">+7.80%</text>
+<rect x="600" y="241" width="88.00" height="54" rx="7" fill="#68edb4"/>
+<text x="644" y="275" font-size="17" fill="#0a1722" font-weight="700" text-anchor="middle">+4.07%</text>
+<rect x="693" y="241" width="88.00" height="54" rx="7" fill="#a7d9e9"/>
+<text x="737" y="275" font-size="17" fill="#0a1722" font-weight="700" text-anchor="middle">+0.99%</text>
+<rect x="786" y="241" width="88.00" height="54" rx="7" fill="#ffb794"/>
+<text x="830" y="275" font-size="17" fill="#0a1722" font-weight="700" text-anchor="middle">-4.32%</text>
+<rect x="879" y="241" width="88.00" height="54" rx="7" fill="#68edb4"/>
+<text x="923" y="275" font-size="17" fill="#0a1722" font-weight="700" text-anchor="middle">+3.51%</text>
+<rect x="972" y="241" width="88.00" height="54" rx="7" fill="#68edb4"/>
+<text x="1016" y="275" font-size="17" fill="#0a1722" font-weight="700" text-anchor="middle">+3.44%</text>
+<text x="43" y="340" font-size="21" fill="#f6fbff" font-weight="700" text-anchor="start">200 W</text>
+<rect x="135" y="306" width="88.00" height="54" rx="7" fill="#a7d9e9"/>
+<text x="179" y="340" font-size="17" fill="#0a1722" font-weight="700" text-anchor="middle">+2.54%</text>
+<rect x="228" y="306" width="88.00" height="54" rx="7" fill="#68edb4"/>
+<text x="272" y="340" font-size="17" fill="#0a1722" font-weight="700" text-anchor="middle">+3.70%</text>
+<rect x="321" y="306" width="88.00" height="54" rx="7" fill="#68edb4"/>
+<text x="365" y="340" font-size="17" fill="#0a1722" font-weight="700" text-anchor="middle">+3.42%</text>
+<rect x="414" y="306" width="88.00" height="54" rx="7" fill="#a7d9e9"/>
+<text x="458" y="340" font-size="17" fill="#0a1722" font-weight="700" text-anchor="middle">+2.20%</text>
+<rect x="507" y="306" width="88.00" height="54" rx="7" fill="#a7d9e9"/>
+<text x="551" y="340" font-size="17" fill="#0a1722" font-weight="700" text-anchor="middle">+2.06%</text>
+<rect x="600" y="306" width="88.00" height="54" rx="7" fill="#68edb4"/>
+<text x="644" y="340" font-size="17" fill="#0a1722" font-weight="700" text-anchor="middle">+3.50%</text>
+<rect x="693" y="306" width="88.00" height="54" rx="7" fill="#68edb4"/>
+<text x="737" y="340" font-size="17" fill="#0a1722" font-weight="700" text-anchor="middle">+4.37%</text>
+<rect x="786" y="306" width="88.00" height="54" rx="7" fill="#68edb4"/>
+<text x="830" y="340" font-size="17" fill="#0a1722" font-weight="700" text-anchor="middle">+3.54%</text>
+<rect x="879" y="306" width="88.00" height="54" rx="7" fill="#68edb4"/>
+<text x="923" y="340" font-size="17" fill="#0a1722" font-weight="700" text-anchor="middle">+3.18%</text>
+<rect x="972" y="306" width="88.00" height="54" rx="7" fill="#68edb4"/>
+<text x="1016" y="340" font-size="17" fill="#0a1722" font-weight="700" text-anchor="middle">+3.37%</text>
+<text x="43" y="405" font-size="21" fill="#f6fbff" font-weight="700" text-anchor="start">Gate34 was faster in 28 pairs. Output hashes matched in all 30.</text>
+<text x="43" y="440" font-size="17" fill="#b2c6d6" font-weight="400" text-anchor="start">Odd pairs ran the parent first. Even pairs ran Gate34 first. Each comparison uses its own parent rate.</text>
+</g></svg>

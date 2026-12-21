@@ -6,21 +6,87 @@ An independent research and development project focused on local LLM inference o
 
 **[Bo quick start](#bo-quick-start)** · [Windows runtime and models](#downloads-and-gate34-source) · [WSL2 build](docs/Gate34-WSL.md) · [CUDA architecture](#architecture)
 
-## Gate34 CUDA comparison · V42
+## Performance highlights
 
-On one RTX 3060 Ti, the [SM86 change at e288839](https://github.com/Alexander-Widmer/llama.cpp/commit/e2888392b4bacba381fca9846a67fe56316062fd) improved mean paired decode throughput by **2.75% at 100 W, 2.77% at 150 W and 3.19% at 200 W**. Gate34 was faster in 28 of 30 pairs. Output hashes matched within all pairs. Only the CUDA DLL differed between the two runtime inventories.
+On **21 December 2026**, we tested Ternary Bonsai 2.5 27B PTQ1_0 MTP on a Windows PC with an **RTX 3060 Ti, 8 GB VRAM**. At a 200 W power limit, a 1,024-token response took **49.50 seconds** with the official server defaults and **14.98 seconds** with our tuned Gate34 build. The official binary with our settings already finished in **15.63 seconds**.
 
-[V42 measurements and GPU logs](research/V42/) · [Recompute the results or replay timed requests](research/Replay.md)
+[Server settings](#server-settings) · [Power and energy](#power-and-energy) · [CUDA source change](#cuda-source-change) · [Experiment history](#experiment-history) · [Verification](#reproduce-the-measurements)
 
 ## V43 benchmark · Bonsai 2.5 27B on an RTX 3060 Ti
 
-At a 200 W cap, tuned Gate34 averaged **99.15 tokens/s** versus **24.00 tokens/s** with PrismML server defaults. The same official binary reached **92.74 tokens/s** with tuning alone. The 4.13× overall speedup includes configuration and build differences.
+![V43 decode rates at three caps. At 200 W the three profiles reached 24.00, 92.74 and 99.15 tokens per second.](research/V43/throughput.svg)
 
-![Mean decode throughput for PrismML defaults, PrismML tuned and Gate34 tuned at three power limits](research/V43/throughput.svg)
+**Logs** · [54 requests](research/V43/results.csv) · [100 W GPU](research/V43/gpu-100W.csv) · [150 W GPU](research/V43/gpu-150W.csv) · [200 W GPU](research/V43/gpu-200W.csv) · [Settings and hashes](research/V43/configuration.json)
 
-All 54 runs used one long prompt and generated 1,024 tokens each. Both tuned profiles produced identical text in every pair. The default profile produced different text, so answer quality remains unverified.
+We tested three profiles. **A** ran the [official Windows CUDA 13.3 server](https://github.com/PrismML-Eng/llama.cpp/releases/tag/prism-b12387-38ae4ab) with only the model and local endpoint specified. **B** kept those binaries and changed the settings. **C** kept B’s settings and used [our Windows build](https://github.com/Alexander-Widmer/Bonsai-Inference-Lab-Public/releases/tag/v0.2.0-gate34-win-sm86).
 
-[Benchmark details and GPU logs](research/V43/) · [All 54 measurements](research/V43/results.csv) · [Configuration](research/V43/configuration.json)
+| Power limit | A → B · settings | B → C · build change | A → C · complete setup |
+|---|---:|---:|---:|
+| 100 W | +166.16% | +3.84% | **+176.31%** |
+| 150 W | +281.19% | +4.85% | **+299.66%** |
+| 200 W | +286.36% | +6.96% | **+313.14%** |
+
+At 200 W, **+313.14% means 4.13× the decode throughput**. Each column averages six within-round percentage changes against its own starting profile. Do not add the columns. B and C also differ in source revision, build environment and CUDA dependencies. [V42](#cuda-source-change) isolates the CUDA change.
+
+**Scope.** We repeated one long text prompt sequentially. B and C returned identical output hashes in all 18 pairs. A differed every time. The comparison measures time for the same number of generated tokens. Whether the answers are equally good remains open, as does performance with concurrent users.
+
+### Server settings
+
+| Setting | A · official defaults | B and C · tuned | What changes |
+|---|---|---|---|
+| Server slots | 4 reported | 1 | One active request can use the configured context in a single slot. |
+| Context per slot | 4,096 tokens | 16,384 tokens | More room for a long prompt and answer. |
+| Multi-token prediction (MTP) | No draft counters reported | Draft up to 2, window 2,048, minimum probability 0.25 | The model proposes tokens for verification. Accepted proposals can advance generation by multiple tokens. |
+| Key/value caches | Server defaults | Q8_0 for main K/V, Q4_0 for draft K/V | These settings control precision and storage for attention history. |
+| Attention and offload | Server defaults | Flash Attention on, 99 GPU layers requested | Selects the attention implementation and requests GPU offload. Actual layer placement requires the server log. |
+
+Across the tuned V43 requests the server reported 638 accepted drafts out of 767 proposals per request (83.2%). We changed these settings together. The data cannot assign a separate speedup to MTP, cache precision, offload or slot count.
+
+![V43 at 200 W. Mean decode time fell from 42.63 seconds to 11.04 with tuning and 10.32 with Gate34.](research/V43/request-time.svg)
+
+**Logs** · [PromptMs, DecodeMs and Seconds](research/V43/results.csv) · [200 W GPU trace](research/V43/gpu-200W.csv) · [Timing breakdown](research/V43/#where-the-time-went)
+
+Most of the time saved came **after the prompt was processed**. With the official binary alone, changing settings saved 31.59 seconds of decoding and 2.27 seconds of prompt processing on average at 200 W. Request time also includes overhead. Model loading and warmup are excluded.
+
+### Power and energy
+
+![Measured GPU board power, graphics clock and temperature. The stock profile averaged about 68 W at every cap.](research/V43/hardware.svg)
+
+**Logs** · [Clocks, VRAM and event counts](research/V43/telemetry.md) · [100 W](research/V43/gpu-100W.csv) · [150 W](research/V43/gpu-150W.csv) · [200 W](research/V43/gpu-200W.csv)
+
+A power limit sets a ceiling. Increasing it from 100 to 200 W barely changed the default profile’s measured draw or speed. Gate34 rose from 96.5 to 148.6 W and from 66.95 to 99.15 tokens/s. At 200 W, the tuned profile used more board power while running but finished much sooner.
+
+![Energy per request. Gate34 saved 39.6%, 37.9% and 34.2% against the defaults at 100, 150 and 200 W.](research/V43/energy.svg)
+
+**Logs** · [EnergyJ and TokensPerJ](research/V43/results.csv) · [100 W](research/V43/gpu-100W.csv) · [150 W](research/V43/gpu-150W.csv) · [200 W](research/V43/gpu-200W.csv) · [Integration code](scripts/Verify-Gate34.py)
+
+For this workload, **100 W** used the least GPU energy per Gate34 request. **150 W** came within 0.10 seconds of the 200 W mean request time while using about 124 J less. **200 W** delivered the highest mean decode rate. Energy covers GPU board power during the request only. It excludes the CPU, the rest of the system and idle time.
+
+## CUDA source change
+
+### Gate34 CUDA comparison · V42
+
+What happens when both builds already use the same tuning? We compared [parent 751851b](https://github.com/Alexander-Widmer/llama.cpp/commit/751851bfd6e0cb217eadcb5d086b5affc391db66) with [candidate e288839](https://github.com/Alexander-Widmer/llama.cpp/commit/e2888392b4bacba381fca9846a67fe56316062fd). Only `ggml-cuda.dll` differed in the ten-file inventories. The model weights stayed identical.
+
+![Eight example matrix rows split into two groups of four or four groups of two.](research/V42/row-groups.svg)
+
+**Code and logs** · [Row selector](https://github.com/Alexander-Widmer/llama.cpp/blob/e2888392b4bacba381fca9846a67fe56316062fd/ggml/src/ggml-cuda/mmvq-ptq1_0.cuh#L291-L313) · [Build and test flags](research/V42/configuration.json) · [Request log](research/V42/results.csv)
+
+The fused operation computes both the up and gate projections. For **SM86 with three or four destination columns**, the patch groups two rows per work item when the default is four. At four columns, the temporary array shrinks from 16 floats to eight. Other architectures and ungated operations retain their existing selection. The [code walkthrough](research/V42/#from-the-selector-to-the-gpu) explains how the launch and shared-memory check agree.
+
+![Mean paired decode improvement of 2.75%, 2.77% and 3.19%. Two of the 30 comparisons were slower.](research/V42/pairs.svg)
+
+**Logs** · [60 requests](research/V42/results.csv) · [100 W GPU](research/V42/gpu-100W.csv) · [150 W GPU](research/V42/gpu-150W.csv) · [200 W GPU](research/V42/gpu-200W.csv) · [GPU summary](research/V42/telemetry.md)
+
+Gate34 was faster in **28 of 30 pairs**. The mean paired gains were **+2.75%, +2.77% and +3.19%** at 100, 150 and 200 W. Both builds passed 18 targeted backend cases per cap. Every pair returned matching output hashes. V42 generated 2,048 tokens per request, twice V43’s output length. Keep their absolute rates separate.
+
+These are application measurements. Smaller temporary arrays may change register use or scheduling. Establishing the cause requires kernel-level profiling of register allocation, spills, occupancy and execution time.
+
+## Reproduce the measurements
+
+[Offline verifier and Windows replay guide](research/Replay.md) · [V42 matched builds](research/V42/) · [V43 stock and tuned profiles](research/V43/)
+
+Run `python scripts/Verify-Gate34.py` from the repository root to check all 114 requests against 6,731 telemetry rows without a GPU. The verifier recomputes paired changes and integrates GPU energy. Run `python scripts/Render-Gate34.py` to regenerate the timing, energy, telemetry, row grouping and paired comparison graphics from the checked-in data. The replay tool requires exact runtime fingerprints. The v0.2.0 ZIP contains the candidate. The matched V42 parent is a separate prerequisite.
 
 ## Bo quick start
 
@@ -33,6 +99,8 @@ For example, select a function in your editor and ask your MCP client:
 The public adapter passes along only the text the client sends. It cannot open files, run commands or change your repository. You decide which suggestions to apply and test. Model inference runs locally. If you use a hosted client, that service also receives the prompts and replies.
 
 ![Bo forwards scoped prompts to a local model and returns suggestions for review.](docs/architecture/bo-mcp.svg)
+
+[Adapter source](adapters/bo/server.py) · [Offline and live checks](adapters/bo/check.py)
 
 ### 1. Install and test on Linux or WSL2
 
@@ -110,15 +178,36 @@ All three files match the SHA-256 values in [InstallationManifest.json](Installa
 
 ![The benchmark harness sends fixed workloads to llama.cpp. Responses and GPU telemetry feed the analysis.](docs/architecture/benchmark.svg)
 
+[V42 log](research/V42/results.csv) · [V43 log](research/V43/results.csv)
+
 The harness runs the same prompts against a reference and a candidate. The sampler records GPU activity alongside the model responses. Compare outputs first, then compare tokens per second. Missing power samples limit what a run can tell us about energy use.
 
 ### What Gate34 changes
 
 ![Gate34 selects two rows only for gated operations with three or four destination columns. Other operations retain their original row count.](docs/architecture/gate34.svg)
 
+[V42 measurements](research/V42/results.csv) · [CUDA test settings](research/V42/configuration.json)
+
 The current [SM86 patch](https://github.com/Alexander-Widmer/llama.cpp/commit/e2888392b4bacba381fca9846a67fe56316062fd) changes only the PTQ1_0 header. The parent already passes the gate state. The earlier [V14 experiment](scripts/Experiment-CudaV14.py) changes how the CUDA backend divides matrix work among GPU threads. In the PrismML fork, `mmvq.cu` passes the gate state to the PTQ1_0 row selector in `mmvq-ptq1_0.cuh`. Gate34 selects two rows per work item for gated operations with three or four destination columns. The launch configuration and shared-memory calculations must use the same selection.
 
 For example, a gated operation with three destination columns takes the two-row path. The same shape without a gate keeps the baseline policy. The model weights are unchanged. The [V22 experiment](scripts/Experiment-CudaV22.py) separately explores the ungated three-column case. The V12 results below come from an earlier, broader experiment.
+
+## Experiment history
+
+| Date in workstation logs | Experiment | What we learned |
+|---|---|---|
+| 17 Dec 2026 | [First Windows baseline](research/Baseline.md) | MTP Vision averaged 21.93 tokens/s on a text prompt. Context sizes varied. This is not the denominator for V43. |
+| 18 Dec | [V12 · broader two-row policy](research/Experiments/Tuning/2026-12-18_00-22-09/Analysis.md.txt) | Vision improved by 38.43% but long text regressed by 3.88%. A global change was unsuitable. |
+| 18 Dec | [V14 · earlier Gate34 build](research/Experiments/Tuning/2026-12-18_12-42-26/Analysis.md.txt) | Four pairs per workload showed +2.80% on long text and +23.01% on vision. The result fell short of the original 3% long-text screening threshold. |
+| 20 Dec | [V39 · power sweep](research/Experiments/Tuning/2026-12-20_01-34-28/Analysis.md.txt) | Recorded profiles averaged 65.90, 89.48, 97.07 and 99.85 tokens/s at nominal 100, 125, 150 and 175 W. These throughput runs did not score final answers. |
+| 21 Dec | [V42 · matched CUDA builds](research/V42/) | Alternating which build ran first allowed a paired comparison at three caps. All 30 pairs are shown above. |
+| 21 Dec | [V43 · official server control](research/V43/) | The official binary with tuned settings accounted for most of the difference from stock. |
+
+These experiments answer different questions. Changes in prompts, build revisions, context sizes and output lengths rule out treating the table as one continuous speedup curve.
+
+## AI-assisted development
+
+Alexander Widmer used **GPT Astra** and **Bonsai 2.5 27B MTP** as coding assistants during development. Their work included assistance with CUDA changes, benchmark tooling and analysis. GPT Astra also helped prepare the documentation. The reported timings come from local hardware runs. The linked logs allow readers to check the calculations independently.
 
 ## Research milestones
 
@@ -143,7 +232,7 @@ See the [V12 experiment report](research/Experiments/Tuning/2026-12-18_00-22-09/
 
 - Reproducible installation and disaster recovery.
 - Continued automated benchmarking, telemetry and parameter optimization.
-- Target 80–90 tokens/s while preserving correctness and energy efficiency; this remains a research goal.
+- Check whether the observed rates above 90 tokens/s at 150 W hold on other tasks while preserving quality and energy efficiency.
 - Local coding agent with GitHub Actions as a quality gate.
 - Prepare validated, focused upstream contributions where appropriate.
 
