@@ -61,6 +61,7 @@ See the [V12 paired experiment](research/Experiments/Tuning/2026-12-18_00-22-09/
 - [x] Provide [offline verification and a standalone timing replay](research/Replay.md).
 - [ ] Check the replay on a clean Windows SM86 system.
 - [ ] Evaluate output quality on multiple independent tasks with reference answers. Stock and tuned V43 output hashes differ.
+- [x] Publish [v0.2.0](https://github.com/Alexander-Widmer/Bonsai-Inference-Lab-Public/releases/tag/v0.2.0-gate34-win-sm86) with all ten measured binaries and verify both asset digests.
 - [ ] Verify the packaged e288839 runtime on a second machine.
 - [ ] Submit the isolated SM86 header change upstream after release review.
 

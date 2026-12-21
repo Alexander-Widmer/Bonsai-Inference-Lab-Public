@@ -18,7 +18,7 @@ The standalone script replays the timed workload and writes local CSVs and serve
 
 Use Windows x64 with an RTX 3060 Ti, nvidia-smi on PATH, CUDA 13.5 with CUDA_PATH set, the x64 VC++ runtime and the MTP GGUF linked in the [project README](../README.md). Close other inference processes. Set the desired cap manually. Use a trusted model and clean, separate runtime folders. Replace the example paths below.
 
-For V43, download both untouched Windows ZIPs specified in [configuration.json](V43/configuration.json) into the same folder. The script verifies the archives before extracting the server and DLLs temporarily. Extract the measured Gate34 package separately.
+For V43, download both untouched Windows ZIPs specified in [configuration.json](V43/configuration.json) into the same folder. The script verifies the archives before extracting the server and DLLs temporarily. Extract the [measured Gate34 v0.2.0 package](https://github.com/Alexander-Widmer/Bonsai-Inference-Lab-Public/releases/download/v0.2.0-gate34-win-sm86/Gate34-Windows-x64-SM86-v0.2.0.zip) separately.
 
 ```powershell
 $model = 'D:\Models\Ternary-Bonsai-2.5-27B-PTQ1_0-mtp.gguf'

@@ -74,9 +74,9 @@ One generation runs at a time per process. Results expire ten minutes after comp
 
 ## Downloads and Gate34 source
 
-**Build identification.** The Windows v0.1.0 archive below uses the earlier e2f035b revision. V42 and V43 used e288839. Check the [measured binary hashes](research/V42/configuration.json) before comparing results.
+**Build identification.** The Windows v0.2.0 pre-release contains the exact ten binaries tested in V42 and V43 profile C ([e288839](https://github.com/Alexander-Widmer/llama.cpp/commit/e2888392b4bacba381fca9846a67fe56316062fd)). Check the [measured binary hashes](research/V42/configuration.json) before comparing results.
 
-**[Download Gate34 for Windows x64 (SM86)](https://github.com/Alexander-Widmer/Bonsai-Inference-Lab-Public/releases/download/v0.1.0-gate34-win-sm86/Gate34-Windows-x64-SM86.zip)** · [Release notes](https://github.com/Alexander-Widmer/Bonsai-Inference-Lab-Public/releases/tag/v0.1.0-gate34-win-sm86) · [SHA-256](https://github.com/Alexander-Widmer/Bonsai-Inference-Lab-Public/releases/download/v0.1.0-gate34-win-sm86/SHA256SUMS.txt)
+**[Download Gate34 v0.2.0 for Windows x64 (SM86)](https://github.com/Alexander-Widmer/Bonsai-Inference-Lab-Public/releases/download/v0.2.0-gate34-win-sm86/Gate34-Windows-x64-SM86-v0.2.0.zip)** · [Release notes](https://github.com/Alexander-Widmer/Bonsai-Inference-Lab-Public/releases/tag/v0.2.0-gate34-win-sm86) · [SHA-256](https://github.com/Alexander-Widmer/Bonsai-Inference-Lab-Public/releases/download/v0.2.0-gate34-win-sm86/SHA256SUMS.txt)
 
 Experimental build for the RTX 3060 Ti. Install a compatible NVIDIA driver, CUDA 13.x with cuBLAS and the Visual C++ v14 x64 Redistributable. Extract the entire ZIP and follow README.txt. The basic text example uses the third model below.
 
