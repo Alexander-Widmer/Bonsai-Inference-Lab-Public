@@ -1,0 +1,17 @@
+# V19 — Offline Gate34 launch geometry
+
+Signed differential kernel times from the exact V18 capture. No new GPU work.
+
+| Target | Grid X | Block X | Reg/thread | Dynamic shared B | Pair A calls | Pair B calls | Mean ms/extra token |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| control3 | 640 | 128 | 168 | 13152 | 3008 | 3008 | 23.42730 |
+| gate3 | 2902 | 128 | 163 | 5904 | 3008 | 3008 | 8.30664 |
+| plain3 | 854 | 128 | 166 | 5904 | 2256 | 2256 | 1.81767 |
+| plain3 | 512 | 128 | 166 | 5904 | 2256 | 2256 | 1.25680 |
+| control3 | 640 | 128 | 168 | 4704 | 3008 | 3008 | 0.99579 |
+| plain3 | 20694 | 128 | 166 | 5904 | 47 | 47 | 0.78372 |
+| plain3 | 1024 | 128 | 166 | 5904 | 752 | 752 | 0.70457 |
+| plain3 | 86 | 128 | 166 | 5904 | 1504 | 1504 | 0.34472 |
+
+Control3 candidate: {"gridX": 640, "gridY": 1, "gridZ": 1, "blockX": 128, "blockY": 1, "blockZ": 1, "registersPerThread": 168, "staticSharedMemory": 0, "dynamicSharedMemory": 13152}; matches V13 geometry: False
+Same geometry is not proof of same tensor, phase or hardware bottleneck. Durations are instrumented; no native throughput or occupancy claimed.

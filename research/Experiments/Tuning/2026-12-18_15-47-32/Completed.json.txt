@@ -1,0 +1,7 @@
+{
+  "schema": 16,
+  "complete": true,
+  "kind": "gate34-mtp-threshold-v16",
+  "rows": 24,
+  "deploy": false
+}

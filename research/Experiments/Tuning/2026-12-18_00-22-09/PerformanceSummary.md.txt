@@ -1,0 +1,18 @@
+# V12 — same runtime, row tile 4 vs 2
+
+Candidate: 2026-12-17_23-58-52; reference: 2026-12-17_22-31-12.
+Backend gates: reference 18/18, rows2 18/18.
+Draft=2, p-min=0.25, 100 W.
+
+| Workload | Valid pairs | Reference t/s | Rows2 t/s | Paired mean delta | Energy delta | Exact outputs |
+|---|---:|---:|---:|---:|---:|---:|
+| short | 4/4 | 55.67 | 53.75 | -3.42% | -3.29% | 4 |
+| long | 4/4 | 67.89 | 65.23 | -3.88% | -2.70% | 4 |
+| vision | 4/4 | 48.19 | 64.64 | +38.43% | +24.44% | 4 |
+
+Equivalence: True; screening decision: **NO_CLEAR_IMPROVEMENT**.
+All non-CUDA runtime binaries are byte-identical; loaded CUDA dependencies matched V11.
+Energy covers request wall time (including prompt evaluation); no imputation.
+Graph checks and end-to-end hashes are not a full model quality or kernel-dispatch proof.
+Four pairs, ≥3% long mean improvement, all long pairs positive, no >3% mean decode/energy regression, and exact equivalence are screening criteria only.
+No automatic deployment, firmware or hardware changes.

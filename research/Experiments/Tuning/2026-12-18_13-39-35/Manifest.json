@@ -1,0 +1,168 @@
+{
+  "kind": "Tuning",
+  "publishedUtc": "2026-12-18T12:49:07.3343333Z",
+  "schema": 1,
+  "files": [
+    {
+      "path": "01-reference-long-gpu.csv.txt",
+      "bytes": 2271,
+      "sha256": "A39B93B170F440EC0C37E566D1D6441E54B0CCD17DDB4A1573CE2E173F40D536"
+    },
+    {
+      "path": "01-reference-short-gpu.csv.txt",
+      "bytes": 1657,
+      "sha256": "C705627B350D660E1CE7EDA59C4B62C34A4DDC41ABCCCF1A2502F5E235444F6F"
+    },
+    {
+      "path": "02-gate4-long-gpu.csv.txt",
+      "bytes": 2345,
+      "sha256": "30584A380991B72C0208D0A930A3313F0ADCB166FBCB73F678E6B09E1248F6AD"
+    },
+    {
+      "path": "02-gate4-short-gpu.csv.txt",
+      "bytes": 1730,
+      "sha256": "D9BAF7F1C25C52FD76963A47C9D735C2332CECEC0F61F14CDA3A6AF09F1C91D4"
+    },
+    {
+      "path": "03-reference-vision-gpu.csv.txt",
+      "bytes": 2503,
+      "sha256": "9964F6164FBDB5FF5217ED267A18F7D5FAD3BE778DD776091FCE02AE10178ABC"
+    },
+    {
+      "path": "04-gate4-vision-gpu.csv.txt",
+      "bytes": 2665,
+      "sha256": "377383793054F2D15873E5EDCC5799CC970D8603F1B53340160C2856074729C2"
+    },
+    {
+      "path": "05-gate4-vision-gpu.csv.txt",
+      "bytes": 2666,
+      "sha256": "02925B5ED60B50434FDAE2E881D6B31A197CBD994187BCAE55FB1F8B0093444E"
+    },
+    {
+      "path": "06-reference-vision-gpu.csv.txt",
+      "bytes": 2814,
+      "sha256": "07F454D9DBD36FC3D6024EA8BE9E2ACAB540E6148B7F5609F06D365B72A36355"
+    },
+    {
+      "path": "07-gate4-long-gpu.csv.txt",
+      "bytes": 2500,
+      "sha256": "B4846906CD873BC012909880B6FEB77DD916461E5EA507C6B47841B2C962EA07"
+    },
+    {
+      "path": "07-gate4-short-gpu.csv.txt",
+      "bytes": 1801,
+      "sha256": "F30D81FDB79649879A27675E092830BE7E7F8C97AF87BE9824F63E4D68062DDB"
+    },
+    {
+      "path": "08-reference-long-gpu.csv.txt",
+      "bytes": 2497,
+      "sha256": "1F60C22845F3840CF0C409DE19A270247BDFDF069733044DC3E3ECEE0283575F"
+    },
+    {
+      "path": "08-reference-short-gpu.csv.txt",
+      "bytes": 1806,
+      "sha256": "48F0D697CB2DD5FF051F3322D1CB15EAA1FC2A612D2E043738F3B1C7E41C8ABC"
+    },
+    {
+      "path": "09-reference-long-gpu.csv.txt",
+      "bytes": 2500,
+      "sha256": "20F6CE6475A4872D8926B518A9BFD316DD1619FFD4EF0D00C2436D8EEE005E8B"
+    },
+    {
+      "path": "09-reference-short-gpu.csv.txt",
+      "bytes": 1878,
+      "sha256": "09CD13469559C40129B2200E93BBB59F64FDB4C4139EB01DBD7767600A96AF0B"
+    },
+    {
+      "path": "10-gate4-long-gpu.csv.txt",
+      "bytes": 2499,
+      "sha256": "7C1D2A8C1EB80091ECE73732748279576127130576B5A9084CCF0E46D266B5B7"
+    },
+    {
+      "path": "10-gate4-short-gpu.csv.txt",
+      "bytes": 1808,
+      "sha256": "CE93B2E6DE3BF54EC8643C2257B2396E4CDD8D7A6552CAAA90696E0DF2E45AAE"
+    },
+    {
+      "path": "11-reference-vision-gpu.csv.txt",
+      "bytes": 2816,
+      "sha256": "91646D7E52755090D494732B6EEF3064306698C6A69BB964DD8A2870BD0DF14F"
+    },
+    {
+      "path": "12-gate4-vision-gpu.csv.txt",
+      "bytes": 2666,
+      "sha256": "D4FC57827BE7612710A48C89C5987875DCEE722A2D0BDCC634C0B9C4A66EE2C2"
+    },
+    {
+      "path": "13-gate4-vision-gpu.csv.txt",
+      "bytes": 2662,
+      "sha256": "7C4396E84A24EE5FABFADC9E74644218E3284CCDD895520C13DEEA1247322E1B"
+    },
+    {
+      "path": "14-reference-vision-gpu.csv.txt",
+      "bytes": 2814,
+      "sha256": "D02669DD90B9245BF31A9560D003F5BC1EB345C032C261C1E7FD47FD532319B4"
+    },
+    {
+      "path": "15-gate4-long-gpu.csv.txt",
+      "bytes": 2497,
+      "sha256": "2860ED0CA1FB641EEFF76D75B64B695EBA4334AFC270330F5AC37245DA56582A"
+    },
+    {
+      "path": "15-gate4-short-gpu.csv.txt",
+      "bytes": 1804,
+      "sha256": "D5AB49F29E6CE1201716725A2E9216D4DAF6819B75266DDEC96688803C512BEA"
+    },
+    {
+      "path": "16-reference-long-gpu.csv.txt",
+      "bytes": 2494,
+      "sha256": "C540DD2E2BFFC0D7030E6322FD6EB4B1F9E58C71D9A70136019884E87AED41F6"
+    },
+    {
+      "path": "16-reference-short-gpu.csv.txt",
+      "bytes": 1803,
+      "sha256": "1B1EB7C8D8F2801EE784C984CC356B7D448143B48D851533AF2215F2BD1E9B47"
+    },
+    {
+      "path": "Analysis.json.txt",
+      "bytes": 48807,
+      "sha256": "DFB068222AB5312275661F227A16926EB1799C89E470026EFFFED40A2B98146A"
+    },
+    {
+      "path": "Analysis.md.txt",
+      "bytes": 1022,
+      "sha256": "B4BE8E105E026FC30D87EF338FAC0D4388BCB922DF40CE7A913CBC717D745011"
+    },
+    {
+      "path": "BackendSummary.json.txt",
+      "bytes": 10137,
+      "sha256": "7D150E32B9E70705D51D73F852593D3740195A23F82432164E107876E3843D60"
+    },
+    {
+      "path": "Completed.json.txt",
+      "bytes": 187,
+      "sha256": "F128ED3F8D772878DEC78C61EB78ADC32AAF9502682E9D951F2BFC9B083C1CC6"
+    },
+    {
+      "path": "PerformanceSummary.json.txt",
+      "bytes": 48809,
+      "sha256": "470D833FDC8216501C822DD74EA712A56FA8E096ECD1CA0AF1C5F1B34F7CB8B5"
+    },
+    {
+      "path": "PerformanceSummary.md.txt",
+      "bytes": 1022,
+      "sha256": "B4BE8E105E026FC30D87EF338FAC0D4388BCB922DF40CE7A913CBC717D745011"
+    },
+    {
+      "path": "Results.csv.txt",
+      "bytes": 5593,
+      "sha256": "7096E62D959CEA41FA07379B7EF1A6B9399F6F74CDC4CBE61E28A77C51298359"
+    },
+    {
+      "path": "RunManifest.json.txt",
+      "bytes": 10086,
+      "sha256": "601306338F48F4416320C759AE06BA815E4433B22DF491EE5628F099825A91EA"
+    }
+  ],
+  "session": "2026-12-18_13-39-35"
+}

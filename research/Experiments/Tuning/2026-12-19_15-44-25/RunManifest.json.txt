@@ -1,0 +1,27 @@
+{
+  "schema": 28,
+  "kind": "control3-microbenchmark",
+  "sessions": {
+    "gate34": "2026-12-18_12-21-36",
+    "rows2": "2026-12-17_23-58-52"
+  },
+  "dimensions": [
+    [
+      3,
+      5120,
+      6144
+    ],
+    [
+      3,
+      5120,
+      17408
+    ]
+  ],
+  "production_changes": false,
+  "dispatch_verified": false,
+  "reused_session": "2026-12-19_15-14-11",
+  "test_exe": {
+    "bytes": 1547264,
+    "sha256": "167fa2f2db0ac6926f03102b2648ab2127d2daa2c515cf7ef414ecfd0c88466a"
+  }
+}

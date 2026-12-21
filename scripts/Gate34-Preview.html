@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bonsai Gate34 · Experimental Chat</title>
+<style>
+:root{color-scheme:dark;font:16px system-ui;background:#10151b;color:#e5eaf0}body{margin:0}main{max-width:860px;margin:auto;padding:24px}header{display:flex;align-items:center;justify-content:space-between;gap:12px;border-bottom:1px solid #34414c;padding-bottom:18px}h1{font-size:20px;margin:0}small{color:#a5b4c2}#status{color:#77d7ab}#messages{min-height:36vh;display:flex;flex-direction:column;gap:16px;padding:24px 0}.msg{white-space:pre-wrap;overflow-wrap:anywhere;border:1px solid #36424d;padding:16px;border-radius:12px;background:#1b242e}.user{align-self:flex-end;max-width:85%;background:#263c36}.metrics{font-size:13px;color:#81d9b6;margin-top:12px}textarea{width:100%;box-sizing:border-box;min-height:100px;resize:vertical;padding:12px;background:#151e26;border:1px solid #52616c;border-radius:8px;font:inherit;color:inherit}button,input{font:inherit}button{border:0;border-radius:8px;padding:10px 16px;background:#79d9af;color:#12271d;font-weight:650;cursor:pointer}button:disabled{opacity:.45;cursor:wait}button.secondary{background:#293541;color:#e5eaf0}.tools{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-top:10px}input[type=number]{width:76px;background:#19232c;color:inherit;border:1px solid #52616c;padding:6px;border-radius:5px}#error{color:#f5a8a8;white-space:pre-wrap}img{max-width:180px;max-height:180px;display:block;border-radius:8px;margin-top:8px}footer{margin-top:18px;font-size:13px;color:#a5b4c2}
+</style></head>
+<body><main>
+<header><div><h1>Bonsai · Gate34</h1><small id="profile">Lokale experimentelle Runtime</small></div><span id="status" role="status">Verbinde…</span></header>
+<section id="messages" aria-live="polite"></section>
+<form id="form"><label for="prompt">Nachricht</label><textarea id="prompt" required placeholder="Was möchtest du ausprobieren?"></textarea>
+<div class="tools"><label>Max. Tokens <input id="tokens" type="number" min="1" max="2048" value="1024"></label><label id="imageLabel" hidden>Bild <input id="image" type="file" accept="image/png,image/jpeg,image/webp"></label><button id="send" disabled>Generieren</button><button class="secondary" type="button" id="clear">Neuer Chat</button></div>
+</form><p id="error" role="alert"></p><footer>Antworten werden vollständig empfangen; die Generierungsrate stammt aus llama-server. Keine Websuche, keine Speicherung im Browser und kein GitHub-Upload der Chats.</footer>
+</main><script>
+const $=s=>document.getElementById(s); let messages=[], mode="text", busy=false;
+const add=(role,text,image,metrics)=>{const el=document.createElement("article");el.className="msg "+role;el.textContent=text;if(image){const im=document.createElement("img");im.src=image;im.alt="Hochgeladenes Bild";el.append(im)}if(metrics){const p=document.createElement("div");p.className="metrics";p.textContent=metrics;el.append(p)}$("messages").append(el);el.scrollIntoView({block:"end",behavior:"smooth"});return el};
+const read=file=>new Promise((resolve,reject)=>{const reader=new FileReader();reader.onload=()=>resolve(reader.result);reader.onerror=reject;reader.readAsDataURL(file)});
+fetch("/config").then(r=>{if(!r.ok)throw Error("Konfiguration nicht verfügbar");return r.json()}).then(c=>{mode=c.mode;$("profile").textContent=mode+" · "+c.profile+" · 100 W";$("imageLabel").hidden=mode!=="vision";$("status").textContent="Bereit";$("send").disabled=false}).catch(e=>$("error").textContent=e.message);
+$("clear").onclick=()=>{if(!busy){messages=[];$("messages").replaceChildren();$("error").textContent="";$("image").value=""}};
+$("form").onsubmit=async e=>{e.preventDefault();if(busy)return;const text=$("prompt").value.trim();if(!text)return;const file=$("image").files[0];if(file&&file.size>5*1024*1024){$("error").textContent="Maximal 5 MiB pro Bild.";return}if(messages.length>=19){$("error").textContent="Bitte einen neuen Chat starten (max. 20 Nachrichten).";return}
+busy=true;$("send").disabled=true;$("clear").disabled=true;$("status").textContent="Generiere…";$("error").textContent="";let el;
+try{const image=file?await read(file):null;const content=image?[{type:"text",text},{type:"image_url",image_url:{url:image}}]:text;const user={role:"user",content};el=add("user",text,image);
+const r=await fetch("/chat",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({messages:[...messages,user],max_tokens:Number($("tokens").value)})});
+let j;try{j=await r.json()}catch{throw Error("HTTP "+r.status)}if(!r.ok)throw Error(j.error||"HTTP "+r.status);
+const choice=j.choices?.[0];const answer=choice?.message?.content||"";const reasoning=choice?.message?.reasoning_content||"";
+const t=j.timings||{};const fmt=n=>Number.isFinite(n)?n.toFixed(2):"–";const met=fmt(t.predicted_per_second)+" t/s · Prompt "+fmt(t.prompt_per_second)+" t/s · "+(j.usage?.completion_tokens??"–")+" Tokens · "+fmt(j.preview_wall_seconds)+" s Wall";
+add("assistant",answer||reasoning||"(Keine sichtbare Ausgabe)",null,met);messages.push(user,{role:"assistant",content:answer});$("prompt").value="";$("image").value="";
+}catch(err){if(el)el.remove();$("error").textContent=err.message}finally{busy=false;$("send").disabled=false;$("clear").disabled=false;$("status").textContent="Bereit"}};
+</script></body></html>

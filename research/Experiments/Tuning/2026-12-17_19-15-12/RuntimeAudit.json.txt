@@ -1,0 +1,35 @@
+{
+  "version": "version: 0.7.0-dev (build 12303, commit ba8becbe8)\nbuilt with MSVC 19.44.35230.0 for Windows AMD64",
+  "artifacts": {
+    "llama-server.exe": {
+      "bytes": 10752,
+      "sha256": "821120fd5b265116d1bd09195892c0fe93122210253d16cc5b8ec57b43454c03"
+    },
+    "ggml-cuda.dll": {
+      "bytes": 226528768,
+      "sha256": "bc6b31d699e502f404803c1e8efa5e94745985bbe0524fc5d5ff8cc95c9d2828"
+    },
+    "llama-server-impl.dll": {
+      "bytes": 8279040,
+      "sha256": "6487947aa993bfa2865f2088345b5529b09c62efb8e93e9ccb7335da6ca4040c"
+    },
+    "Ternary-Bonsai-2.5-27B-PTQ1_0-mtp.gguf": {
+      "bytes": 6232818944,
+      "sha256": "e0fc5f3d47b9c926d52677d303b19df356a2376614b3e1cb9973865fc04ca431"
+    }
+  },
+  "gpu": {
+    "index": "0",
+    "name": "NVIDIA GeForce RTX 3060 Ti",
+    "driver": "621.24",
+    "power_limit_w": 100.0,
+    "vram_mib": 8192.0
+  },
+  "tools": {
+    "--spec-draft-window": true,
+    "--spec-draft-n-max": true,
+    "--batch-size": true,
+    "--ubatch-size": true,
+    "--image-min-tokens": true
+  }
+}

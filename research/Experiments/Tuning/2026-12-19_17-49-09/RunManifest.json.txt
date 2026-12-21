@@ -1,0 +1,397 @@
+{
+  "schema": 31,
+  "kind": "cuda-control3packed-comparison-v31",
+  "build_session": "2026-12-17_22-31-12",
+  "build_commit": "b0cb2babb3b6a34b669198df832234cdf02db27a",
+  "revision": "ba8becbe83fc7026ead9775f9f9696b576f64417",
+  "power_limit_w": 100,
+  "flags": {
+    "--n-gpu-layers": "99",
+    "--parallel": "1",
+    "--flash-attn": "on",
+    "--cache-type-k": "q8_0",
+    "--cache-type-v": "q8_0",
+    "--spec-type": "draft-mtp",
+    "--spec-draft-type-k": "q4_0",
+    "--spec-draft-type-v": "q4_0",
+    "--ctx-size": "16384",
+    "--spec-draft-n-max": "2",
+    "--spec-draft-window": "2048",
+    "--spec-draft-p-min": "0.25"
+  },
+  "runs": 4,
+  "text_tokens": 512,
+  "vision_max_tokens": 4096,
+  "backend_only": false,
+  "backend_args": [
+    "test",
+    "-b",
+    "CUDA0",
+    "-o",
+    "MUL_MAT,MUL_MAT_VEC_FUSION",
+    "-p",
+    "^type_a=ptq1_0,type_b=f32,m=67,n=[34],k=(1024|5120|17408),bs=\\[1,1\\],nr=\\[1,1\\],|^type=ptq1_0,glu_op=2,m=[34],n=(100|17408|5120),k=(512|5120|17408),use_id=0,n_mats=1,n_used=1,b=0,with_bias=0,with_gate=1,with_lane_scale=0,batch_dims=\\[1,1\\],skip=0$",
+    "-j",
+    "1"
+  ],
+  "required_backend_shapes": 12,
+  "fixture_sha256": "476855ee8327406b3f31fe58ed8380f8da04ad84e8f6c56fff5e7ba044737d9d",
+  "vision_prompt_sha256": "ad342ab214a60ecfab2dec757c3b68d4df4d05f7d5e8f7d45db994bab61718e5",
+  "text_prompt_sha256": {
+    "short": "3f75598b43c115e7ff7b12f29cd044854747dce4e8894bf1a04e4d37e43b5fc5",
+    "long": "bf27debad95b9bf29f951b9768d161a900a78e87ea56f5cbbf44207d72107850"
+  },
+  "vision_fields": 17,
+  "schedule": [
+    {
+      "sequence": 1,
+      "round": 1,
+      "runtime": "reference",
+      "mode": "text",
+      "workloads": [
+        "short",
+        "long"
+      ]
+    },
+    {
+      "sequence": 2,
+      "round": 1,
+      "runtime": "gate34control3packed",
+      "mode": "text",
+      "workloads": [
+        "short",
+        "long"
+      ]
+    },
+    {
+      "sequence": 3,
+      "round": 1,
+      "runtime": "reference",
+      "mode": "vision",
+      "workloads": [
+        "vision"
+      ]
+    },
+    {
+      "sequence": 4,
+      "round": 1,
+      "runtime": "gate34control3packed",
+      "mode": "vision",
+      "workloads": [
+        "vision"
+      ]
+    },
+    {
+      "sequence": 5,
+      "round": 2,
+      "runtime": "gate34control3packed",
+      "mode": "vision",
+      "workloads": [
+        "vision"
+      ]
+    },
+    {
+      "sequence": 6,
+      "round": 2,
+      "runtime": "reference",
+      "mode": "vision",
+      "workloads": [
+        "vision"
+      ]
+    },
+    {
+      "sequence": 7,
+      "round": 2,
+      "runtime": "gate34control3packed",
+      "mode": "text",
+      "workloads": [
+        "short",
+        "long"
+      ]
+    },
+    {
+      "sequence": 8,
+      "round": 2,
+      "runtime": "reference",
+      "mode": "text",
+      "workloads": [
+        "short",
+        "long"
+      ]
+    },
+    {
+      "sequence": 9,
+      "round": 3,
+      "runtime": "reference",
+      "mode": "text",
+      "workloads": [
+        "short",
+        "long"
+      ]
+    },
+    {
+      "sequence": 10,
+      "round": 3,
+      "runtime": "gate34control3packed",
+      "mode": "text",
+      "workloads": [
+        "short",
+        "long"
+      ]
+    },
+    {
+      "sequence": 11,
+      "round": 3,
+      "runtime": "reference",
+      "mode": "vision",
+      "workloads": [
+        "vision"
+      ]
+    },
+    {
+      "sequence": 12,
+      "round": 3,
+      "runtime": "gate34control3packed",
+      "mode": "vision",
+      "workloads": [
+        "vision"
+      ]
+    },
+    {
+      "sequence": 13,
+      "round": 4,
+      "runtime": "gate34control3packed",
+      "mode": "vision",
+      "workloads": [
+        "vision"
+      ]
+    },
+    {
+      "sequence": 14,
+      "round": 4,
+      "runtime": "reference",
+      "mode": "vision",
+      "workloads": [
+        "vision"
+      ]
+    },
+    {
+      "sequence": 15,
+      "round": 4,
+      "runtime": "gate34control3packed",
+      "mode": "text",
+      "workloads": [
+        "short",
+        "long"
+      ]
+    },
+    {
+      "sequence": 16,
+      "round": 4,
+      "runtime": "reference",
+      "mode": "text",
+      "workloads": [
+        "short",
+        "long"
+      ]
+    }
+  ],
+  "requests": 24,
+  "sampling": {
+    "temperature": 0,
+    "seed": 42,
+    "top_k": 20,
+    "top_p": 0.95,
+    "min_p": 0,
+    "cache_prompt": false
+  },
+  "production_changes": false,
+  "deploy": false,
+  "reference_session": "2026-12-18_12-21-36",
+  "evidence_session": "2026-12-18_19-09-25",
+  "evidence_commit": "07f7b5a309fd593183dac63a7a96e2d7d950fded",
+  "patch": {
+    "variant": "gate34control3packed",
+    "original_blobs": {
+      "ggml/src/ggml-cuda/mmvq-ptq1_0.cuh": "577ac774bef1fba836c064c764314bcc477d0d72",
+      "ggml/src/ggml-cuda/mmvq.cu": "c38d961fcf8a0a426b5888e69aaa517a9ea8493f"
+    },
+    "gate34_blobs": {
+      "ggml/src/ggml-cuda/mmvq-ptq1_0.cuh": "838bd32092839b17416d712a5bc761eb8ea7469a",
+      "ggml/src/ggml-cuda/mmvq.cu": "06b933b257bcab7b9854f6a88d877e32838220d1"
+    },
+    "patched_blobs": {
+      "ggml/src/ggml-cuda/mmvq-ptq1_0.cuh": "dc334c1691213c6a3e7b16586ff64c2f4159cf4d",
+      "ggml/src/ggml-cuda/mmvq.cu": "06b933b257bcab7b9854f6a88d877e32838220d1"
+    },
+    "packed_template": [
+      3,
+      4,
+      1,
+      0
+    ],
+    "packed_weights_per_block": 80,
+    "expected_templates": [
+      [
+        3,
+        2,
+        1,
+        1
+      ],
+      [
+        3,
+        4,
+        0,
+        0
+      ],
+      [
+        3,
+        4,
+        1,
+        0
+      ],
+      [
+        4,
+        2,
+        1,
+        1
+      ],
+      [
+        4,
+        4,
+        0,
+        0
+      ],
+      [
+        4,
+        4,
+        1,
+        0
+      ]
+    ]
+  },
+  "candidate_session": "2026-12-19_17-27-12",
+  "runtime_change": "ggml-cuda.dll",
+  "variant": "gate34control3packed",
+  "expected_driver": "621.24",
+  "candidate_runtime": "gate34control3packed",
+  "gpu": {
+    "index": "0",
+    "name": "NVIDIA GeForce RTX 3060 Ti",
+    "driver": "621.24",
+    "power_limit_w": 100.0,
+    "vram_mib": 8192.0
+  },
+  "model_artifacts": {
+    "Ternary-Bonsai-2.5-27B-PTQ1_0-mtp.gguf": {
+      "bytes": 6232818944,
+      "sha256": "e0fc5f3d47b9c926d52677d303b19df356a2376614b3e1cb9973865fc04ca431"
+    },
+    "Ternary-Bonsai-2.5-27B-mmproj-BF16.gguf": {
+      "bytes": 931145856,
+      "sha256": "e287342d92332fa3577ed1d42e921dac9370c08da58ba9337fa450f6cc76cfd7"
+    }
+  },
+  "runtime_artifacts": {
+    "reference": {
+      "ggml-base.dll": {
+        "bytes": 749056,
+        "sha256": "d93b244d1f6e5e518b9ea48ea8c9d724a290bf6e84ce5939c01f6541e8b6ea1a"
+      },
+      "ggml-cpu.dll": {
+        "bytes": 1211392,
+        "sha256": "8eee8f54e90e89da38d33d68458a924a0acb824a1d57e902b5b49775c662c03e"
+      },
+      "ggml-cuda.dll": {
+        "bytes": 44006912,
+        "sha256": "a7d3b945f1fcd35ca5be905bba9c9838d2fed833a08535247fa7b4e60350516b"
+      },
+      "ggml.dll": {
+        "bytes": 62464,
+        "sha256": "ab5d8aa8f3813a24b2ad2681b310998c26c86c48e503ada3f4224227baac47d4"
+      },
+      "llama-common.dll": {
+        "bytes": 9150464,
+        "sha256": "c9803d686ad39d97693241ab9e2df883446a410e34c1666f2379c029c77f195b"
+      },
+      "llama-server-impl.dll": {
+        "bytes": 3768320,
+        "sha256": "d62ba79d4056f94947af035508b9470aa489eec7798aa0e5e788c1d56142b603"
+      },
+      "llama-server.exe": {
+        "bytes": 10240,
+        "sha256": "3a4ce45c30aeedf51f8f022c8e72044c9095c9e2ed30621f992eeb22927cce45"
+      },
+      "llama.dll": {
+        "bytes": 3183616,
+        "sha256": "f80ff1c63e60f149fc4b58c258c049c71c6dc64a6c1d87cb11259100eebb3b03"
+      },
+      "mtmd.dll": {
+        "bytes": 2733056,
+        "sha256": "f69b58726d48944553cfe19146b9d6a40a9c5b9257ec5c8b33515e5883df90ee"
+      },
+      "test-backend-ops.exe": {
+        "bytes": 1546240,
+        "sha256": "133c9e49c80537cc1225f1414580b227132fd2dce0d8ca354005486b7948a847"
+      }
+    },
+    "gate34control3packed": {
+      "ggml-base.dll": {
+        "bytes": 749056,
+        "sha256": "d93b244d1f6e5e518b9ea48ea8c9d724a290bf6e84ce5939c01f6541e8b6ea1a"
+      },
+      "ggml-cpu.dll": {
+        "bytes": 1211392,
+        "sha256": "8eee8f54e90e89da38d33d68458a924a0acb824a1d57e902b5b49775c662c03e"
+      },
+      "ggml-cuda.dll": {
+        "bytes": 44007424,
+        "sha256": "59e77e3896f64fb5cf29856e289f429c56be704815f57d7419f476f833a3c26f"
+      },
+      "ggml.dll": {
+        "bytes": 62464,
+        "sha256": "ab5d8aa8f3813a24b2ad2681b310998c26c86c48e503ada3f4224227baac47d4"
+      },
+      "llama-common.dll": {
+        "bytes": 9150464,
+        "sha256": "c9803d686ad39d97693241ab9e2df883446a410e34c1666f2379c029c77f195b"
+      },
+      "llama-server-impl.dll": {
+        "bytes": 3768320,
+        "sha256": "d62ba79d4056f94947af035508b9470aa489eec7798aa0e5e788c1d56142b603"
+      },
+      "llama-server.exe": {
+        "bytes": 10240,
+        "sha256": "3a4ce45c30aeedf51f8f022c8e72044c9095c9e2ed30621f992eeb22927cce45"
+      },
+      "llama.dll": {
+        "bytes": 3183616,
+        "sha256": "f80ff1c63e60f149fc4b58c258c049c71c6dc64a6c1d87cb11259100eebb3b03"
+      },
+      "mtmd.dll": {
+        "bytes": 2733056,
+        "sha256": "f69b58726d48944553cfe19146b9d6a40a9c5b9257ec5c8b33515e5883df90ee"
+      },
+      "test-backend-ops.exe": {
+        "bytes": 1546240,
+        "sha256": "133c9e49c80537cc1225f1414580b227132fd2dce0d8ca354005486b7948a847"
+      }
+    }
+  },
+  "nvcc_version": "nvcc: NVIDIA (R) Cuda compiler driver\nCopyright (c) 2005-2026 NVIDIA Corporation\nBuilt on Sun_Oct_12_19:25:36_Pacific_Standard_Time_2026\nCuda compilation tools, release 13.5, V13.5.37\nBuild cuda_13.5.r13.5/compiler.39125733_0",
+  "candidate_build_sha256": "59e77e3896f64fb5cf29856e289f429c56be704815f57d7419f476f833a3c26f",
+  "expected_cuda_dependencies": {
+    "cublas64_13.dll": {
+      "bytes": 55212656,
+      "sha256": "db5a1d5a0ed0ef126e005fc7449d3584353aaeb8739a18d716fe74be1254a3da"
+    },
+    "cublaslt64_13.dll": {
+      "bytes": 499102832,
+      "sha256": "ca478e1ea932f883ef4fc284f8f33d910079df4e77f9a2ec38d9b4387795f96f"
+    }
+  },
+  "removed_environment_keys": [
+    "CUDA_PATH",
+    "CUDA_PATH_V13_5"
+  ]
+}

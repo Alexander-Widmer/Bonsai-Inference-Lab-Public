@@ -1,0 +1,15 @@
+# V11.1/11.2 — vendor vs unchanged SM86 reference
+
+Backend correctness: PASS (18 executed cases).
+
+| Workload | Valid pairs | Vendor t/s | SM86 t/s | Paired mean delta | Exact output matches |
+|---|---:|---:|---:|---:|---:|
+| short | 2/2 | 57.09 | 56.45 | -1.08% | 2 |
+| long | 2/2 | 61.65 | 60.40 | -1.96% | 2 |
+| vision | 2/2 | 61.03 | 60.57 | -0.75% | 2 |
+
+Vision pairs require both responses to pass all 17 reference fields and have equal prompt token counts.
+Text fixed-length hashes are equivalence diagnostics, not general quality tests.
+Distinct vendor and local toolchains/DLL dependencies: full-runtime comparison, not an isolated kernel improvement.
+GPU joules include prompt and request wall time; missing energy coverage is not imputed.
+No automatic deployment. No hardware settings changed.

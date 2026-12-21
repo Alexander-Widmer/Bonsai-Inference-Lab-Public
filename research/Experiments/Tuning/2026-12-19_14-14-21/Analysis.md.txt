@@ -1,0 +1,13 @@
+# V25 — Gate34 text-only isolation
+
+| Projector | Workload | Mean t/s | Median | Min | Slow (<40) | Tokens/J | Headroom MiB | Exact | WDDM requests |
+|---|---|---:|---:|---:|---:|---:|---:|---|---:|
+| gpu-projector | short | 59.44 | 58.18 | 57.75 | 0/4 | 0.6131 | 233 | True | 3/4 |
+| gpu-projector | long | 68.43 | 67.14 | 66.17 | 0/4 | 0.4073 | 232 | True | 3/4 |
+| text-only | short | 59.11 | 58.74 | 58.07 | 0/4 | 0.6012 | 335 | True | 4/4 |
+| text-only | long | 68.24 | 67.94 | 67.53 | 0/4 | 0.4095 | 356 | True | 4/4 |
+
+**NO_CLEAR_TEXT_ONLY_BENEFIT**; slow runs 0/8 vs 0/8.
+No slow-run exclusions. WDDM process memory is optional and not proof of migration or paging.
+Both profiles retain 16K context. Equivalence is against observed V23 signatures; V22 evidence remains a prerequisite.
+Same Gate34 DLL, MTP and KV formats; no hardware or production changes.

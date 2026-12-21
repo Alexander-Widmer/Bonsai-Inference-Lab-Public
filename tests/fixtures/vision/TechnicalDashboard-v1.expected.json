@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "fixture": "TechnicalDashboard-v1.png",
+  "width": 1280,
+  "height": 800,
+  "mime_type": "image/png",
+  "sha256": "476855ee8327406b3f31fe58ed8380f8da04ad84e8f6c56fff5e7ba044737d9d",
+  "origin": "Original synthetic diagnostic screenshot drawn with Pillow; no real logs or personal data.",
+  "expected": {
+    "build_id": "0B17-I05",
+    "build_status": "FAILED",
+    "tests_passed": 7,
+    "tests_total": 8,
+    "power_limit_w": 100,
+    "fastest_run": "Run B",
+    "fastest_tps": 59.2,
+    "highest_vram_run": "Run C",
+    "highest_vram_mib": 7901,
+    "failed_run": "Run C",
+    "failed_marker_color": "red",
+    "error_code": "CS1002",
+    "error_file": "Cache.cs",
+    "error_line": 18,
+    "corrected_line": "return _cache[key];",
+    "speed_difference_tps": 44.5,
+    "compiler_panel_position": "right"
+  }
+}

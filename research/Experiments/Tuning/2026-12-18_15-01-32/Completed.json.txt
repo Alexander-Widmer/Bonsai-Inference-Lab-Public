@@ -1,0 +1,7 @@
+{
+  "schema": 15,
+  "complete": true,
+  "kind": "cuda-sustained-efficiency-v15",
+  "rows": 24,
+  "deploy": false
+}

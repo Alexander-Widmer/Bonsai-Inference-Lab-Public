@@ -1,0 +1,16 @@
+{
+  "id": "07-temperature",
+  "category": "OOP",
+  "description": "Implement immutable public sealed class Solution with constructor(double celsius), get-only double Celsius, Fahrenheit and Kelvin. Reject nonfinite or below absolute zero (-273.15) with ArgumentOutOfRangeException.",
+  "signature": "public sealed class Solution",
+  "reference": "public sealed class Solution { public double Celsius {get;} public double Fahrenheit=>Celsius*9/5+32; public double Kelvin=>Celsius+273.15; public Solution(double celsius){if(!double.IsFinite(celsius)||celsius< -273.15)throw new ArgumentOutOfRangeException(nameof(celsius));Celsius=celsius;} }",
+  "checks": [
+    "new Solution(0).Fahrenheit==32",
+    "Math.Abs(new Solution(100).Kelvin-373.15)<1e-9",
+    "new Solution(-273.15).Kelvin==0",
+    "Throws<ArgumentOutOfRangeException>(()=>new Solution(double.NaN))",
+    "Throws<ArgumentOutOfRangeException>(()=>new Solution(-274))",
+    "typeof(Solution).GetProperty(\"Celsius\")!.SetMethod==null"
+  ],
+  "starter": null
+}

@@ -1,0 +1,404 @@
+{
+  "kind": "cuda-profiling-v6",
+  "data": {
+    "cuda_gpu_kern_sum": {
+      "total_ns": 600457977.0,
+      "calls": 9002,
+      "unique": 65,
+      "top": [
+        {
+          "name": "void mul_mat_vec_ptq1_0_pt<(int)4, (int)4, (bool)1, (bool)1>(const void *, const void *, ggml_cuda_mm_fusion_args_device, float *, int, int, int, int, int, int, uint3, uint3, bool, const char *, int, int)",
+          "calls": 64,
+          "total_ns": 376075809.0,
+          "share_pct": 62.631495192876756
+        },
+        {
+          "name": "void mul_mat_vec_ptq1_0_pt<(int)3, (int)4, (bool)1, (bool)1>(const void *, const void *, ggml_cuda_mm_fusion_args_device, float *, int, int, int, int, int, int, uint3, uint3, bool, const char *, int, int)",
+          "calls": 128,
+          "total_ns": 55223053.0,
+          "share_pct": 9.196822278205824
+        },
+        {
+          "name": "void mul_mat_q<(ggml_type)143, (int)16, (bool)0, (ggml_prec)30, (bool)0>(const char *, const char *, const int *, const int *, const int *, float *, float *, const float *, ggml_glu_op, float, uint3, int, int, int, int, int, uint3, uint3, int, int, int, uint3, uint3, int, int, int, uint3)",
+          "calls": 400,
+          "total_ns": 47680480.0,
+          "share_pct": 7.940685581066067
+        },
+        {
+          "name": "void mul_mat_vec_ptq1_0_pt<(int)3, (int)4, (bool)1, (bool)0>(const void *, const void *, ggml_cuda_mm_fusion_args_device, float *, int, int, int, int, int, int, uint3, uint3, bool, const char *, int, int)",
+          "calls": 256,
+          "total_ns": 13171043.0,
+          "share_pct": 2.193499546097295
+        },
+        {
+          "name": "void mul_mat_vec_ptq1_0_pt<(int)1, (int)1, (bool)0, (bool)0>(const void *, const void *, ggml_cuda_mm_fusion_args_device, float *, int, int, int, int, int, int, uint3, uint3, bool, const char *, int, int)",
+          "calls": 156,
+          "total_ns": 11809928.0,
+          "share_pct": 1.966820069408454
+        },
+        {
+          "name": "void gated_delta_net_cuda<(int)128, (bool)0, (bool)1, (bool)1, (bool)0>(const float *, const float *, const float *, const float *, const float *, const float *, const float *, const float *, float *, float *, long long, long long, long long, long long, long long, long long, long long, long long, long long, long long, long long, long long, uint3, uint3, float, long long, int, const int *, long long)",
+          "calls": 288,
+          "total_ns": 10769391.0,
+          "share_pct": 1.793529507894272
+        },
+        {
+          "name": "void mul_mat_vec_ptq1_0_pt<(int)3, (int)4, (bool)0, (bool)0>(const void *, const void *, ggml_cuda_mm_fusion_args_device, float *, int, int, int, int, int, int, uint3, uint3, bool, const char *, int, int)",
+          "calls": 290,
+          "total_ns": 9761258.0,
+          "share_pct": 1.6256354938890254
+        },
+        {
+          "name": "void mul_mat_vec_ptq1_0_pt<(int)4, (int)4, (bool)1, (bool)0>(const void *, const void *, ggml_cuda_mm_fusion_args_device, float *, int, int, int, int, int, int, uint3, uint3, bool, const char *, int, int)",
+          "calls": 128,
+          "total_ns": 9039215.0,
+          "share_pct": 1.505386779131756
+        },
+        {
+          "name": "void mul_mat_vec_ptq1_0_pt<(int)1, (int)1, (bool)1, (bool)1>(const void *, const void *, ggml_cuda_mm_fusion_args_device, float *, int, int, int, int, int, int, uint3, uint3, bool, const char *, int, int)",
+          "calls": 65,
+          "total_ns": 7056116.0,
+          "share_pct": 1.1751223683052179
+        },
+        {
+          "name": "void mul_mat_vec_ptq1_0_pt<(int)2, (int)4, (bool)1, (bool)1>(const void *, const void *, ggml_cuda_mm_fusion_args_device, float *, int, int, int, int, int, int, uint3, uint3, bool, const char *, int, int)",
+          "calls": 63,
+          "total_ns": 6283505.0,
+          "share_pct": 1.0464520816916385
+        },
+        {
+          "name": "void mul_mat_vec_ptq1_0_pt<(int)2, (int)4, (bool)1, (bool)0>(const void *, const void *, ggml_cuda_mm_fusion_args_device, float *, int, int, int, int, int, int, uint3, uint3, bool, const char *, int, int)",
+          "calls": 126,
+          "total_ns": 5127509.0,
+          "share_pct": 0.8539330305208019
+        },
+        {
+          "name": "void mul_mat_vec_ptq1_0_pt<(int)1, (int)1, (bool)1, (bool)0>(const void *, const void *, ggml_cuda_mm_fusion_args_device, float *, int, int, int, int, int, int, uint3, uint3, bool, const char *, int, int)",
+          "calls": 129,
+          "total_ns": 4973110.0,
+          "share_pct": 0.8282194908703827
+        },
+        {
+          "name": "void mul_mat_vec_ptq1_0_pt<(int)4, (int)4, (bool)0, (bool)0>(const void *, const void *, ggml_cuda_mm_fusion_args_device, float *, int, int, int, int, int, int, uint3, uint3, bool, const char *, int, int)",
+          "calls": 144,
+          "total_ns": 4233207.0,
+          "share_pct": 0.7049963797882896
+        },
+        {
+          "name": "void fwht_quantize_q8_1<(int)1024, (int)512, (ggml_cuda_q8_1_layout)2, float, (bool)1>(const T4 *, const float *, void *, long long, long long, unsigned int, uint3, float)",
+          "calls": 1294,
+          "total_ns": 4172118.0,
+          "share_pct": 0.6948226453489184
+        },
+        {
+          "name": "void mul_mat_vec_ptq1_0_pt<(int)2, (int)4, (bool)0, (bool)0>(const void *, const void *, ggml_cuda_mm_fusion_args_device, float *, int, int, int, int, int, int, uint3, uint3, bool, const char *, int, int)",
+          "calls": 145,
+          "total_ns": 3743894.0,
+          "share_pct": 0.6235064140050554
+        },
+        {
+          "name": "void rms_norm_f32<(int)1024, (int)4, (bool)1, (bool)1, (bool)0, (bool)0>(const float *, float *, int, int, int, long long, long long, long long, float, const float *, long long, long long, long long, uint3, uint3, uint3, uint3, const float *, long long, long long, long long, uint3, uint3, uint3, uint3, float)",
+          "calls": 687,
+          "total_ns": 2649341.0,
+          "share_pct": 0.4412200522735332
+        },
+        {
+          "name": "void mul_mat_vec_q<(ggml_type)2, (int)4, (bool)0, (bool)0, (bool)0, (bool)0, (bool)0, (bool)0>(const void *, const void *, const int *, ggml_cuda_mm_fusion_args_device, float *, unsigned int, uint3, unsigned int, unsigned int, unsigned int, uint3, unsigned int, unsigned int, unsigned int, uint3, unsigned int, unsigned int, unsigned int, unsigned int)",
+          "calls": 24,
+          "total_ns": 2076092.0,
+          "share_pct": 0.3457514230009138
+        },
+        {
+          "name": "void scale_f32<float>(const T1 *, T1 *, float, float, long long)",
+          "calls": 192,
+          "total_ns": 1844383.0,
+          "share_pct": 0.3071627109052463
+        },
+        {
+          "name": "void mul_mat_vec_q<(ggml_type)2, (int)2, (bool)0, (bool)0, (bool)0, (bool)0, (bool)0, (bool)0>(const void *, const void *, const int *, ggml_cuda_mm_fusion_args_device, float *, unsigned int, uint3, unsigned int, unsigned int, unsigned int, uint3, unsigned int, unsigned int, unsigned int, uint3, unsigned int, unsigned int, unsigned int, unsigned int)",
+          "calls": 24,
+          "total_ns": 1786846.0,
+          "share_pct": 0.2975805249398827
+        },
+        {
+          "name": "void flash_attn_ext_f16<(int)256, (int)256, (int)8, (int)8, (bool)0, (bool)0, (bool)0, (ggml_type)8>(const char *, const char *, const char *, const char *, const char *, const int *, float *, float2 *, float, float, float, float, unsigned int, float, int, uint3, int, int, int, int, int, int, int, int, int, int, int, long long, int, int, long long, int, int, int, int, int, long long)",
+          "calls": 64,
+          "total_ns": 1741374.0,
+          "share_pct": 0.2900076386194799
+        },
+        {
+          "name": "void mul_mat_q_stream_k_fixup<(ggml_type)143, (int)16, (bool)0, (ggml_prec)30>(const int *, const int *, float *, float *, uint3, int, int, int, uint3, int, uint3, int, uint3)",
+          "calls": 400,
+          "total_ns": 1629694.0,
+          "share_pct": 0.2714085019141981
+        },
+        {
+          "name": "void ssm_conv_gdn_fused_f32<(int)4>(const float *, const int *, long long, const float *, long long, long long, const float *, int, float *, ggml_cuda_gdn_conv_snaps, int, float *, float *, int, int, int, float)",
+          "calls": 288,
+          "total_ns": 1335934.0,
+          "share_pct": 0.22248584433411567
+        },
+        {
+          "name": "void k_set_rows_quant<long long, block_q8_0, (int)32, &quantize_f32_q8_0_block>(const float *, const T1 *, T2 *, long long, long long, long long, long long, long long, long long, long long, long long, long long, long long, long long, long long, long long, long long, uint3, uint3, uint3, uint3, uint3)",
+          "calls": 192,
+          "total_ns": 1261919.0,
+          "share_pct": 0.21015941969907412
+        },
+        {
+          "name": "void mul_mat_vec_q<(ggml_type)2, (int)3, (bool)0, (bool)0, (bool)0, (bool)0, (bool)0, (bool)0>(const void *, const void *, const int *, ggml_cuda_mm_fusion_args_device, float *, unsigned int, uint3, unsigned int, unsigned int, unsigned int, uint3, unsigned int, unsigned int, unsigned int, uint3, unsigned int, unsigned int, unsigned int, unsigned int)",
+          "calls": 16,
+          "total_ns": 1259134.0,
+          "share_pct": 0.2096956070582771
+        },
+        {
+          "name": "void cpy_scalar<&cpy_1_scalar<float, float>>(const char *, char *, long long, long long, long long, long long, long long, long long, long long, long long, long long, long long, long long, long long, long long, long long, long long)",
+          "calls": 396,
+          "total_ns": 1231933.0,
+          "share_pct": 0.20516556481686976
+        },
+        {
+          "name": "void fwht_cuda_block<(int)1024, (int)256, float, (bool)1>(const T3 *, float *, long long, float, const float *, int)",
+          "calls": 256,
+          "total_ns": 1121087.0,
+          "share_pct": 0.18670532209450522
+        },
+        {
+          "name": "void unary_gated_op_kernel<&op_silu, float>(const T2 *, const T2 *, T2 *, long long, long long, long long, long long)",
+          "calls": 361,
+          "total_ns": 1080382.0,
+          "share_pct": 0.1799263297987629
+        },
+        {
+          "name": "void quantize_mmq_q8_1<(mmq_q8_1_ds_layout)0, (bool)0, (bool)0, (bool)0>(const float *, const int *, void *, long long, long long, long long, long long, long long, int, int, int, const float *, const float *, const float *)",
+          "calls": 400,
+          "total_ns": 1037279.0,
+          "share_pct": 0.1727479756672464
+        },
+        {
+          "name": "void cutlass::Kernel2<cutlass_80_tensorop_s1688gemm_64x64_16x6_tn_align4>(T1::Params)",
+          "calls": 96,
+          "total_ns": 984062.0,
+          "share_pct": 0.16388524054864875
+        },
+        {
+          "name": "void mul_mat_q<(ggml_type)2, (int)16, (bool)0, (ggml_prec)30, (bool)0>(const char *, const char *, const int *, const int *, const int *, float *, float *, const float *, ggml_glu_op, float, uint3, int, int, int, int, int, uint3, uint3, int, int, int, uint3, uint3, int, int, int, uint3)",
+          "calls": 8,
+          "total_ns": 949790.0,
+          "share_pct": 0.1581775971643058
+        }
+      ]
+    },
+    "cuda_api_sum": {
+      "total_ns": 7897323684.0,
+      "calls": 38633,
+      "unique": 39,
+      "top": [
+        {
+          "name": "cudaStreamSynchronize",
+          "calls": 7051,
+          "total_ns": 5987858466.0,
+          "share_pct": 75.82136310471125
+        },
+        {
+          "name": "cudaMemcpyAsync",
+          "calls": 5488,
+          "total_ns": 1541286781.0,
+          "share_pct": 19.516570963434756
+        },
+        {
+          "name": "cudaLaunchKernel",
+          "calls": 11607,
+          "total_ns": 126268800.0,
+          "share_pct": 1.5988809000677147
+        },
+        {
+          "name": "cudaMemGetInfo",
+          "calls": 22,
+          "total_ns": 82545888.0,
+          "share_pct": 1.0452387581281264
+        },
+        {
+          "name": "cudaGraphLaunch",
+          "calls": 1375,
+          "total_ns": 54616509.0,
+          "share_pct": 0.6915825054841452
+        },
+        {
+          "name": "cudaMallocHost",
+          "calls": 11,
+          "total_ns": 32033622.0,
+          "share_pct": 0.405626301792596
+        },
+        {
+          "name": "cudaLaunchKernelExC",
+          "calls": 96,
+          "total_ns": 18641875.0,
+          "share_pct": 0.23605306995037434
+        },
+        {
+          "name": "cuLibraryLoadData",
+          "calls": 7,
+          "total_ns": 17358863.0,
+          "share_pct": 0.21980690794235908
+        },
+        {
+          "name": "cudaMalloc",
+          "calls": 16,
+          "total_ns": 9582305.0,
+          "share_pct": 0.12133610553932057
+        },
+        {
+          "name": "cudaFreeHost",
+          "calls": 7,
+          "total_ns": 8806403.0,
+          "share_pct": 0.11151123282235217
+        },
+        {
+          "name": "cudaGraphInstantiate",
+          "calls": 15,
+          "total_ns": 6538505.0,
+          "share_pct": 0.0827939345229958
+        },
+        {
+          "name": "cudaFree",
+          "calls": 3,
+          "total_ns": 2766723.0,
+          "share_pct": 0.035033678632235735
+        },
+        {
+          "name": "cuKernelGetName",
+          "calls": 11607,
+          "total_ns": 2309331.0,
+          "share_pct": 0.029241944390334552
+        },
+        {
+          "name": "cuKernelGetFunction",
+          "calls": 96,
+          "total_ns": 2131449.0,
+          "share_pct": 0.0269895104377996
+        },
+        {
+          "name": "cuMemAddressReserve",
+          "calls": 2,
+          "total_ns": 951444.0,
+          "share_pct": 0.012047676378361296
+        },
+        {
+          "name": "cudaGraphDestroy",
+          "calls": 29,
+          "total_ns": 814580.0,
+          "share_pct": 0.010314633572007962
+        },
+        {
+          "name": "cuLaunchKernel",
+          "calls": 96,
+          "total_ns": 768086.0,
+          "share_pct": 0.009725902479546893
+        },
+        {
+          "name": "cudaGraphExecUpdate",
+          "calls": 15,
+          "total_ns": 632216.0,
+          "share_pct": 0.008005446215670144
+        },
+        {
+          "name": "cuMemCreate",
+          "calls": 4,
+          "total_ns": 369397.0,
+          "share_pct": 0.004677496007266352
+        },
+        {
+          "name": "cudaStreamBeginCapture",
+          "calls": 29,
+          "total_ns": 244045.0,
+          "share_pct": 0.0030902241033178854
+        },
+        {
+          "name": "cudaMemsetAsync",
+          "calls": 5,
+          "total_ns": 206054.0,
+          "share_pct": 0.0026091623978572133
+        },
+        {
+          "name": "cuGetProcAddress_v2",
+          "calls": 765,
+          "total_ns": 146871.0,
+          "share_pct": 0.0018597566197971734
+        },
+        {
+          "name": "cudaStreamEndCapture",
+          "calls": 29,
+          "total_ns": 102802.0,
+          "share_pct": 0.0013017321324726393
+        },
+        {
+          "name": "cuMemSetAccess",
+          "calls": 4,
+          "total_ns": 72405.0,
+          "share_pct": 0.0009168295855302567
+        },
+        {
+          "name": "cudaStreamCreateWithFlags",
+          "calls": 4,
+          "total_ns": 54257.0,
+          "share_pct": 0.0006870302164507304
+        },
+        {
+          "name": "cuLibraryGetKernel",
+          "calls": 14,
+          "total_ns": 50892.0,
+          "share_pct": 0.0006444208447870427
+        },
+        {
+          "name": "cudaGraphExecDestroy",
+          "calls": 1,
+          "total_ns": 46915.0,
+          "share_pct": 0.000594062012363124
+        },
+        {
+          "name": "cuStreamGetGreenCtx",
+          "calls": 194,
+          "total_ns": 32204.0,
+          "share_pct": 0.00040778371621319503
+        },
+        {
+          "name": "cudaEventCreateWithFlags",
+          "calls": 18,
+          "total_ns": 30694.0,
+          "share_pct": 0.00038866331466425936
+        },
+        {
+          "name": "cudaStreamDestroy",
+          "calls": 2,
+          "total_ns": 15321.0,
+          "share_pct": 0.0001940024318749957
+        }
+      ]
+    },
+    "cuda_gpu_mem_time_sum": {
+      "total_ns": 1392342428.0,
+      "calls": 5493,
+      "unique": 3,
+      "top": [
+        {
+          "name": "[CUDA memcpy Host-to-Device]",
+          "calls": 4450,
+          "total_ns": 1358795008.0,
+          "share_pct": 97.59057690655966
+        },
+        {
+          "name": "[CUDA memcpy Device-to-Host]",
+          "calls": 1038,
+          "total_ns": 27782441.0,
+          "share_pct": 1.9953741580587674
+        },
+        {
+          "name": "[CUDA memset]",
+          "calls": 5,
+          "total_ns": 5764979.0,
+          "share_pct": 0.414048935381577
+        }
+      ]
+    }
+  }
+}

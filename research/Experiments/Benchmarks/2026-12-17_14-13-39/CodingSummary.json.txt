@@ -1,0 +1,15 @@
+{
+  "task_runs": 1,
+  "first_pass": 0,
+  "final_pass": 0,
+  "first_compile": 0,
+  "final_compile": 0,
+  "repaired": 0,
+  "final_checks_passed": 0,
+  "final_checks_total": 4,
+  "mean_generation_tps": 52.547176520416905,
+  "research_calls": 1,
+  "research_successes": 1,
+  "research_seconds": 1.891,
+  "token_limit_attempts": 1
+}

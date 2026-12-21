@@ -1,0 +1,8 @@
+{
+  "schema": 24,
+  "complete": true,
+  "kind": "gate34-projector-offload-v24",
+  "rows": 24,
+  "decision": "EQUIVALENCE_FAILED",
+  "deploy": false
+}

@@ -1,0 +1,7 @@
+{
+  "schema": 17,
+  "complete": true,
+  "kind": "gate34-target-kv-v17",
+  "rows": 24,
+  "deploy": false
+}

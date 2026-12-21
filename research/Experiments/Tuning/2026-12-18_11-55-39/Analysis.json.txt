@@ -1,0 +1,3469 @@
+{
+  "kind": "cuda-rows2-counters-v13",
+  "data": [
+    {
+      "target": "control3",
+      "launch": {
+        "gridX": 640,
+        "gridY": 1,
+        "gridZ": 1,
+        "blockX": 128,
+        "blockY": 1,
+        "blockZ": 1,
+        "registersPerThread": 168,
+        "staticSharedMemory": 0,
+        "dynamicSharedMemory": 4704
+      },
+      "binary_symbol_sha256": "59e3b43704d9f67d07d36ab0643ae9e7eb7b0363d68481494cf7d76280c5f3f8",
+      "metrics": {
+        "l1tex__t_sectors_pipe_lsu_mem_local_op_ld.sum": {
+          "value": 0.0,
+          "unit": "sector"
+        },
+        "l1tex__t_sectors_pipe_lsu_mem_local_op_st.sum": {
+          "value": 0.0,
+          "unit": "sector"
+        },
+        "gpu__time_duration.sum": {
+          "value": 29696.0,
+          "unit": "ns"
+        },
+        "sm__warps_active.avg.pct_of_peak_sustained_active": {
+          "value": 19.65,
+          "unit": "%"
+        },
+        "sm__throughput.avg.pct_of_peak_sustained_elapsed": {
+          "value": 37.04,
+          "unit": "%"
+        },
+        "dram__throughput.avg.pct_of_peak_sustained_elapsed": {
+          "value": 63.22,
+          "unit": "%"
+        },
+        "dram__bytes_read.sum": {
+          "value": 7008768.0,
+          "unit": "byte"
+        },
+        "dram__bytes_write.sum": {
+          "value": 1153792.0,
+          "unit": "byte"
+        },
+        "l1tex__t_sector_hit_rate.pct": {
+          "value": 89.16,
+          "unit": "%"
+        },
+        "lts__t_sector_hit_rate.pct": {
+          "value": 23.82,
+          "unit": "%"
+        },
+        "smsp__warp_issue_stalled_long_scoreboard_per_warp_active.pct": {
+          "value": 24.22,
+          "unit": "%"
+        },
+        "smsp__warp_issue_stalled_short_scoreboard_per_warp_active.pct": {
+          "value": 0.24,
+          "unit": "%"
+        },
+        "smsp__warp_issue_stalled_wait_per_warp_active.pct": {
+          "value": 12.59,
+          "unit": "%"
+        }
+      },
+      "run": 1,
+      "request_status": "INTERRUPTED_BY_PROFILER_OR_TRANSPORT",
+      "reported_replay_pass_counts": [
+        9
+      ],
+      "profiler_warning_count": 3,
+      "report_format": ".ncu-repz",
+      "raw_encoding": "cp1252",
+      "report_sha256": "a40b5cd7116f2f7d1704446aa940f7dc247bdb141a04e7e753cfffa859042f14",
+      "raw_sha256": "9b08d241c913c9ff1f0839f88d3cab1564f1a1c3482783d862a476c8818a5205",
+      "runtime": "reference",
+      "possible_shapes": [
+        {
+          "blocks_per_row": 97,
+          "rows_per_cta": 4,
+          "min_rows": 2557,
+          "max_rows": 2560
+        },
+        {
+          "blocks_per_row": 48,
+          "rows_per_cta": 8,
+          "min_rows": 5113,
+          "max_rows": 5120
+        }
+      ],
+      "module_check": {
+        "verified_modules": [
+          "cublas64_13.dll",
+          "cublaslt64_13.dll",
+          "ggml-base.dll",
+          "ggml-cpu.dll",
+          "ggml-cuda.dll",
+          "ggml.dll",
+          "llama-common.dll",
+          "llama-server-impl.dll",
+          "llama-server.exe",
+          "llama.dll",
+          "mtmd.dll"
+        ],
+        "cuda_dependencies": {
+          "cublas64_13.dll": {
+            "bytes": 55212656,
+            "sha256": "db5a1d5a0ed0ef126e005fc7449d3584353aaeb8739a18d716fe74be1254a3da"
+          },
+          "cublaslt64_13.dll": {
+            "bytes": 499102832,
+            "sha256": "ca478e1ea932f883ef4fc284f8f33d910079df4e77f9a2ec38d9b4387795f96f"
+          }
+        }
+      }
+    },
+    {
+      "target": "control3",
+      "launch": {
+        "gridX": 320,
+        "gridY": 1,
+        "gridZ": 1,
+        "blockX": 128,
+        "blockY": 1,
+        "blockZ": 1,
+        "registersPerThread": 162,
+        "staticSharedMemory": 0,
+        "dynamicSharedMemory": 9408
+      },
+      "binary_symbol_sha256": "176a4031b5ec4b323f98060394a45bc773fb16c078809ed73231ca0b06f0fc92",
+      "metrics": {
+        "l1tex__t_sectors_pipe_lsu_mem_local_op_ld.sum": {
+          "value": 0.0,
+          "unit": "sector"
+        },
+        "l1tex__t_sectors_pipe_lsu_mem_local_op_st.sum": {
+          "value": 0.0,
+          "unit": "sector"
+        },
+        "gpu__time_duration.sum": {
+          "value": 27904.0,
+          "unit": "ns"
+        },
+        "sm__warps_active.avg.pct_of_peak_sustained_active": {
+          "value": 21.79,
+          "unit": "%"
+        },
+        "sm__throughput.avg.pct_of_peak_sustained_elapsed": {
+          "value": 41.83,
+          "unit": "%"
+        },
+        "dram__throughput.avg.pct_of_peak_sustained_elapsed": {
+          "value": 67.34,
+          "unit": "%"
+        },
+        "dram__bytes_read.sum": {
+          "value": 7003008.0,
+          "unit": "byte"
+        },
+        "dram__bytes_write.sum": {
+          "value": 1161216.0,
+          "unit": "byte"
+        },
+        "l1tex__t_sector_hit_rate.pct": {
+          "value": 92.15,
+          "unit": "%"
+        },
+        "lts__t_sector_hit_rate.pct": {
+          "value": 20.53,
+          "unit": "%"
+        },
+        "smsp__warp_issue_stalled_long_scoreboard_per_warp_active.pct": {
+          "value": 34.78,
+          "unit": "%"
+        },
+        "smsp__warp_issue_stalled_short_scoreboard_per_warp_active.pct": {
+          "value": 0.25,
+          "unit": "%"
+        },
+        "smsp__warp_issue_stalled_wait_per_warp_active.pct": {
+          "value": 13.62,
+          "unit": "%"
+        }
+      },
+      "run": 1,
+      "request_status": "INTERRUPTED_BY_PROFILER_OR_TRANSPORT",
+      "reported_replay_pass_counts": [
+        9
+      ],
+      "profiler_warning_count": 3,
+      "report_format": ".ncu-repz",
+      "raw_encoding": "cp1252",
+      "report_sha256": "7d32a4c66dac4c4f31587f4fa648e0f9919e7dedef08fbe9d41821f898fede67",
+      "raw_sha256": "713f7d154a5e1129cd8e98d088921b69d352c06808ee26b491745b40d80d836c",
+      "runtime": "rows2",
+      "possible_shapes": [
+        {
+          "blocks_per_row": 391,
+          "rows_per_cta": 2,
+          "min_rows": 639,
+          "max_rows": 640
+        },
+        {
+          "blocks_per_row": 48,
+          "rows_per_cta": 16,
+          "min_rows": 5105,
+          "max_rows": 5120
+        }
+      ],
+      "module_check": {
+        "verified_modules": [
+          "cublas64_13.dll",
+          "cublaslt64_13.dll",
+          "ggml-base.dll",
+          "ggml-cpu.dll",
+          "ggml-cuda.dll",
+          "ggml.dll",
+          "llama-common.dll",
+          "llama-server-impl.dll",
+          "llama-server.exe",
+          "llama.dll",
+          "mtmd.dll"
+        ],
+        "cuda_dependencies": {
+          "cublas64_13.dll": {
+            "bytes": 55212656,
+            "sha256": "db5a1d5a0ed0ef126e005fc7449d3584353aaeb8739a18d716fe74be1254a3da"
+          },
+          "cublaslt64_13.dll": {
+            "bytes": 499102832,
+            "sha256": "ca478e1ea932f883ef4fc284f8f33d910079df4e77f9a2ec38d9b4387795f96f"
+          }
+        }
+      }
+    },
+    {
+      "target": "gate4",
+      "launch": {
+        "gridX": 2902,
+        "gridY": 1,
+        "gridZ": 1,
+        "blockX": 128,
+        "blockY": 1,
+        "blockZ": 1,
+        "registersPerThread": 168,
+        "staticSharedMemory": 0,
+        "dynamicSharedMemory": 7872
+      },
+      "binary_symbol_sha256": "5390374d89f8444d61ef19738e9d4d9b64e8fd22134a957afef063db6ffc9137",
+      "metrics": {
+        "l1tex__t_sectors_pipe_lsu_mem_local_op_ld.sum": {
+          "value": 0.0,
+          "unit": "sector"
+        },
+        "l1tex__t_sectors_pipe_lsu_mem_local_op_st.sum": {
+          "value": 0.0,
+          "unit": "sector"
+        },
+        "gpu__time_duration.sum": {
+          "value": 127744.0,
+          "unit": "ns"
+        },
+        "sm__warps_active.avg.pct_of_peak_sustained_active": {
+          "value": 21.46,
+          "unit": "%"
+        },
+        "sm__throughput.avg.pct_of_peak_sustained_elapsed": {
+          "value": 59.46,
+          "unit": "%"
+        },
+        "dram__throughput.avg.pct_of_peak_sustained_elapsed": {
+          "value": 71.93,
+          "unit": "%"
+        },
+        "dram__bytes_read.sum": {
+          "value": 39439744.0,
+          "unit": "byte"
+        },
+        "dram__bytes_write.sum": {
+          "value": 499584.0,
+          "unit": "byte"
+        },
+        "l1tex__t_sector_hit_rate.pct": {
+          "value": 86.41,
+          "unit": "%"
+        },
+        "lts__t_sector_hit_rate.pct": {
+          "value": 44.52,
+          "unit": "%"
+        },
+        "smsp__warp_issue_stalled_long_scoreboard_per_warp_active.pct": {
+          "value": 15.68,
+          "unit": "%"
+        },
+        "smsp__warp_issue_stalled_short_scoreboard_per_warp_active.pct": {
+          "value": 1.22,
+          "unit": "%"
+        },
+        "smsp__warp_issue_stalled_wait_per_warp_active.pct": {
+          "value": 21.77,
+          "unit": "%"
+        }
+      },
+      "run": 1,
+      "request_status": "INTERRUPTED_BY_PROFILER_OR_TRANSPORT",
+      "reported_replay_pass_counts": [
+        8
+      ],
+      "profiler_warning_count": 3,
+      "report_format": ".ncu-repz",
+      "raw_encoding": "cp1252",
+      "report_sha256": "e136f9f87c4befa9ee963114b5fd653bcff9eaa1e21d47cd2f7dc2cbee13c846",
+      "raw_sha256": "6c229bc25b5cc86876f64c89bdf0d31de0199c30a5098215b8ec0d7517741569",
+      "runtime": "rows2",
+      "possible_shapes": [
+        {
+          "blocks_per_row": 122,
+          "rows_per_cta": 2,
+          "min_rows": 5803,
+          "max_rows": 5804
+        },
+        {
+          "blocks_per_row": 40,
+          "rows_per_cta": 6,
+          "min_rows": 17407,
+          "max_rows": 17412
+        }
+      ],
+      "module_check": {
+        "verified_modules": [
+          "cublas64_13.dll",
+          "cublaslt64_13.dll",
+          "ggml-base.dll",
+          "ggml-cpu.dll",
+          "ggml-cuda.dll",
+          "ggml.dll",
+          "llama-common.dll",
+          "llama-server-impl.dll",
+          "llama-server.exe",
+          "llama.dll",
+          "mtmd.dll"
+        ],
+        "cuda_dependencies": {
+          "cublas64_13.dll": {
+            "bytes": 55212656,
+            "sha256": "db5a1d5a0ed0ef126e005fc7449d3584353aaeb8739a18d716fe74be1254a3da"
+          },
+          "cublaslt64_13.dll": {
+            "bytes": 499102832,
+            "sha256": "ca478e1ea932f883ef4fc284f8f33d910079df4e77f9a2ec38d9b4387795f96f"
+          }
+        }
+      }
+    },
+    {
+      "target": "gate4",
+      "launch": {
+        "gridX": 1451,
+        "gridY": 1,
+        "gridZ": 1,
+        "blockX": 128,
+        "blockY": 1,
+        "blockZ": 1,
+        "registersPerThread": 168,
+        "staticSharedMemory": 0,
+        "dynamicSharedMemory": 15744
+      },
+      "binary_symbol_sha256": "378eb40dffaa2f98b76b84be942a2d4101b753f04774ab60f2e2878cf5d15b5c",
+      "metrics": {
+        "l1tex__t_sectors_pipe_lsu_mem_local_op_ld.sum": {
+          "value": 4200645.0,
+          "unit": "sector"
+        },
+        "l1tex__t_sectors_pipe_lsu_mem_local_op_st.sum": {
+          "value": 3482400.0,
+          "unit": "sector"
+        },
+        "gpu__time_duration.sum": {
+          "value": 584992.0,
+          "unit": "ns"
+        },
+        "sm__warps_active.avg.pct_of_peak_sustained_active": {
+          "value": 24.65,
+          "unit": "%"
+        },
+        "sm__throughput.avg.pct_of_peak_sustained_elapsed": {
+          "value": 15.52,
+          "unit": "%"
+        },
+        "dram__throughput.avg.pct_of_peak_sustained_elapsed": {
+          "value": 90.99,
+          "unit": "%"
+        },
+        "dram__bytes_read.sum": {
+          "value": 121182848.0,
+          "unit": "byte"
+        },
+        "dram__bytes_write.sum": {
+          "value": 110242560.0,
+          "unit": "byte"
+        },
+        "l1tex__t_sector_hit_rate.pct": {
+          "value": 52.35,
+          "unit": "%"
+        },
+        "lts__t_sector_hit_rate.pct": {
+          "value": 61.84,
+          "unit": "%"
+        },
+        "smsp__warp_issue_stalled_long_scoreboard_per_warp_active.pct": {
+          "value": 79.12,
+          "unit": "%"
+        },
+        "smsp__warp_issue_stalled_short_scoreboard_per_warp_active.pct": {
+          "value": 0.37,
+          "unit": "%"
+        },
+        "smsp__warp_issue_stalled_wait_per_warp_active.pct": {
+          "value": 3.84,
+          "unit": "%"
+        }
+      },
+      "run": 1,
+      "request_status": "INTERRUPTED_BY_PROFILER_OR_TRANSPORT",
+      "reported_replay_pass_counts": [
+        8
+      ],
+      "profiler_warning_count": 3,
+      "report_format": ".ncu-repz",
+      "raw_encoding": "cp1252",
+      "report_sha256": "13d50a6a7ff76eb8456dd87b51cdc8d1d262d7d3af8bef616e16255410083721",
+      "raw_sha256": "5edc83313561714b40a9e74461e7d6a4b2c00af37d06f8562e90520cdc1851ca",
+      "runtime": "reference",
+      "possible_shapes": [
+        {
+          "blocks_per_row": 122,
+          "rows_per_cta": 4,
+          "min_rows": 5801,
+          "max_rows": 5804
+        },
+        {
+          "blocks_per_row": 40,
+          "rows_per_cta": 12,
+          "min_rows": 17401,
+          "max_rows": 17412
+        }
+      ],
+      "module_check": {
+        "verified_modules": [
+          "cublas64_13.dll",
+          "cublaslt64_13.dll",
+          "ggml-base.dll",
+          "ggml-cpu.dll",
+          "ggml-cuda.dll",
+          "ggml.dll",
+          "llama-common.dll",
+          "llama-server-impl.dll",
+          "llama-server.exe",
+          "llama.dll",
+          "mtmd.dll"
+        ],
+        "cuda_dependencies": {
+          "cublas64_13.dll": {
+            "bytes": 55212656,
+            "sha256": "db5a1d5a0ed0ef126e005fc7449d3584353aaeb8739a18d716fe74be1254a3da"
+          },
+          "cublaslt64_13.dll": {
+            "bytes": 499102832,
+            "sha256": "ca478e1ea932f883ef4fc284f8f33d910079df4e77f9a2ec38d9b4387795f96f"
+          }
+        }
+      }
+    },
+    {
+      "target": "control4",
+      "launch": {
+        "gridX": 640,
+        "gridY": 1,
+        "gridZ": 1,
+        "blockX": 128,
+        "blockY": 1,
+        "blockZ": 1,
+        "registersPerThread": 168,
+        "staticSharedMemory": 0,
+        "dynamicSharedMemory": 6272
+      },
+      "binary_symbol_sha256": "e641b97b863c455a8bc212b579a3b7d0dfb52ec86b88a2fe6ee42d9a2774dea1",
+      "metrics": {
+        "l1tex__t_sectors_pipe_lsu_mem_local_op_ld.sum": {
+          "value": 0.0,
+          "unit": "sector"
+        },
+        "l1tex__t_sectors_pipe_lsu_mem_local_op_st.sum": {
+          "value": 0.0,
+          "unit": "sector"
+        },
+        "gpu__time_duration.sum": {
+          "value": 32928.0,
+          "unit": "ns"
+        },
+        "sm__warps_active.avg.pct_of_peak_sustained_active": {
+          "value": 20.25,
+          "unit": "%"
+        },
+        "sm__throughput.avg.pct_of_peak_sustained_elapsed": {
+          "value": 38.39,
+          "unit": "%"
+        },
+        "dram__throughput.avg.pct_of_peak_sustained_elapsed": {
+          "value": 61.08,
+          "unit": "%"
+        },
+        "dram__bytes_read.sum": {
+          "value": 7328384.0,
+          "unit": "byte"
+        },
+        "dram__bytes_write.sum": {
+          "value": 1408384.0,
+          "unit": "byte"
+        },
+        "l1tex__t_sector_hit_rate.pct": {
+          "value": 87.98,
+          "unit": "%"
+        },
+        "lts__t_sector_hit_rate.pct": {
+          "value": 36.8,
+          "unit": "%"
+        },
+        "smsp__warp_issue_stalled_long_scoreboard_per_warp_active.pct": {
+          "value": 22.8,
+          "unit": "%"
+        },
+        "smsp__warp_issue_stalled_short_scoreboard_per_warp_active.pct": {
+          "value": 0.2,
+          "unit": "%"
+        },
+        "smsp__warp_issue_stalled_wait_per_warp_active.pct": {
+          "value": 13.53,
+          "unit": "%"
+        }
+      },
+      "run": 1,
+      "request_status": "INTERRUPTED_BY_PROFILER_OR_TRANSPORT",
+      "reported_replay_pass_counts": [
+        8
+      ],
+      "profiler_warning_count": 3,
+      "report_format": ".ncu-repz",
+      "raw_encoding": "cp1252",
+      "report_sha256": "164121aa89415a6d87e38651ebb3e1573f5daf120c7f316411957339893b595d",
+      "raw_sha256": "2a9a84b5c059bd5c5ed3f107e7f070d47d6b4be16f020325c17e48e598d55c68",
+      "runtime": "reference",
+      "possible_shapes": [
+        {
+          "blocks_per_row": 97,
+          "rows_per_cta": 4,
+          "min_rows": 2557,
+          "max_rows": 2560
+        },
+        {
+          "blocks_per_row": 48,
+          "rows_per_cta": 8,
+          "min_rows": 5113,
+          "max_rows": 5120
+        }
+      ],
+      "module_check": {
+        "verified_modules": [
+          "cublas64_13.dll",
+          "cublaslt64_13.dll",
+          "ggml-base.dll",
+          "ggml-cpu.dll",
+          "ggml-cuda.dll",
+          "ggml.dll",
+          "llama-common.dll",
+          "llama-server-impl.dll",
+          "llama-server.exe",
+          "llama.dll",
+          "mtmd.dll"
+        ],
+        "cuda_dependencies": {
+          "cublas64_13.dll": {
+            "bytes": 55212656,
+            "sha256": "db5a1d5a0ed0ef126e005fc7449d3584353aaeb8739a18d716fe74be1254a3da"
+          },
+          "cublaslt64_13.dll": {
+            "bytes": 499102832,
+            "sha256": "ca478e1ea932f883ef4fc284f8f33d910079df4e77f9a2ec38d9b4387795f96f"
+          }
+        }
+      }
+    },
+    {
+      "target": "control4",
+      "launch": {
+        "gridX": 320,
+        "gridY": 1,
+        "gridZ": 1,
+        "blockX": 128,
+        "blockY": 1,
+        "blockZ": 1,
+        "registersPerThread": 167,
+        "staticSharedMemory": 0,
+        "dynamicSharedMemory": 12544
+      },
+      "binary_symbol_sha256": "c3b03ccd14b53c9dc0886351c1c826ea691157c07a2ed04ba6f2d988111f3a38",
+      "metrics": {
+        "l1tex__t_sectors_pipe_lsu_mem_local_op_ld.sum": {
+          "value": 0.0,
+          "unit": "sector"
+        },
+        "l1tex__t_sectors_pipe_lsu_mem_local_op_st.sum": {
+          "value": 0.0,
+          "unit": "sector"
+        },
+        "gpu__time_duration.sum": {
+          "value": 30752.0,
+          "unit": "ns"
+        },
+        "sm__warps_active.avg.pct_of_peak_sustained_active": {
+          "value": 22.08,
+          "unit": "%"
+        },
+        "sm__throughput.avg.pct_of_peak_sustained_elapsed": {
+          "value": 44.06,
+          "unit": "%"
+        },
+        "dram__throughput.avg.pct_of_peak_sustained_elapsed": {
+          "value": 61.46,
+          "unit": "%"
+        },
+        "dram__bytes_read.sum": {
+          "value": 7028096.0,
+          "unit": "byte"
+        },
+        "dram__bytes_write.sum": {
+          "value": 1183104.0,
+          "unit": "byte"
+        },
+        "l1tex__t_sector_hit_rate.pct": {
+          "value": 92.16,
+          "unit": "%"
+        },
+        "lts__t_sector_hit_rate.pct": {
+          "value": 30.02,
+          "unit": "%"
+        },
+        "smsp__warp_issue_stalled_long_scoreboard_per_warp_active.pct": {
+          "value": 27.58,
+          "unit": "%"
+        },
+        "smsp__warp_issue_stalled_short_scoreboard_per_warp_active.pct": {
+          "value": 0.28,
+          "unit": "%"
+        },
+        "smsp__warp_issue_stalled_wait_per_warp_active.pct": {
+          "value": 14.79,
+          "unit": "%"
+        }
+      },
+      "run": 1,
+      "request_status": "INTERRUPTED_BY_PROFILER_OR_TRANSPORT",
+      "reported_replay_pass_counts": [
+        8
+      ],
+      "profiler_warning_count": 3,
+      "report_format": ".ncu-repz",
+      "raw_encoding": "cp1252",
+      "report_sha256": "61306b8101d411d012df4a9caf5ff4e86da9f065d1f75d1742cece8c7210f502",
+      "raw_sha256": "7336efa83a55ae7990d16d323260cff6604c5dec1154e0a33e423506a8ee179b",
+      "runtime": "rows2",
+      "possible_shapes": [
+        {
+          "blocks_per_row": 391,
+          "rows_per_cta": 2,
+          "min_rows": 639,
+          "max_rows": 640
+        },
+        {
+          "blocks_per_row": 48,
+          "rows_per_cta": 16,
+          "min_rows": 5105,
+          "max_rows": 5120
+        }
+      ],
+      "module_check": {
+        "verified_modules": [
+          "cublas64_13.dll",
+          "cublaslt64_13.dll",
+          "ggml-base.dll",
+          "ggml-cpu.dll",
+          "ggml-cuda.dll",
+          "ggml.dll",
+          "llama-common.dll",
+          "llama-server-impl.dll",
+          "llama-server.exe",
+          "llama.dll",
+          "mtmd.dll"
+        ],
+        "cuda_dependencies": {
+          "cublas64_13.dll": {
+            "bytes": 55212656,
+            "sha256": "db5a1d5a0ed0ef126e005fc7449d3584353aaeb8739a18d716fe74be1254a3da"
+          },
+          "cublaslt64_13.dll": {
+            "bytes": 499102832,
+            "sha256": "ca478e1ea932f883ef4fc284f8f33d910079df4e77f9a2ec38d9b4387795f96f"
+          }
+        }
+      }
+    },
+    {
+      "target": "gate3",
+      "launch": {
+        "gridX": 2902,
+        "gridY": 1,
+        "gridZ": 1,
+        "blockX": 128,
+        "blockY": 1,
+        "blockZ": 1,
+        "registersPerThread": 163,
+        "staticSharedMemory": 0,
+        "dynamicSharedMemory": 5904
+      },
+      "binary_symbol_sha256": "81634f48fc396ec676f2a6a7d4412438183cb4eafb2ea9036682ec8a7657ab9b",
+      "metrics": {
+        "l1tex__t_sectors_pipe_lsu_mem_local_op_ld.sum": {
+          "value": 0.0,
+          "unit": "sector"
+        },
+        "l1tex__t_sectors_pipe_lsu_mem_local_op_st.sum": {
+          "value": 0.0,
+          "unit": "sector"
+        },
+        "gpu__time_duration.sum": {
+          "value": 107200.0,
+          "unit": "ns"
+        },
+        "sm__warps_active.avg.pct_of_peak_sustained_active": {
+          "value": 20.67,
+          "unit": "%"
+        },
+        "sm__throughput.avg.pct_of_peak_sustained_elapsed": {
+          "value": 60.46,
+          "unit": "%"
+        },
+        "dram__throughput.avg.pct_of_peak_sustained_elapsed": {
+          "value": 86.43,
+          "unit": "%"
+        },
+        "dram__bytes_read.sum": {
+          "value": 39884160.0,
+          "unit": "byte"
+        },
+        "dram__bytes_write.sum": {
+          "value": 389504.0,
+          "unit": "byte"
+        },
+        "l1tex__t_sector_hit_rate.pct": {
+          "value": 89.96,
+          "unit": "%"
+        },
+        "lts__t_sector_hit_rate.pct": {
+          "value": 16.6,
+          "unit": "%"
+        },
+        "smsp__warp_issue_stalled_long_scoreboard_per_warp_active.pct": {
+          "value": 20.17,
+          "unit": "%"
+        },
+        "smsp__warp_issue_stalled_short_scoreboard_per_warp_active.pct": {
+          "value": 1.37,
+          "unit": "%"
+        },
+        "smsp__warp_issue_stalled_wait_per_warp_active.pct": {
+          "value": 19.69,
+          "unit": "%"
+        }
+      },
+      "run": 1,
+      "request_status": "INTERRUPTED_BY_PROFILER_OR_TRANSPORT",
+      "reported_replay_pass_counts": [
+        8
+      ],
+      "profiler_warning_count": 3,
+      "report_format": ".ncu-repz",
+      "raw_encoding": "cp1252",
+      "report_sha256": "d50b4b44b97b5937ddd2dac53cebd16363d2ec819f80874454a729b2cc8b30da",
+      "raw_sha256": "9c561b84b66f77f0800104edcb513a113db5f758b5cbf8d148ed51b2db0478ad",
+      "runtime": "rows2",
+      "possible_shapes": [
+        {
+          "blocks_per_row": 122,
+          "rows_per_cta": 2,
+          "min_rows": 5803,
+          "max_rows": 5804
+        },
+        {
+          "blocks_per_row": 40,
+          "rows_per_cta": 6,
+          "min_rows": 17407,
+          "max_rows": 17412
+        }
+      ],
+      "module_check": {
+        "verified_modules": [
+          "cublas64_13.dll",
+          "cublaslt64_13.dll",
+          "ggml-base.dll",
+          "ggml-cpu.dll",
+          "ggml-cuda.dll",
+          "ggml.dll",
+          "llama-common.dll",
+          "llama-server-impl.dll",
+          "llama-server.exe",
+          "llama.dll",
+          "mtmd.dll"
+        ],
+        "cuda_dependencies": {
+          "cublas64_13.dll": {
+            "bytes": 55212656,
+            "sha256": "db5a1d5a0ed0ef126e005fc7449d3584353aaeb8739a18d716fe74be1254a3da"
+          },
+          "cublaslt64_13.dll": {
+            "bytes": 499102832,
+            "sha256": "ca478e1ea932f883ef4fc284f8f33d910079df4e77f9a2ec38d9b4387795f96f"
+          }
+        }
+      }
+    },
+    {
+      "target": "gate3",
+      "launch": {
+        "gridX": 1451,
+        "gridY": 1,
+        "gridZ": 1,
+        "blockX": 128,
+        "blockY": 1,
+        "blockZ": 1,
+        "registersPerThread": 168,
+        "staticSharedMemory": 0,
+        "dynamicSharedMemory": 11808
+      },
+      "binary_symbol_sha256": "4dc1f1d77d87fde1c89a6641287633b3b7224230480e3640ecb1f8aba0650d71",
+      "metrics": {
+        "l1tex__t_sectors_pipe_lsu_mem_local_op_ld.sum": {
+          "value": 544125.0,
+          "unit": "sector"
+        },
+        "l1tex__t_sectors_pipe_lsu_mem_local_op_st.sum": {
+          "value": 391770.0,
+          "unit": "sector"
+        },
+        "gpu__time_duration.sum": {
+          "value": 124576.0,
+          "unit": "ns"
+        },
+        "sm__warps_active.avg.pct_of_peak_sustained_active": {
+          "value": 23.44,
+          "unit": "%"
+        },
+        "sm__throughput.avg.pct_of_peak_sustained_elapsed": {
+          "value": 51.59,
+          "unit": "%"
+        },
+        "dram__throughput.avg.pct_of_peak_sustained_elapsed": {
+          "value": 84.8,
+          "unit": "%"
+        },
+        "dram__bytes_read.sum": {
+          "value": 39263488.0,
+          "unit": "byte"
+        },
+        "dram__bytes_write.sum": {
+          "value": 6662912.0,
+          "unit": "byte"
+        },
+        "l1tex__t_sector_hit_rate.pct": {
+          "value": 80.95,
+          "unit": "%"
+        },
+        "lts__t_sector_hit_rate.pct": {
+          "value": 51.04,
+          "unit": "%"
+        },
+        "smsp__warp_issue_stalled_long_scoreboard_per_warp_active.pct": {
+          "value": 39.62,
+          "unit": "%"
+        },
+        "smsp__warp_issue_stalled_short_scoreboard_per_warp_active.pct": {
+          "value": 0.87,
+          "unit": "%"
+        },
+        "smsp__warp_issue_stalled_wait_per_warp_active.pct": {
+          "value": 12.7,
+          "unit": "%"
+        }
+      },
+      "run": 1,
+      "request_status": "INTERRUPTED_BY_PROFILER_OR_TRANSPORT",
+      "reported_replay_pass_counts": [
+        8
+      ],
+      "profiler_warning_count": 3,
+      "report_format": ".ncu-repz",
+      "raw_encoding": "cp1252",
+      "report_sha256": "a5d07dee94b87f254a86ebbd27403a3bd3aa2cd0b6f7e368409f0a30e687b9b1",
+      "raw_sha256": "467393f8f82d2d8989f9fe28be62be55abc871706439ec0ebb5de437e03c62e8",
+      "runtime": "reference",
+      "possible_shapes": [
+        {
+          "blocks_per_row": 122,
+          "rows_per_cta": 4,
+          "min_rows": 5801,
+          "max_rows": 5804
+        },
+        {
+          "blocks_per_row": 40,
+          "rows_per_cta": 12,
+          "min_rows": 17401,
+          "max_rows": 17412
+        }
+      ],
+      "module_check": {
+        "verified_modules": [
+          "cublas64_13.dll",
+          "cublaslt64_13.dll",
+          "ggml-base.dll",
+          "ggml-cpu.dll",
+          "ggml-cuda.dll",
+          "ggml.dll",
+          "llama-common.dll",
+          "llama-server-impl.dll",
+          "llama-server.exe",
+          "llama.dll",
+          "mtmd.dll"
+        ],
+        "cuda_dependencies": {
+          "cublas64_13.dll": {
+            "bytes": 55212656,
+            "sha256": "db5a1d5a0ed0ef126e005fc7449d3584353aaeb8739a18d716fe74be1254a3da"
+          },
+          "cublaslt64_13.dll": {
+            "bytes": 499102832,
+            "sha256": "ca478e1ea932f883ef4fc284f8f33d910079df4e77f9a2ec38d9b4387795f96f"
+          }
+        }
+      }
+    },
+    {
+      "target": "control4",
+      "launch": {
+        "gridX": 320,
+        "gridY": 1,
+        "gridZ": 1,
+        "blockX": 128,
+        "blockY": 1,
+        "blockZ": 1,
+        "registersPerThread": 167,
+        "staticSharedMemory": 0,
+        "dynamicSharedMemory": 12544
+      },
+      "binary_symbol_sha256": "c3b03ccd14b53c9dc0886351c1c826ea691157c07a2ed04ba6f2d988111f3a38",
+      "metrics": {
+        "l1tex__t_sectors_pipe_lsu_mem_local_op_ld.sum": {
+          "value": 0.0,
+          "unit": "sector"
+        },
+        "l1tex__t_sectors_pipe_lsu_mem_local_op_st.sum": {
+          "value": 0.0,
+          "unit": "sector"
+        },
+        "gpu__time_duration.sum": {
+          "value": 29536.0,
+          "unit": "ns"
+        },
+        "sm__warps_active.avg.pct_of_peak_sustained_active": {
+          "value": 21.65,
+          "unit": "%"
+        },
+        "sm__throughput.avg.pct_of_peak_sustained_elapsed": {
+          "value": 45.9,
+          "unit": "%"
+        },
+        "dram__throughput.avg.pct_of_peak_sustained_elapsed": {
+          "value": 64.05,
+          "unit": "%"
+        },
+        "dram__bytes_read.sum": {
+          "value": 7035008.0,
+          "unit": "byte"
+        },
+        "dram__bytes_write.sum": {
+          "value": 1187584.0,
+          "unit": "byte"
+        },
+        "l1tex__t_sector_hit_rate.pct": {
+          "value": 92.14,
+          "unit": "%"
+        },
+        "lts__t_sector_hit_rate.pct": {
+          "value": 31.71,
+          "unit": "%"
+        },
+        "smsp__warp_issue_stalled_long_scoreboard_per_warp_active.pct": {
+          "value": 27.72,
+          "unit": "%"
+        },
+        "smsp__warp_issue_stalled_short_scoreboard_per_warp_active.pct": {
+          "value": 0.28,
+          "unit": "%"
+        },
+        "smsp__warp_issue_stalled_wait_per_warp_active.pct": {
+          "value": 14.74,
+          "unit": "%"
+        }
+      },
+      "run": 2,
+      "request_status": "INTERRUPTED_BY_PROFILER_OR_TRANSPORT",
+      "reported_replay_pass_counts": [
+        9
+      ],
+      "profiler_warning_count": 3,
+      "report_format": ".ncu-repz",
+      "raw_encoding": "cp1252",
+      "report_sha256": "b9dc54d6afd6c7ebfa4a6a30514030e2675097de606e8580a76e3e4e2eee9702",
+      "raw_sha256": "d93e5d4541a9088c0d903e42333a80c3864312948420b8e72fb751061203c487",
+      "runtime": "rows2",
+      "possible_shapes": [
+        {
+          "blocks_per_row": 391,
+          "rows_per_cta": 2,
+          "min_rows": 639,
+          "max_rows": 640
+        },
+        {
+          "blocks_per_row": 48,
+          "rows_per_cta": 16,
+          "min_rows": 5105,
+          "max_rows": 5120
+        }
+      ],
+      "module_check": {
+        "verified_modules": [
+          "cublas64_13.dll",
+          "cublaslt64_13.dll",
+          "ggml-base.dll",
+          "ggml-cpu.dll",
+          "ggml-cuda.dll",
+          "ggml.dll",
+          "llama-common.dll",
+          "llama-server-impl.dll",
+          "llama-server.exe",
+          "llama.dll",
+          "mtmd.dll"
+        ],
+        "cuda_dependencies": {
+          "cublas64_13.dll": {
+            "bytes": 55212656,
+            "sha256": "db5a1d5a0ed0ef126e005fc7449d3584353aaeb8739a18d716fe74be1254a3da"
+          },
+          "cublaslt64_13.dll": {
+            "bytes": 499102832,
+            "sha256": "ca478e1ea932f883ef4fc284f8f33d910079df4e77f9a2ec38d9b4387795f96f"
+          }
+        }
+      }
+    },
+    {
+      "target": "control4",
+      "launch": {
+        "gridX": 640,
+        "gridY": 1,
+        "gridZ": 1,
+        "blockX": 128,
+        "blockY": 1,
+        "blockZ": 1,
+        "registersPerThread": 168,
+        "staticSharedMemory": 0,
+        "dynamicSharedMemory": 6272
+      },
+      "binary_symbol_sha256": "e641b97b863c455a8bc212b579a3b7d0dfb52ec86b88a2fe6ee42d9a2774dea1",
+      "metrics": {
+        "l1tex__t_sectors_pipe_lsu_mem_local_op_ld.sum": {
+          "value": 0.0,
+          "unit": "sector"
+        },
+        "l1tex__t_sectors_pipe_lsu_mem_local_op_st.sum": {
+          "value": 0.0,
+          "unit": "sector"
+        },
+        "gpu__time_duration.sum": {
+          "value": 32128.0,
+          "unit": "ns"
+        },
+        "sm__warps_active.avg.pct_of_peak_sustained_active": {
+          "value": 20.35,
+          "unit": "%"
+        },
+        "sm__throughput.avg.pct_of_peak_sustained_elapsed": {
+          "value": 39.42,
+          "unit": "%"
+        },
+        "dram__throughput.avg.pct_of_peak_sustained_elapsed": {
+          "value": 52.0,
+          "unit": "%"
+        },
+        "dram__bytes_read.sum": {
+          "value": 7039104.0,
+          "unit": "byte"
+        },
+        "dram__bytes_write.sum": {
+          "value": 219520.0,
+          "unit": "byte"
+        },
+        "l1tex__t_sector_hit_rate.pct": {
+          "value": 87.99,
+          "unit": "%"
+        },
+        "lts__t_sector_hit_rate.pct": {
+          "value": 37.34,
+          "unit": "%"
+        },
+        "smsp__warp_issue_stalled_long_scoreboard_per_warp_active.pct": {
+          "value": 22.02,
+          "unit": "%"
+        },
+        "smsp__warp_issue_stalled_short_scoreboard_per_warp_active.pct": {
+          "value": 0.2,
+          "unit": "%"
+        },
+        "smsp__warp_issue_stalled_wait_per_warp_active.pct": {
+          "value": 13.66,
+          "unit": "%"
+        }
+      },
+      "run": 2,
+      "request_status": "INTERRUPTED_BY_PROFILER_OR_TRANSPORT",
+      "reported_replay_pass_counts": [
+        8
+      ],
+      "profiler_warning_count": 3,
+      "report_format": ".ncu-repz",
+      "raw_encoding": "cp1252",
+      "report_sha256": "1bd7c0bef08d001c923b59ed8fc754429899f8ba654106580330776d5d897b9b",
+      "raw_sha256": "81e4b79f421f77b0ef29d74a1cfdfa0083076b9f9bf99cdabb8d31f2e448034c",
+      "runtime": "reference",
+      "possible_shapes": [
+        {
+          "blocks_per_row": 97,
+          "rows_per_cta": 4,
+          "min_rows": 2557,
+          "max_rows": 2560
+        },
+        {
+          "blocks_per_row": 48,
+          "rows_per_cta": 8,
+          "min_rows": 5113,
+          "max_rows": 5120
+        }
+      ],
+      "module_check": {
+        "verified_modules": [
+          "cublas64_13.dll",
+          "cublaslt64_13.dll",
+          "ggml-base.dll",
+          "ggml-cpu.dll",
+          "ggml-cuda.dll",
+          "ggml.dll",
+          "llama-common.dll",
+          "llama-server-impl.dll",
+          "llama-server.exe",
+          "llama.dll",
+          "mtmd.dll"
+        ],
+        "cuda_dependencies": {
+          "cublas64_13.dll": {
+            "bytes": 55212656,
+            "sha256": "db5a1d5a0ed0ef126e005fc7449d3584353aaeb8739a18d716fe74be1254a3da"
+          },
+          "cublaslt64_13.dll": {
+            "bytes": 499102832,
+            "sha256": "ca478e1ea932f883ef4fc284f8f33d910079df4e77f9a2ec38d9b4387795f96f"
+          }
+        }
+      }
+    },
+    {
+      "target": "control3",
+      "launch": {
+        "gridX": 640,
+        "gridY": 1,
+        "gridZ": 1,
+        "blockX": 128,
+        "blockY": 1,
+        "blockZ": 1,
+        "registersPerThread": 168,
+        "staticSharedMemory": 0,
+        "dynamicSharedMemory": 4704
+      },
+      "binary_symbol_sha256": "59e3b43704d9f67d07d36ab0643ae9e7eb7b0363d68481494cf7d76280c5f3f8",
+      "metrics": {
+        "l1tex__t_sectors_pipe_lsu_mem_local_op_ld.sum": {
+          "value": 0.0,
+          "unit": "sector"
+        },
+        "l1tex__t_sectors_pipe_lsu_mem_local_op_st.sum": {
+          "value": 0.0,
+          "unit": "sector"
+        },
+        "gpu__time_duration.sum": {
+          "value": 27776.0,
+          "unit": "ns"
+        },
+        "sm__warps_active.avg.pct_of_peak_sustained_active": {
+          "value": 19.92,
+          "unit": "%"
+        },
+        "sm__throughput.avg.pct_of_peak_sustained_elapsed": {
+          "value": 40.01,
+          "unit": "%"
+        },
+        "dram__throughput.avg.pct_of_peak_sustained_elapsed": {
+          "value": 59.67,
+          "unit": "%"
+        },
+        "dram__bytes_read.sum": {
+          "value": 7018240.0,
+          "unit": "byte"
+        },
+        "dram__bytes_write.sum": {
+          "value": 182272.0,
+          "unit": "byte"
+        },
+        "l1tex__t_sector_hit_rate.pct": {
+          "value": 89.24,
+          "unit": "%"
+        },
+        "lts__t_sector_hit_rate.pct": {
+          "value": 22.59,
+          "unit": "%"
+        },
+        "smsp__warp_issue_stalled_long_scoreboard_per_warp_active.pct": {
+          "value": 25.3,
+          "unit": "%"
+        },
+        "smsp__warp_issue_stalled_short_scoreboard_per_warp_active.pct": {
+          "value": 0.24,
+          "unit": "%"
+        },
+        "smsp__warp_issue_stalled_wait_per_warp_active.pct": {
+          "value": 12.38,
+          "unit": "%"
+        }
+      },
+      "run": 2,
+      "request_status": "INTERRUPTED_BY_PROFILER_OR_TRANSPORT",
+      "reported_replay_pass_counts": [
+        8
+      ],
+      "profiler_warning_count": 3,
+      "report_format": ".ncu-repz",
+      "raw_encoding": "cp1252",
+      "report_sha256": "cf8143ecef52ce8b58843b6321414be99688309e7db1c7e51bfb6ae5a1bbe228",
+      "raw_sha256": "b9c7de0ed9cfa1e7b980a719a8750ed31c2d889798c95c63061fb8059307a9e5",
+      "runtime": "reference",
+      "possible_shapes": [
+        {
+          "blocks_per_row": 97,
+          "rows_per_cta": 4,
+          "min_rows": 2557,
+          "max_rows": 2560
+        },
+        {
+          "blocks_per_row": 48,
+          "rows_per_cta": 8,
+          "min_rows": 5113,
+          "max_rows": 5120
+        }
+      ],
+      "module_check": {
+        "verified_modules": [
+          "cublas64_13.dll",
+          "cublaslt64_13.dll",
+          "ggml-base.dll",
+          "ggml-cpu.dll",
+          "ggml-cuda.dll",
+          "ggml.dll",
+          "llama-common.dll",
+          "llama-server-impl.dll",
+          "llama-server.exe",
+          "llama.dll",
+          "mtmd.dll"
+        ],
+        "cuda_dependencies": {
+          "cublas64_13.dll": {
+            "bytes": 55212656,
+            "sha256": "db5a1d5a0ed0ef126e005fc7449d3584353aaeb8739a18d716fe74be1254a3da"
+          },
+          "cublaslt64_13.dll": {
+            "bytes": 499102832,
+            "sha256": "ca478e1ea932f883ef4fc284f8f33d910079df4e77f9a2ec38d9b4387795f96f"
+          }
+        }
+      }
+    },
+    {
+      "target": "control3",
+      "launch": {
+        "gridX": 320,
+        "gridY": 1,
+        "gridZ": 1,
+        "blockX": 128,
+        "blockY": 1,
+        "blockZ": 1,
+        "registersPerThread": 162,
+        "staticSharedMemory": 0,
+        "dynamicSharedMemory": 9408
+      },
+      "binary_symbol_sha256": "176a4031b5ec4b323f98060394a45bc773fb16c078809ed73231ca0b06f0fc92",
+      "metrics": {
+        "l1tex__t_sectors_pipe_lsu_mem_local_op_ld.sum": {
+          "value": 0.0,
+          "unit": "sector"
+        },
+        "l1tex__t_sectors_pipe_lsu_mem_local_op_st.sum": {
+          "value": 0.0,
+          "unit": "sector"
+        },
+        "gpu__time_duration.sum": {
+          "value": 27040.0,
+          "unit": "ns"
+        },
+        "sm__warps_active.avg.pct_of_peak_sustained_active": {
+          "value": 22.01,
+          "unit": "%"
+        },
+        "sm__throughput.avg.pct_of_peak_sustained_elapsed": {
+          "value": 43.6,
+          "unit": "%"
+        },
+        "dram__throughput.avg.pct_of_peak_sustained_elapsed": {
+          "value": 61.6,
+          "unit": "%"
+        },
+        "dram__bytes_read.sum": {
+          "value": 7043584.0,
+          "unit": "byte"
+        },
+        "dram__bytes_write.sum": {
+          "value": 182272.0,
+          "unit": "byte"
+        },
+        "l1tex__t_sector_hit_rate.pct": {
+          "value": 92.15,
+          "unit": "%"
+        },
+        "lts__t_sector_hit_rate.pct": {
+          "value": 19.96,
+          "unit": "%"
+        },
+        "smsp__warp_issue_stalled_long_scoreboard_per_warp_active.pct": {
+          "value": 34.12,
+          "unit": "%"
+        },
+        "smsp__warp_issue_stalled_short_scoreboard_per_warp_active.pct": {
+          "value": 0.25,
+          "unit": "%"
+        },
+        "smsp__warp_issue_stalled_wait_per_warp_active.pct": {
+          "value": 13.82,
+          "unit": "%"
+        }
+      },
+      "run": 2,
+      "request_status": "INTERRUPTED_BY_PROFILER_OR_TRANSPORT",
+      "reported_replay_pass_counts": [
+        8
+      ],
+      "profiler_warning_count": 3,
+      "report_format": ".ncu-repz",
+      "raw_encoding": "cp1252",
+      "report_sha256": "d7c62cd97c69cf174a35342065d60af97c325e489a674704113decb93d6ea1e2",
+      "raw_sha256": "079af2343f40bae9eeb929fb8f6e1916c01346c5eadeef2074e3363b2b8125e4",
+      "runtime": "rows2",
+      "possible_shapes": [
+        {
+          "blocks_per_row": 391,
+          "rows_per_cta": 2,
+          "min_rows": 639,
+          "max_rows": 640
+        },
+        {
+          "blocks_per_row": 48,
+          "rows_per_cta": 16,
+          "min_rows": 5105,
+          "max_rows": 5120
+        }
+      ],
+      "module_check": {
+        "verified_modules": [
+          "cublas64_13.dll",
+          "cublaslt64_13.dll",
+          "ggml-base.dll",
+          "ggml-cpu.dll",
+          "ggml-cuda.dll",
+          "ggml.dll",
+          "llama-common.dll",
+          "llama-server-impl.dll",
+          "llama-server.exe",
+          "llama.dll",
+          "mtmd.dll"
+        ],
+        "cuda_dependencies": {
+          "cublas64_13.dll": {
+            "bytes": 55212656,
+            "sha256": "db5a1d5a0ed0ef126e005fc7449d3584353aaeb8739a18d716fe74be1254a3da"
+          },
+          "cublaslt64_13.dll": {
+            "bytes": 499102832,
+            "sha256": "ca478e1ea932f883ef4fc284f8f33d910079df4e77f9a2ec38d9b4387795f96f"
+          }
+        }
+      }
+    },
+    {
+      "target": "gate3",
+      "launch": {
+        "gridX": 2902,
+        "gridY": 1,
+        "gridZ": 1,
+        "blockX": 128,
+        "blockY": 1,
+        "blockZ": 1,
+        "registersPerThread": 163,
+        "staticSharedMemory": 0,
+        "dynamicSharedMemory": 5904
+      },
+      "binary_symbol_sha256": "81634f48fc396ec676f2a6a7d4412438183cb4eafb2ea9036682ec8a7657ab9b",
+      "metrics": {
+        "l1tex__t_sectors_pipe_lsu_mem_local_op_ld.sum": {
+          "value": 0.0,
+          "unit": "sector"
+        },
+        "l1tex__t_sectors_pipe_lsu_mem_local_op_st.sum": {
+          "value": 0.0,
+          "unit": "sector"
+        },
+        "gpu__time_duration.sum": {
+          "value": 106912.0,
+          "unit": "ns"
+        },
+        "sm__warps_active.avg.pct_of_peak_sustained_active": {
+          "value": 20.55,
+          "unit": "%"
+        },
+        "sm__throughput.avg.pct_of_peak_sustained_elapsed": {
+          "value": 60.66,
+          "unit": "%"
+        },
+        "dram__throughput.avg.pct_of_peak_sustained_elapsed": {
+          "value": 84.84,
+          "unit": "%"
+        },
+        "dram__bytes_read.sum": {
+          "value": 39090816.0,
+          "unit": "byte"
+        },
+        "dram__bytes_write.sum": {
+          "value": 343936.0,
+          "unit": "byte"
+        },
+        "l1tex__t_sector_hit_rate.pct": {
+          "value": 89.92,
+          "unit": "%"
+        },
+        "lts__t_sector_hit_rate.pct": {
+          "value": 17.4,
+          "unit": "%"
+        },
+        "smsp__warp_issue_stalled_long_scoreboard_per_warp_active.pct": {
+          "value": 21.59,
+          "unit": "%"
+        },
+        "smsp__warp_issue_stalled_short_scoreboard_per_warp_active.pct": {
+          "value": 1.38,
+          "unit": "%"
+        },
+        "smsp__warp_issue_stalled_wait_per_warp_active.pct": {
+          "value": 19.52,
+          "unit": "%"
+        }
+      },
+      "run": 2,
+      "request_status": "INTERRUPTED_BY_PROFILER_OR_TRANSPORT",
+      "reported_replay_pass_counts": [
+        8
+      ],
+      "profiler_warning_count": 3,
+      "report_format": ".ncu-repz",
+      "raw_encoding": "cp1252",
+      "report_sha256": "a3a891f1919f27b25704f2ba1a14ae5932699c169aa18bf190fb6a769ba45986",
+      "raw_sha256": "f35c7dc0c9d15c1ae483e14c09f3abb93d24fa4f6e63b04e5ce6d91278978fd3",
+      "runtime": "rows2",
+      "possible_shapes": [
+        {
+          "blocks_per_row": 122,
+          "rows_per_cta": 2,
+          "min_rows": 5803,
+          "max_rows": 5804
+        },
+        {
+          "blocks_per_row": 40,
+          "rows_per_cta": 6,
+          "min_rows": 17407,
+          "max_rows": 17412
+        }
+      ],
+      "module_check": {
+        "verified_modules": [
+          "cublas64_13.dll",
+          "cublaslt64_13.dll",
+          "ggml-base.dll",
+          "ggml-cpu.dll",
+          "ggml-cuda.dll",
+          "ggml.dll",
+          "llama-common.dll",
+          "llama-server-impl.dll",
+          "llama-server.exe",
+          "llama.dll",
+          "mtmd.dll"
+        ],
+        "cuda_dependencies": {
+          "cublas64_13.dll": {
+            "bytes": 55212656,
+            "sha256": "db5a1d5a0ed0ef126e005fc7449d3584353aaeb8739a18d716fe74be1254a3da"
+          },
+          "cublaslt64_13.dll": {
+            "bytes": 499102832,
+            "sha256": "ca478e1ea932f883ef4fc284f8f33d910079df4e77f9a2ec38d9b4387795f96f"
+          }
+        }
+      }
+    },
+    {
+      "target": "gate3",
+      "launch": {
+        "gridX": 1451,
+        "gridY": 1,
+        "gridZ": 1,
+        "blockX": 128,
+        "blockY": 1,
+        "blockZ": 1,
+        "registersPerThread": 168,
+        "staticSharedMemory": 0,
+        "dynamicSharedMemory": 11808
+      },
+      "binary_symbol_sha256": "4dc1f1d77d87fde1c89a6641287633b3b7224230480e3640ecb1f8aba0650d71",
+      "metrics": {
+        "l1tex__t_sectors_pipe_lsu_mem_local_op_ld.sum": {
+          "value": 544125.0,
+          "unit": "sector"
+        },
+        "l1tex__t_sectors_pipe_lsu_mem_local_op_st.sum": {
+          "value": 391770.0,
+          "unit": "sector"
+        },
+        "gpu__time_duration.sum": {
+          "value": 124768.0,
+          "unit": "ns"
+        },
+        "sm__warps_active.avg.pct_of_peak_sustained_active": {
+          "value": 23.45,
+          "unit": "%"
+        },
+        "sm__throughput.avg.pct_of_peak_sustained_elapsed": {
+          "value": 51.46,
+          "unit": "%"
+        },
+        "dram__throughput.avg.pct_of_peak_sustained_elapsed": {
+          "value": 85.22,
+          "unit": "%"
+        },
+        "dram__bytes_read.sum": {
+          "value": 39289984.0,
+          "unit": "byte"
+        },
+        "dram__bytes_write.sum": {
+          "value": 6924544.0,
+          "unit": "byte"
+        },
+        "l1tex__t_sector_hit_rate.pct": {
+          "value": 80.98,
+          "unit": "%"
+        },
+        "lts__t_sector_hit_rate.pct": {
+          "value": 50.95,
+          "unit": "%"
+        },
+        "smsp__warp_issue_stalled_long_scoreboard_per_warp_active.pct": {
+          "value": 37.02,
+          "unit": "%"
+        },
+        "smsp__warp_issue_stalled_short_scoreboard_per_warp_active.pct": {
+          "value": 0.91,
+          "unit": "%"
+        },
+        "smsp__warp_issue_stalled_wait_per_warp_active.pct": {
+          "value": 13.3,
+          "unit": "%"
+        }
+      },
+      "run": 2,
+      "request_status": "INTERRUPTED_BY_PROFILER_OR_TRANSPORT",
+      "reported_replay_pass_counts": [
+        8
+      ],
+      "profiler_warning_count": 3,
+      "report_format": ".ncu-repz",
+      "raw_encoding": "cp1252",
+      "report_sha256": "13dcdb1d6fbd6b2b645d79ae47d9b80c51efc37d473035e746b16e700c14bd6b",
+      "raw_sha256": "6544022a95e21c8c28ec7e653c50e2dff84db841b3451b8d847c4cd4ad57da4a",
+      "runtime": "reference",
+      "possible_shapes": [
+        {
+          "blocks_per_row": 122,
+          "rows_per_cta": 4,
+          "min_rows": 5801,
+          "max_rows": 5804
+        },
+        {
+          "blocks_per_row": 40,
+          "rows_per_cta": 12,
+          "min_rows": 17401,
+          "max_rows": 17412
+        }
+      ],
+      "module_check": {
+        "verified_modules": [
+          "cublas64_13.dll",
+          "cublaslt64_13.dll",
+          "ggml-base.dll",
+          "ggml-cpu.dll",
+          "ggml-cuda.dll",
+          "ggml.dll",
+          "llama-common.dll",
+          "llama-server-impl.dll",
+          "llama-server.exe",
+          "llama.dll",
+          "mtmd.dll"
+        ],
+        "cuda_dependencies": {
+          "cublas64_13.dll": {
+            "bytes": 55212656,
+            "sha256": "db5a1d5a0ed0ef126e005fc7449d3584353aaeb8739a18d716fe74be1254a3da"
+          },
+          "cublaslt64_13.dll": {
+            "bytes": 499102832,
+            "sha256": "ca478e1ea932f883ef4fc284f8f33d910079df4e77f9a2ec38d9b4387795f96f"
+          }
+        }
+      }
+    },
+    {
+      "target": "gate4",
+      "launch": {
+        "gridX": 1451,
+        "gridY": 1,
+        "gridZ": 1,
+        "blockX": 128,
+        "blockY": 1,
+        "blockZ": 1,
+        "registersPerThread": 168,
+        "staticSharedMemory": 0,
+        "dynamicSharedMemory": 15744
+      },
+      "binary_symbol_sha256": "378eb40dffaa2f98b76b84be942a2d4101b753f04774ab60f2e2878cf5d15b5c",
+      "metrics": {
+        "l1tex__t_sectors_pipe_lsu_mem_local_op_ld.sum": {
+          "value": 4200645.0,
+          "unit": "sector"
+        },
+        "l1tex__t_sectors_pipe_lsu_mem_local_op_st.sum": {
+          "value": 3482400.0,
+          "unit": "sector"
+        },
+        "gpu__time_duration.sum": {
+          "value": 582208.0,
+          "unit": "ns"
+        },
+        "sm__warps_active.avg.pct_of_peak_sustained_active": {
+          "value": 24.67,
+          "unit": "%"
+        },
+        "sm__throughput.avg.pct_of_peak_sustained_elapsed": {
+          "value": 15.58,
+          "unit": "%"
+        },
+        "dram__throughput.avg.pct_of_peak_sustained_elapsed": {
+          "value": 90.4,
+          "unit": "%"
+        },
+        "dram__bytes_read.sum": {
+          "value": 119945344.0,
+          "unit": "byte"
+        },
+        "dram__bytes_write.sum": {
+          "value": 108895104.0,
+          "unit": "byte"
+        },
+        "l1tex__t_sector_hit_rate.pct": {
+          "value": 52.5,
+          "unit": "%"
+        },
+        "lts__t_sector_hit_rate.pct": {
+          "value": 61.79,
+          "unit": "%"
+        },
+        "smsp__warp_issue_stalled_long_scoreboard_per_warp_active.pct": {
+          "value": 79.13,
+          "unit": "%"
+        },
+        "smsp__warp_issue_stalled_short_scoreboard_per_warp_active.pct": {
+          "value": 0.37,
+          "unit": "%"
+        },
+        "smsp__warp_issue_stalled_wait_per_warp_active.pct": {
+          "value": 3.83,
+          "unit": "%"
+        }
+      },
+      "run": 2,
+      "request_status": "INTERRUPTED_BY_PROFILER_OR_TRANSPORT",
+      "reported_replay_pass_counts": [
+        8
+      ],
+      "profiler_warning_count": 3,
+      "report_format": ".ncu-repz",
+      "raw_encoding": "cp1252",
+      "report_sha256": "90e0fa7577709c73020dcb6b50ceb25d458f3f5f3fbaa06a6ccc2b5e349b30f0",
+      "raw_sha256": "dce88f2d736fb7f943c5acab57d7fff436487b5272d94bcce3950322c9b9b7ee",
+      "runtime": "reference",
+      "possible_shapes": [
+        {
+          "blocks_per_row": 122,
+          "rows_per_cta": 4,
+          "min_rows": 5801,
+          "max_rows": 5804
+        },
+        {
+          "blocks_per_row": 40,
+          "rows_per_cta": 12,
+          "min_rows": 17401,
+          "max_rows": 17412
+        }
+      ],
+      "module_check": {
+        "verified_modules": [
+          "cublas64_13.dll",
+          "cublaslt64_13.dll",
+          "ggml-base.dll",
+          "ggml-cpu.dll",
+          "ggml-cuda.dll",
+          "ggml.dll",
+          "llama-common.dll",
+          "llama-server-impl.dll",
+          "llama-server.exe",
+          "llama.dll",
+          "mtmd.dll"
+        ],
+        "cuda_dependencies": {
+          "cublas64_13.dll": {
+            "bytes": 55212656,
+            "sha256": "db5a1d5a0ed0ef126e005fc7449d3584353aaeb8739a18d716fe74be1254a3da"
+          },
+          "cublaslt64_13.dll": {
+            "bytes": 499102832,
+            "sha256": "ca478e1ea932f883ef4fc284f8f33d910079df4e77f9a2ec38d9b4387795f96f"
+          }
+        }
+      }
+    },
+    {
+      "target": "gate4",
+      "launch": {
+        "gridX": 2902,
+        "gridY": 1,
+        "gridZ": 1,
+        "blockX": 128,
+        "blockY": 1,
+        "blockZ": 1,
+        "registersPerThread": 168,
+        "staticSharedMemory": 0,
+        "dynamicSharedMemory": 7872
+      },
+      "binary_symbol_sha256": "5390374d89f8444d61ef19738e9d4d9b64e8fd22134a957afef063db6ffc9137",
+      "metrics": {
+        "l1tex__t_sectors_pipe_lsu_mem_local_op_ld.sum": {
+          "value": 0.0,
+          "unit": "sector"
+        },
+        "l1tex__t_sectors_pipe_lsu_mem_local_op_st.sum": {
+          "value": 0.0,
+          "unit": "sector"
+        },
+        "gpu__time_duration.sum": {
+          "value": 128608.0,
+          "unit": "ns"
+        },
+        "sm__warps_active.avg.pct_of_peak_sustained_active": {
+          "value": 21.44,
+          "unit": "%"
+        },
+        "sm__throughput.avg.pct_of_peak_sustained_elapsed": {
+          "value": 59.65,
+          "unit": "%"
+        },
+        "dram__throughput.avg.pct_of_peak_sustained_elapsed": {
+          "value": 70.68,
+          "unit": "%"
+        },
+        "dram__bytes_read.sum": {
+          "value": 39072896.0,
+          "unit": "byte"
+        },
+        "dram__bytes_write.sum": {
+          "value": 436992.0,
+          "unit": "byte"
+        },
+        "l1tex__t_sector_hit_rate.pct": {
+          "value": 86.48,
+          "unit": "%"
+        },
+        "lts__t_sector_hit_rate.pct": {
+          "value": 44.07,
+          "unit": "%"
+        },
+        "smsp__warp_issue_stalled_long_scoreboard_per_warp_active.pct": {
+          "value": 15.57,
+          "unit": "%"
+        },
+        "smsp__warp_issue_stalled_short_scoreboard_per_warp_active.pct": {
+          "value": 1.22,
+          "unit": "%"
+        },
+        "smsp__warp_issue_stalled_wait_per_warp_active.pct": {
+          "value": 21.8,
+          "unit": "%"
+        }
+      },
+      "run": 2,
+      "request_status": "INTERRUPTED_BY_PROFILER_OR_TRANSPORT",
+      "reported_replay_pass_counts": [
+        8
+      ],
+      "profiler_warning_count": 3,
+      "report_format": ".ncu-repz",
+      "raw_encoding": "cp1252",
+      "report_sha256": "34bac4d6aee5fb3f2d49dedfa5a6c7eb057febb1e21f534f6b924c9e6c7110b1",
+      "raw_sha256": "91b9f120165fa28e81b10515390412e933f36e670d60cdb3d7ebfb5edd21e4c2",
+      "runtime": "rows2",
+      "possible_shapes": [
+        {
+          "blocks_per_row": 122,
+          "rows_per_cta": 2,
+          "min_rows": 5803,
+          "max_rows": 5804
+        },
+        {
+          "blocks_per_row": 40,
+          "rows_per_cta": 6,
+          "min_rows": 17407,
+          "max_rows": 17412
+        }
+      ],
+      "module_check": {
+        "verified_modules": [
+          "cublas64_13.dll",
+          "cublaslt64_13.dll",
+          "ggml-base.dll",
+          "ggml-cpu.dll",
+          "ggml-cuda.dll",
+          "ggml.dll",
+          "llama-common.dll",
+          "llama-server-impl.dll",
+          "llama-server.exe",
+          "llama.dll",
+          "mtmd.dll"
+        ],
+        "cuda_dependencies": {
+          "cublas64_13.dll": {
+            "bytes": 55212656,
+            "sha256": "db5a1d5a0ed0ef126e005fc7449d3584353aaeb8739a18d716fe74be1254a3da"
+          },
+          "cublaslt64_13.dll": {
+            "bytes": 499102832,
+            "sha256": "ca478e1ea932f883ef4fc284f8f33d910079df4e77f9a2ec38d9b4387795f96f"
+          }
+        }
+      }
+    },
+    {
+      "target": "gate4",
+      "launch": {
+        "gridX": 1451,
+        "gridY": 1,
+        "gridZ": 1,
+        "blockX": 128,
+        "blockY": 1,
+        "blockZ": 1,
+        "registersPerThread": 168,
+        "staticSharedMemory": 0,
+        "dynamicSharedMemory": 15744
+      },
+      "binary_symbol_sha256": "378eb40dffaa2f98b76b84be942a2d4101b753f04774ab60f2e2878cf5d15b5c",
+      "metrics": {
+        "l1tex__t_sectors_pipe_lsu_mem_local_op_ld.sum": {
+          "value": 4200645.0,
+          "unit": "sector"
+        },
+        "l1tex__t_sectors_pipe_lsu_mem_local_op_st.sum": {
+          "value": 3482400.0,
+          "unit": "sector"
+        },
+        "gpu__time_duration.sum": {
+          "value": 596736.0,
+          "unit": "ns"
+        },
+        "sm__warps_active.avg.pct_of_peak_sustained_active": {
+          "value": 24.68,
+          "unit": "%"
+        },
+        "sm__throughput.avg.pct_of_peak_sustained_elapsed": {
+          "value": 15.22,
+          "unit": "%"
+        },
+        "dram__throughput.avg.pct_of_peak_sustained_elapsed": {
+          "value": 89.3,
+          "unit": "%"
+        },
+        "dram__bytes_read.sum": {
+          "value": 122677888.0,
+          "unit": "byte"
+        },
+        "dram__bytes_write.sum": {
+          "value": 109026304.0,
+          "unit": "byte"
+        },
+        "l1tex__t_sector_hit_rate.pct": {
+          "value": 52.75,
+          "unit": "%"
+        },
+        "lts__t_sector_hit_rate.pct": {
+          "value": 62.6,
+          "unit": "%"
+        },
+        "smsp__warp_issue_stalled_long_scoreboard_per_warp_active.pct": {
+          "value": 79.26,
+          "unit": "%"
+        },
+        "smsp__warp_issue_stalled_short_scoreboard_per_warp_active.pct": {
+          "value": 0.35,
+          "unit": "%"
+        },
+        "smsp__warp_issue_stalled_wait_per_warp_active.pct": {
+          "value": 3.72,
+          "unit": "%"
+        }
+      },
+      "run": 3,
+      "request_status": "INTERRUPTED_BY_PROFILER_OR_TRANSPORT",
+      "reported_replay_pass_counts": [
+        8
+      ],
+      "profiler_warning_count": 3,
+      "report_format": ".ncu-repz",
+      "raw_encoding": "cp1252",
+      "report_sha256": "baa18fc32ec8a849b9bc713a7789247ecf47e49f8f324afc7553f0416593fe0d",
+      "raw_sha256": "a0b97aac40ecbb57956b0341339a47cd1cec91676d033fd9531e11f95f11d272",
+      "runtime": "reference",
+      "possible_shapes": [
+        {
+          "blocks_per_row": 122,
+          "rows_per_cta": 4,
+          "min_rows": 5801,
+          "max_rows": 5804
+        },
+        {
+          "blocks_per_row": 40,
+          "rows_per_cta": 12,
+          "min_rows": 17401,
+          "max_rows": 17412
+        }
+      ],
+      "module_check": {
+        "verified_modules": [
+          "cublas64_13.dll",
+          "cublaslt64_13.dll",
+          "ggml-base.dll",
+          "ggml-cpu.dll",
+          "ggml-cuda.dll",
+          "ggml.dll",
+          "llama-common.dll",
+          "llama-server-impl.dll",
+          "llama-server.exe",
+          "llama.dll",
+          "mtmd.dll"
+        ],
+        "cuda_dependencies": {
+          "cublas64_13.dll": {
+            "bytes": 55212656,
+            "sha256": "db5a1d5a0ed0ef126e005fc7449d3584353aaeb8739a18d716fe74be1254a3da"
+          },
+          "cublaslt64_13.dll": {
+            "bytes": 499102832,
+            "sha256": "ca478e1ea932f883ef4fc284f8f33d910079df4e77f9a2ec38d9b4387795f96f"
+          }
+        }
+      }
+    },
+    {
+      "target": "gate4",
+      "launch": {
+        "gridX": 2902,
+        "gridY": 1,
+        "gridZ": 1,
+        "blockX": 128,
+        "blockY": 1,
+        "blockZ": 1,
+        "registersPerThread": 168,
+        "staticSharedMemory": 0,
+        "dynamicSharedMemory": 7872
+      },
+      "binary_symbol_sha256": "5390374d89f8444d61ef19738e9d4d9b64e8fd22134a957afef063db6ffc9137",
+      "metrics": {
+        "l1tex__t_sectors_pipe_lsu_mem_local_op_ld.sum": {
+          "value": 0.0,
+          "unit": "sector"
+        },
+        "l1tex__t_sectors_pipe_lsu_mem_local_op_st.sum": {
+          "value": 0.0,
+          "unit": "sector"
+        },
+        "gpu__time_duration.sum": {
+          "value": 128672.0,
+          "unit": "ns"
+        },
+        "sm__warps_active.avg.pct_of_peak_sustained_active": {
+          "value": 21.5,
+          "unit": "%"
+        },
+        "sm__throughput.avg.pct_of_peak_sustained_elapsed": {
+          "value": 59.61,
+          "unit": "%"
+        },
+        "dram__throughput.avg.pct_of_peak_sustained_elapsed": {
+          "value": 73.03,
+          "unit": "%"
+        },
+        "dram__bytes_read.sum": {
+          "value": 40419840.0,
+          "unit": "byte"
+        },
+        "dram__bytes_write.sum": {
+          "value": 419968.0,
+          "unit": "byte"
+        },
+        "l1tex__t_sector_hit_rate.pct": {
+          "value": 86.42,
+          "unit": "%"
+        },
+        "lts__t_sector_hit_rate.pct": {
+          "value": 43.66,
+          "unit": "%"
+        },
+        "smsp__warp_issue_stalled_long_scoreboard_per_warp_active.pct": {
+          "value": 15.49,
+          "unit": "%"
+        },
+        "smsp__warp_issue_stalled_short_scoreboard_per_warp_active.pct": {
+          "value": 1.23,
+          "unit": "%"
+        },
+        "smsp__warp_issue_stalled_wait_per_warp_active.pct": {
+          "value": 21.81,
+          "unit": "%"
+        }
+      },
+      "run": 3,
+      "request_status": "INTERRUPTED_BY_PROFILER_OR_TRANSPORT",
+      "reported_replay_pass_counts": [
+        8
+      ],
+      "profiler_warning_count": 3,
+      "report_format": ".ncu-repz",
+      "raw_encoding": "cp1252",
+      "report_sha256": "31af1fa1689391feeb593013137e54b3d8c73d177894e47212200ca23d912eda",
+      "raw_sha256": "ef89fe78e95a77a4c47890cf9ec2f92fe4d28dc6aa634cf063cd13e2dc9b1994",
+      "runtime": "rows2",
+      "possible_shapes": [
+        {
+          "blocks_per_row": 122,
+          "rows_per_cta": 2,
+          "min_rows": 5803,
+          "max_rows": 5804
+        },
+        {
+          "blocks_per_row": 40,
+          "rows_per_cta": 6,
+          "min_rows": 17407,
+          "max_rows": 17412
+        }
+      ],
+      "module_check": {
+        "verified_modules": [
+          "cublas64_13.dll",
+          "cublaslt64_13.dll",
+          "ggml-base.dll",
+          "ggml-cpu.dll",
+          "ggml-cuda.dll",
+          "ggml.dll",
+          "llama-common.dll",
+          "llama-server-impl.dll",
+          "llama-server.exe",
+          "llama.dll",
+          "mtmd.dll"
+        ],
+        "cuda_dependencies": {
+          "cublas64_13.dll": {
+            "bytes": 55212656,
+            "sha256": "db5a1d5a0ed0ef126e005fc7449d3584353aaeb8739a18d716fe74be1254a3da"
+          },
+          "cublaslt64_13.dll": {
+            "bytes": 499102832,
+            "sha256": "ca478e1ea932f883ef4fc284f8f33d910079df4e77f9a2ec38d9b4387795f96f"
+          }
+        }
+      }
+    },
+    {
+      "target": "control4",
+      "launch": {
+        "gridX": 320,
+        "gridY": 1,
+        "gridZ": 1,
+        "blockX": 128,
+        "blockY": 1,
+        "blockZ": 1,
+        "registersPerThread": 167,
+        "staticSharedMemory": 0,
+        "dynamicSharedMemory": 12544
+      },
+      "binary_symbol_sha256": "c3b03ccd14b53c9dc0886351c1c826ea691157c07a2ed04ba6f2d988111f3a38",
+      "metrics": {
+        "l1tex__t_sectors_pipe_lsu_mem_local_op_ld.sum": {
+          "value": 0.0,
+          "unit": "sector"
+        },
+        "l1tex__t_sectors_pipe_lsu_mem_local_op_st.sum": {
+          "value": 0.0,
+          "unit": "sector"
+        },
+        "gpu__time_duration.sum": {
+          "value": 29152.0,
+          "unit": "ns"
+        },
+        "sm__warps_active.avg.pct_of_peak_sustained_active": {
+          "value": 21.86,
+          "unit": "%"
+        },
+        "sm__throughput.avg.pct_of_peak_sustained_elapsed": {
+          "value": 46.58,
+          "unit": "%"
+        },
+        "dram__throughput.avg.pct_of_peak_sustained_elapsed": {
+          "value": 57.02,
+          "unit": "%"
+        },
+        "dram__bytes_read.sum": {
+          "value": 7027072.0,
+          "unit": "byte"
+        },
+        "dram__bytes_write.sum": {
+          "value": 185472.0,
+          "unit": "byte"
+        },
+        "l1tex__t_sector_hit_rate.pct": {
+          "value": 92.22,
+          "unit": "%"
+        },
+        "lts__t_sector_hit_rate.pct": {
+          "value": 29.97,
+          "unit": "%"
+        },
+        "smsp__warp_issue_stalled_long_scoreboard_per_warp_active.pct": {
+          "value": 29.29,
+          "unit": "%"
+        },
+        "smsp__warp_issue_stalled_short_scoreboard_per_warp_active.pct": {
+          "value": 0.28,
+          "unit": "%"
+        },
+        "smsp__warp_issue_stalled_wait_per_warp_active.pct": {
+          "value": 14.49,
+          "unit": "%"
+        }
+      },
+      "run": 3,
+      "request_status": "INTERRUPTED_BY_PROFILER_OR_TRANSPORT",
+      "reported_replay_pass_counts": [
+        8
+      ],
+      "profiler_warning_count": 3,
+      "report_format": ".ncu-repz",
+      "raw_encoding": "cp1252",
+      "report_sha256": "761a1ea3c47ed449e270cf0d57e0327b5bdc103abb6d2c27aad40df7dc627a8e",
+      "raw_sha256": "165319bb6f8e64ba58b3f200d58afff2464c903f955ba7eefe73241d6197bb81",
+      "runtime": "rows2",
+      "possible_shapes": [
+        {
+          "blocks_per_row": 391,
+          "rows_per_cta": 2,
+          "min_rows": 639,
+          "max_rows": 640
+        },
+        {
+          "blocks_per_row": 48,
+          "rows_per_cta": 16,
+          "min_rows": 5105,
+          "max_rows": 5120
+        }
+      ],
+      "module_check": {
+        "verified_modules": [
+          "cublas64_13.dll",
+          "cublaslt64_13.dll",
+          "ggml-base.dll",
+          "ggml-cpu.dll",
+          "ggml-cuda.dll",
+          "ggml.dll",
+          "llama-common.dll",
+          "llama-server-impl.dll",
+          "llama-server.exe",
+          "llama.dll",
+          "mtmd.dll"
+        ],
+        "cuda_dependencies": {
+          "cublas64_13.dll": {
+            "bytes": 55212656,
+            "sha256": "db5a1d5a0ed0ef126e005fc7449d3584353aaeb8739a18d716fe74be1254a3da"
+          },
+          "cublaslt64_13.dll": {
+            "bytes": 499102832,
+            "sha256": "ca478e1ea932f883ef4fc284f8f33d910079df4e77f9a2ec38d9b4387795f96f"
+          }
+        }
+      }
+    },
+    {
+      "target": "control4",
+      "launch": {
+        "gridX": 640,
+        "gridY": 1,
+        "gridZ": 1,
+        "blockX": 128,
+        "blockY": 1,
+        "blockZ": 1,
+        "registersPerThread": 168,
+        "staticSharedMemory": 0,
+        "dynamicSharedMemory": 6272
+      },
+      "binary_symbol_sha256": "e641b97b863c455a8bc212b579a3b7d0dfb52ec86b88a2fe6ee42d9a2774dea1",
+      "metrics": {
+        "l1tex__t_sectors_pipe_lsu_mem_local_op_ld.sum": {
+          "value": 0.0,
+          "unit": "sector"
+        },
+        "l1tex__t_sectors_pipe_lsu_mem_local_op_st.sum": {
+          "value": 0.0,
+          "unit": "sector"
+        },
+        "gpu__time_duration.sum": {
+          "value": 32640.0,
+          "unit": "ns"
+        },
+        "sm__warps_active.avg.pct_of_peak_sustained_active": {
+          "value": 20.1,
+          "unit": "%"
+        },
+        "sm__throughput.avg.pct_of_peak_sustained_elapsed": {
+          "value": 38.76,
+          "unit": "%"
+        },
+        "dram__throughput.avg.pct_of_peak_sustained_elapsed": {
+          "value": 58.74,
+          "unit": "%"
+        },
+        "dram__bytes_read.sum": {
+          "value": 7076352.0,
+          "unit": "byte"
+        },
+        "dram__bytes_write.sum": {
+          "value": 1242880.0,
+          "unit": "byte"
+        },
+        "l1tex__t_sector_hit_rate.pct": {
+          "value": 87.9,
+          "unit": "%"
+        },
+        "lts__t_sector_hit_rate.pct": {
+          "value": 37.75,
+          "unit": "%"
+        },
+        "smsp__warp_issue_stalled_long_scoreboard_per_warp_active.pct": {
+          "value": 23.37,
+          "unit": "%"
+        },
+        "smsp__warp_issue_stalled_short_scoreboard_per_warp_active.pct": {
+          "value": 0.21,
+          "unit": "%"
+        },
+        "smsp__warp_issue_stalled_wait_per_warp_active.pct": {
+          "value": 13.3,
+          "unit": "%"
+        }
+      },
+      "run": 3,
+      "request_status": "INTERRUPTED_BY_PROFILER_OR_TRANSPORT",
+      "reported_replay_pass_counts": [
+        8
+      ],
+      "profiler_warning_count": 3,
+      "report_format": ".ncu-repz",
+      "raw_encoding": "cp1252",
+      "report_sha256": "ac157a8387123699b3ebe93931b17a89c4857a75527b99696e6abeaca9be3f74",
+      "raw_sha256": "461ac9b8e0391a3aa96303ad0ac50e607b122acc1186a5cc9f3e233ead3ac37d",
+      "runtime": "reference",
+      "possible_shapes": [
+        {
+          "blocks_per_row": 97,
+          "rows_per_cta": 4,
+          "min_rows": 2557,
+          "max_rows": 2560
+        },
+        {
+          "blocks_per_row": 48,
+          "rows_per_cta": 8,
+          "min_rows": 5113,
+          "max_rows": 5120
+        }
+      ],
+      "module_check": {
+        "verified_modules": [
+          "cublas64_13.dll",
+          "cublaslt64_13.dll",
+          "ggml-base.dll",
+          "ggml-cpu.dll",
+          "ggml-cuda.dll",
+          "ggml.dll",
+          "llama-common.dll",
+          "llama-server-impl.dll",
+          "llama-server.exe",
+          "llama.dll",
+          "mtmd.dll"
+        ],
+        "cuda_dependencies": {
+          "cublas64_13.dll": {
+            "bytes": 55212656,
+            "sha256": "db5a1d5a0ed0ef126e005fc7449d3584353aaeb8739a18d716fe74be1254a3da"
+          },
+          "cublaslt64_13.dll": {
+            "bytes": 499102832,
+            "sha256": "ca478e1ea932f883ef4fc284f8f33d910079df4e77f9a2ec38d9b4387795f96f"
+          }
+        }
+      }
+    },
+    {
+      "target": "control3",
+      "launch": {
+        "gridX": 640,
+        "gridY": 1,
+        "gridZ": 1,
+        "blockX": 128,
+        "blockY": 1,
+        "blockZ": 1,
+        "registersPerThread": 168,
+        "staticSharedMemory": 0,
+        "dynamicSharedMemory": 4704
+      },
+      "binary_symbol_sha256": "59e3b43704d9f67d07d36ab0643ae9e7eb7b0363d68481494cf7d76280c5f3f8",
+      "metrics": {
+        "l1tex__t_sectors_pipe_lsu_mem_local_op_ld.sum": {
+          "value": 0.0,
+          "unit": "sector"
+        },
+        "l1tex__t_sectors_pipe_lsu_mem_local_op_st.sum": {
+          "value": 0.0,
+          "unit": "sector"
+        },
+        "gpu__time_duration.sum": {
+          "value": 28032.0,
+          "unit": "ns"
+        },
+        "sm__warps_active.avg.pct_of_peak_sustained_active": {
+          "value": 20.03,
+          "unit": "%"
+        },
+        "sm__throughput.avg.pct_of_peak_sustained_elapsed": {
+          "value": 39.63,
+          "unit": "%"
+        },
+        "dram__throughput.avg.pct_of_peak_sustained_elapsed": {
+          "value": 59.51,
+          "unit": "%"
+        },
+        "dram__bytes_read.sum": {
+          "value": 7010560.0,
+          "unit": "byte"
+        },
+        "dram__bytes_write.sum": {
+          "value": 233728.0,
+          "unit": "byte"
+        },
+        "l1tex__t_sector_hit_rate.pct": {
+          "value": 89.14,
+          "unit": "%"
+        },
+        "lts__t_sector_hit_rate.pct": {
+          "value": 23.69,
+          "unit": "%"
+        },
+        "smsp__warp_issue_stalled_long_scoreboard_per_warp_active.pct": {
+          "value": 25.46,
+          "unit": "%"
+        },
+        "smsp__warp_issue_stalled_short_scoreboard_per_warp_active.pct": {
+          "value": 0.24,
+          "unit": "%"
+        },
+        "smsp__warp_issue_stalled_wait_per_warp_active.pct": {
+          "value": 12.2,
+          "unit": "%"
+        }
+      },
+      "run": 3,
+      "request_status": "INTERRUPTED_BY_PROFILER_OR_TRANSPORT",
+      "reported_replay_pass_counts": [
+        8
+      ],
+      "profiler_warning_count": 3,
+      "report_format": ".ncu-repz",
+      "raw_encoding": "cp1252",
+      "report_sha256": "dad6b446d4522e29edd02db634644bb146397e4b1c2aa90d5eea8ceb15d4c91b",
+      "raw_sha256": "71ea5aa8db466cf7cd7295be7e9e2ec802463d6d7ca4d2a83a01961a1f359e9f",
+      "runtime": "reference",
+      "possible_shapes": [
+        {
+          "blocks_per_row": 97,
+          "rows_per_cta": 4,
+          "min_rows": 2557,
+          "max_rows": 2560
+        },
+        {
+          "blocks_per_row": 48,
+          "rows_per_cta": 8,
+          "min_rows": 5113,
+          "max_rows": 5120
+        }
+      ],
+      "module_check": {
+        "verified_modules": [
+          "cublas64_13.dll",
+          "cublaslt64_13.dll",
+          "ggml-base.dll",
+          "ggml-cpu.dll",
+          "ggml-cuda.dll",
+          "ggml.dll",
+          "llama-common.dll",
+          "llama-server-impl.dll",
+          "llama-server.exe",
+          "llama.dll",
+          "mtmd.dll"
+        ],
+        "cuda_dependencies": {
+          "cublas64_13.dll": {
+            "bytes": 55212656,
+            "sha256": "db5a1d5a0ed0ef126e005fc7449d3584353aaeb8739a18d716fe74be1254a3da"
+          },
+          "cublaslt64_13.dll": {
+            "bytes": 499102832,
+            "sha256": "ca478e1ea932f883ef4fc284f8f33d910079df4e77f9a2ec38d9b4387795f96f"
+          }
+        }
+      }
+    },
+    {
+      "target": "control3",
+      "launch": {
+        "gridX": 320,
+        "gridY": 1,
+        "gridZ": 1,
+        "blockX": 128,
+        "blockY": 1,
+        "blockZ": 1,
+        "registersPerThread": 162,
+        "staticSharedMemory": 0,
+        "dynamicSharedMemory": 9408
+      },
+      "binary_symbol_sha256": "176a4031b5ec4b323f98060394a45bc773fb16c078809ed73231ca0b06f0fc92",
+      "metrics": {
+        "l1tex__t_sectors_pipe_lsu_mem_local_op_ld.sum": {
+          "value": 0.0,
+          "unit": "sector"
+        },
+        "l1tex__t_sectors_pipe_lsu_mem_local_op_st.sum": {
+          "value": 0.0,
+          "unit": "sector"
+        },
+        "gpu__time_duration.sum": {
+          "value": 27968.0,
+          "unit": "ns"
+        },
+        "sm__warps_active.avg.pct_of_peak_sustained_active": {
+          "value": 21.97,
+          "unit": "%"
+        },
+        "sm__throughput.avg.pct_of_peak_sustained_elapsed": {
+          "value": 43.99,
+          "unit": "%"
+        },
+        "dram__throughput.avg.pct_of_peak_sustained_elapsed": {
+          "value": 59.04,
+          "unit": "%"
+        },
+        "dram__bytes_read.sum": {
+          "value": 6997760.0,
+          "unit": "byte"
+        },
+        "dram__bytes_write.sum": {
+          "value": 174464.0,
+          "unit": "byte"
+        },
+        "l1tex__t_sector_hit_rate.pct": {
+          "value": 92.17,
+          "unit": "%"
+        },
+        "lts__t_sector_hit_rate.pct": {
+          "value": 19.8,
+          "unit": "%"
+        },
+        "smsp__warp_issue_stalled_long_scoreboard_per_warp_active.pct": {
+          "value": 33.74,
+          "unit": "%"
+        },
+        "smsp__warp_issue_stalled_short_scoreboard_per_warp_active.pct": {
+          "value": 0.25,
+          "unit": "%"
+        },
+        "smsp__warp_issue_stalled_wait_per_warp_active.pct": {
+          "value": 13.65,
+          "unit": "%"
+        }
+      },
+      "run": 3,
+      "request_status": "INTERRUPTED_BY_PROFILER_OR_TRANSPORT",
+      "reported_replay_pass_counts": [
+        8
+      ],
+      "profiler_warning_count": 3,
+      "report_format": ".ncu-repz",
+      "raw_encoding": "cp1252",
+      "report_sha256": "d6103e36b71f22d63a935a9f0ab01bf134e2822e7e8ab679809fe27edabaae85",
+      "raw_sha256": "37545dfbfa7bb58628cee518c10cb63ca5ac6a7b62068d925ab93fbb6a434a0a",
+      "runtime": "rows2",
+      "possible_shapes": [
+        {
+          "blocks_per_row": 391,
+          "rows_per_cta": 2,
+          "min_rows": 639,
+          "max_rows": 640
+        },
+        {
+          "blocks_per_row": 48,
+          "rows_per_cta": 16,
+          "min_rows": 5105,
+          "max_rows": 5120
+        }
+      ],
+      "module_check": {
+        "verified_modules": [
+          "cublas64_13.dll",
+          "cublaslt64_13.dll",
+          "ggml-base.dll",
+          "ggml-cpu.dll",
+          "ggml-cuda.dll",
+          "ggml.dll",
+          "llama-common.dll",
+          "llama-server-impl.dll",
+          "llama-server.exe",
+          "llama.dll",
+          "mtmd.dll"
+        ],
+        "cuda_dependencies": {
+          "cublas64_13.dll": {
+            "bytes": 55212656,
+            "sha256": "db5a1d5a0ed0ef126e005fc7449d3584353aaeb8739a18d716fe74be1254a3da"
+          },
+          "cublaslt64_13.dll": {
+            "bytes": 499102832,
+            "sha256": "ca478e1ea932f883ef4fc284f8f33d910079df4e77f9a2ec38d9b4387795f96f"
+          }
+        }
+      }
+    },
+    {
+      "target": "gate3",
+      "launch": {
+        "gridX": 2902,
+        "gridY": 1,
+        "gridZ": 1,
+        "blockX": 128,
+        "blockY": 1,
+        "blockZ": 1,
+        "registersPerThread": 163,
+        "staticSharedMemory": 0,
+        "dynamicSharedMemory": 5904
+      },
+      "binary_symbol_sha256": "81634f48fc396ec676f2a6a7d4412438183cb4eafb2ea9036682ec8a7657ab9b",
+      "metrics": {
+        "l1tex__t_sectors_pipe_lsu_mem_local_op_ld.sum": {
+          "value": 0.0,
+          "unit": "sector"
+        },
+        "l1tex__t_sectors_pipe_lsu_mem_local_op_st.sum": {
+          "value": 0.0,
+          "unit": "sector"
+        },
+        "gpu__time_duration.sum": {
+          "value": 107392.0,
+          "unit": "ns"
+        },
+        "sm__warps_active.avg.pct_of_peak_sustained_active": {
+          "value": 20.51,
+          "unit": "%"
+        },
+        "sm__throughput.avg.pct_of_peak_sustained_elapsed": {
+          "value": 62.47,
+          "unit": "%"
+        },
+        "dram__throughput.avg.pct_of_peak_sustained_elapsed": {
+          "value": 84.62,
+          "unit": "%"
+        },
+        "dram__bytes_read.sum": {
+          "value": 39159936.0,
+          "unit": "byte"
+        },
+        "dram__bytes_write.sum": {
+          "value": 339712.0,
+          "unit": "byte"
+        },
+        "l1tex__t_sector_hit_rate.pct": {
+          "value": 89.98,
+          "unit": "%"
+        },
+        "lts__t_sector_hit_rate.pct": {
+          "value": 16.53,
+          "unit": "%"
+        },
+        "smsp__warp_issue_stalled_long_scoreboard_per_warp_active.pct": {
+          "value": 17.46,
+          "unit": "%"
+        },
+        "smsp__warp_issue_stalled_short_scoreboard_per_warp_active.pct": {
+          "value": 1.43,
+          "unit": "%"
+        },
+        "smsp__warp_issue_stalled_wait_per_warp_active.pct": {
+          "value": 20.29,
+          "unit": "%"
+        }
+      },
+      "run": 3,
+      "request_status": "INTERRUPTED_BY_PROFILER_OR_TRANSPORT",
+      "reported_replay_pass_counts": [
+        8
+      ],
+      "profiler_warning_count": 3,
+      "report_format": ".ncu-repz",
+      "raw_encoding": "cp1252",
+      "report_sha256": "39b9282ca1b6d922c6dad19b359eb9920936557d0cc51ecb5fb1627b00131b4b",
+      "raw_sha256": "92bde4f301ac4b184366ad337e23eae14fe30f0d5d5e7351e39ab3c7c788a46e",
+      "runtime": "rows2",
+      "possible_shapes": [
+        {
+          "blocks_per_row": 122,
+          "rows_per_cta": 2,
+          "min_rows": 5803,
+          "max_rows": 5804
+        },
+        {
+          "blocks_per_row": 40,
+          "rows_per_cta": 6,
+          "min_rows": 17407,
+          "max_rows": 17412
+        }
+      ],
+      "module_check": {
+        "verified_modules": [
+          "cublas64_13.dll",
+          "cublaslt64_13.dll",
+          "ggml-base.dll",
+          "ggml-cpu.dll",
+          "ggml-cuda.dll",
+          "ggml.dll",
+          "llama-common.dll",
+          "llama-server-impl.dll",
+          "llama-server.exe",
+          "llama.dll",
+          "mtmd.dll"
+        ],
+        "cuda_dependencies": {
+          "cublas64_13.dll": {
+            "bytes": 55212656,
+            "sha256": "db5a1d5a0ed0ef126e005fc7449d3584353aaeb8739a18d716fe74be1254a3da"
+          },
+          "cublaslt64_13.dll": {
+            "bytes": 499102832,
+            "sha256": "ca478e1ea932f883ef4fc284f8f33d910079df4e77f9a2ec38d9b4387795f96f"
+          }
+        }
+      }
+    },
+    {
+      "target": "gate3",
+      "launch": {
+        "gridX": 1451,
+        "gridY": 1,
+        "gridZ": 1,
+        "blockX": 128,
+        "blockY": 1,
+        "blockZ": 1,
+        "registersPerThread": 168,
+        "staticSharedMemory": 0,
+        "dynamicSharedMemory": 11808
+      },
+      "binary_symbol_sha256": "4dc1f1d77d87fde1c89a6641287633b3b7224230480e3640ecb1f8aba0650d71",
+      "metrics": {
+        "l1tex__t_sectors_pipe_lsu_mem_local_op_ld.sum": {
+          "value": 544125.0,
+          "unit": "sector"
+        },
+        "l1tex__t_sectors_pipe_lsu_mem_local_op_st.sum": {
+          "value": 391770.0,
+          "unit": "sector"
+        },
+        "gpu__time_duration.sum": {
+          "value": 130080.0,
+          "unit": "ns"
+        },
+        "sm__warps_active.avg.pct_of_peak_sustained_active": {
+          "value": 23.46,
+          "unit": "%"
+        },
+        "sm__throughput.avg.pct_of_peak_sustained_elapsed": {
+          "value": 50.82,
+          "unit": "%"
+        },
+        "dram__throughput.avg.pct_of_peak_sustained_elapsed": {
+          "value": 82.4,
+          "unit": "%"
+        },
+        "dram__bytes_read.sum": {
+          "value": 39273728.0,
+          "unit": "byte"
+        },
+        "dram__bytes_write.sum": {
+          "value": 7324928.0,
+          "unit": "byte"
+        },
+        "l1tex__t_sector_hit_rate.pct": {
+          "value": 80.98,
+          "unit": "%"
+        },
+        "lts__t_sector_hit_rate.pct": {
+          "value": 51.36,
+          "unit": "%"
+        },
+        "smsp__warp_issue_stalled_long_scoreboard_per_warp_active.pct": {
+          "value": 38.03,
+          "unit": "%"
+        },
+        "smsp__warp_issue_stalled_short_scoreboard_per_warp_active.pct": {
+          "value": 0.9,
+          "unit": "%"
+        },
+        "smsp__warp_issue_stalled_wait_per_warp_active.pct": {
+          "value": 12.95,
+          "unit": "%"
+        }
+      },
+      "run": 3,
+      "request_status": "INTERRUPTED_BY_PROFILER_OR_TRANSPORT",
+      "reported_replay_pass_counts": [
+        8
+      ],
+      "profiler_warning_count": 3,
+      "report_format": ".ncu-repz",
+      "raw_encoding": "cp1252",
+      "report_sha256": "b3cd09656e8350d40e642ab2f55cef37b828bae28b90cebc3095e0de65eed2bd",
+      "raw_sha256": "482409bed5ff6f7f0523c21808907a66d2dfc1c07a2d1721e93a1c0e3b36b595",
+      "runtime": "reference",
+      "possible_shapes": [
+        {
+          "blocks_per_row": 122,
+          "rows_per_cta": 4,
+          "min_rows": 5801,
+          "max_rows": 5804
+        },
+        {
+          "blocks_per_row": 40,
+          "rows_per_cta": 12,
+          "min_rows": 17401,
+          "max_rows": 17412
+        }
+      ],
+      "module_check": {
+        "verified_modules": [
+          "cublas64_13.dll",
+          "cublaslt64_13.dll",
+          "ggml-base.dll",
+          "ggml-cpu.dll",
+          "ggml-cuda.dll",
+          "ggml.dll",
+          "llama-common.dll",
+          "llama-server-impl.dll",
+          "llama-server.exe",
+          "llama.dll",
+          "mtmd.dll"
+        ],
+        "cuda_dependencies": {
+          "cublas64_13.dll": {
+            "bytes": 55212656,
+            "sha256": "db5a1d5a0ed0ef126e005fc7449d3584353aaeb8739a18d716fe74be1254a3da"
+          },
+          "cublaslt64_13.dll": {
+            "bytes": 499102832,
+            "sha256": "ca478e1ea932f883ef4fc284f8f33d910079df4e77f9a2ec38d9b4387795f96f"
+          }
+        }
+      }
+    }
+  ],
+  "pairs": [
+    {
+      "target": "control3",
+      "run": 1,
+      "compatible_geometry": true,
+      "common_possible_shapes": [
+        {
+          "blocks_per_row": 48,
+          "min_rows": 5113,
+          "max_rows": 5120
+        }
+      ],
+      "proven_same_tensor": false,
+      "observations": {
+        "l1tex__t_sectors_pipe_lsu_mem_local_op_ld.sum": {
+          "reference": {
+            "value": 0.0,
+            "unit": "sector"
+          },
+          "rows2": {
+            "value": 0.0,
+            "unit": "sector"
+          },
+          "descriptive_percent": null
+        },
+        "l1tex__t_sectors_pipe_lsu_mem_local_op_st.sum": {
+          "reference": {
+            "value": 0.0,
+            "unit": "sector"
+          },
+          "rows2": {
+            "value": 0.0,
+            "unit": "sector"
+          },
+          "descriptive_percent": null
+        },
+        "gpu__time_duration.sum": {
+          "reference": {
+            "value": 29696.0,
+            "unit": "ns"
+          },
+          "rows2": {
+            "value": 27904.0,
+            "unit": "ns"
+          },
+          "descriptive_percent": -6.034482758620685
+        }
+      }
+    },
+    {
+      "target": "gate4",
+      "run": 1,
+      "compatible_geometry": true,
+      "common_possible_shapes": [
+        {
+          "blocks_per_row": 122,
+          "min_rows": 5803,
+          "max_rows": 5804
+        },
+        {
+          "blocks_per_row": 40,
+          "min_rows": 17407,
+          "max_rows": 17412
+        }
+      ],
+      "proven_same_tensor": false,
+      "observations": {
+        "l1tex__t_sectors_pipe_lsu_mem_local_op_ld.sum": {
+          "reference": {
+            "value": 4200645.0,
+            "unit": "sector"
+          },
+          "rows2": {
+            "value": 0.0,
+            "unit": "sector"
+          },
+          "descriptive_percent": -100.0
+        },
+        "l1tex__t_sectors_pipe_lsu_mem_local_op_st.sum": {
+          "reference": {
+            "value": 3482400.0,
+            "unit": "sector"
+          },
+          "rows2": {
+            "value": 0.0,
+            "unit": "sector"
+          },
+          "descriptive_percent": -100.0
+        },
+        "gpu__time_duration.sum": {
+          "reference": {
+            "value": 584992.0,
+            "unit": "ns"
+          },
+          "rows2": {
+            "value": 127744.0,
+            "unit": "ns"
+          },
+          "descriptive_percent": -78.16312017942127
+        }
+      }
+    },
+    {
+      "target": "control4",
+      "run": 1,
+      "compatible_geometry": true,
+      "common_possible_shapes": [
+        {
+          "blocks_per_row": 48,
+          "min_rows": 5113,
+          "max_rows": 5120
+        }
+      ],
+      "proven_same_tensor": false,
+      "observations": {
+        "l1tex__t_sectors_pipe_lsu_mem_local_op_ld.sum": {
+          "reference": {
+            "value": 0.0,
+            "unit": "sector"
+          },
+          "rows2": {
+            "value": 0.0,
+            "unit": "sector"
+          },
+          "descriptive_percent": null
+        },
+        "l1tex__t_sectors_pipe_lsu_mem_local_op_st.sum": {
+          "reference": {
+            "value": 0.0,
+            "unit": "sector"
+          },
+          "rows2": {
+            "value": 0.0,
+            "unit": "sector"
+          },
+          "descriptive_percent": null
+        },
+        "gpu__time_duration.sum": {
+          "reference": {
+            "value": 32928.0,
+            "unit": "ns"
+          },
+          "rows2": {
+            "value": 30752.0,
+            "unit": "ns"
+          },
+          "descriptive_percent": -6.608357628765793
+        }
+      }
+    },
+    {
+      "target": "gate3",
+      "run": 1,
+      "compatible_geometry": true,
+      "common_possible_shapes": [
+        {
+          "blocks_per_row": 122,
+          "min_rows": 5803,
+          "max_rows": 5804
+        },
+        {
+          "blocks_per_row": 40,
+          "min_rows": 17407,
+          "max_rows": 17412
+        }
+      ],
+      "proven_same_tensor": false,
+      "observations": {
+        "l1tex__t_sectors_pipe_lsu_mem_local_op_ld.sum": {
+          "reference": {
+            "value": 544125.0,
+            "unit": "sector"
+          },
+          "rows2": {
+            "value": 0.0,
+            "unit": "sector"
+          },
+          "descriptive_percent": -100.0
+        },
+        "l1tex__t_sectors_pipe_lsu_mem_local_op_st.sum": {
+          "reference": {
+            "value": 391770.0,
+            "unit": "sector"
+          },
+          "rows2": {
+            "value": 0.0,
+            "unit": "sector"
+          },
+          "descriptive_percent": -100.0
+        },
+        "gpu__time_duration.sum": {
+          "reference": {
+            "value": 124576.0,
+            "unit": "ns"
+          },
+          "rows2": {
+            "value": 107200.0,
+            "unit": "ns"
+          },
+          "descriptive_percent": -13.948111995890056
+        }
+      }
+    },
+    {
+      "target": "control4",
+      "run": 2,
+      "compatible_geometry": true,
+      "common_possible_shapes": [
+        {
+          "blocks_per_row": 48,
+          "min_rows": 5113,
+          "max_rows": 5120
+        }
+      ],
+      "proven_same_tensor": false,
+      "observations": {
+        "l1tex__t_sectors_pipe_lsu_mem_local_op_ld.sum": {
+          "reference": {
+            "value": 0.0,
+            "unit": "sector"
+          },
+          "rows2": {
+            "value": 0.0,
+            "unit": "sector"
+          },
+          "descriptive_percent": null
+        },
+        "l1tex__t_sectors_pipe_lsu_mem_local_op_st.sum": {
+          "reference": {
+            "value": 0.0,
+            "unit": "sector"
+          },
+          "rows2": {
+            "value": 0.0,
+            "unit": "sector"
+          },
+          "descriptive_percent": null
+        },
+        "gpu__time_duration.sum": {
+          "reference": {
+            "value": 32128.0,
+            "unit": "ns"
+          },
+          "rows2": {
+            "value": 29536.0,
+            "unit": "ns"
+          },
+          "descriptive_percent": -8.067729083665343
+        }
+      }
+    },
+    {
+      "target": "control3",
+      "run": 2,
+      "compatible_geometry": true,
+      "common_possible_shapes": [
+        {
+          "blocks_per_row": 48,
+          "min_rows": 5113,
+          "max_rows": 5120
+        }
+      ],
+      "proven_same_tensor": false,
+      "observations": {
+        "l1tex__t_sectors_pipe_lsu_mem_local_op_ld.sum": {
+          "reference": {
+            "value": 0.0,
+            "unit": "sector"
+          },
+          "rows2": {
+            "value": 0.0,
+            "unit": "sector"
+          },
+          "descriptive_percent": null
+        },
+        "l1tex__t_sectors_pipe_lsu_mem_local_op_st.sum": {
+          "reference": {
+            "value": 0.0,
+            "unit": "sector"
+          },
+          "rows2": {
+            "value": 0.0,
+            "unit": "sector"
+          },
+          "descriptive_percent": null
+        },
+        "gpu__time_duration.sum": {
+          "reference": {
+            "value": 27776.0,
+            "unit": "ns"
+          },
+          "rows2": {
+            "value": 27040.0,
+            "unit": "ns"
+          },
+          "descriptive_percent": -2.6497695852534586
+        }
+      }
+    },
+    {
+      "target": "gate3",
+      "run": 2,
+      "compatible_geometry": true,
+      "common_possible_shapes": [
+        {
+          "blocks_per_row": 122,
+          "min_rows": 5803,
+          "max_rows": 5804
+        },
+        {
+          "blocks_per_row": 40,
+          "min_rows": 17407,
+          "max_rows": 17412
+        }
+      ],
+      "proven_same_tensor": false,
+      "observations": {
+        "l1tex__t_sectors_pipe_lsu_mem_local_op_ld.sum": {
+          "reference": {
+            "value": 544125.0,
+            "unit": "sector"
+          },
+          "rows2": {
+            "value": 0.0,
+            "unit": "sector"
+          },
+          "descriptive_percent": -100.0
+        },
+        "l1tex__t_sectors_pipe_lsu_mem_local_op_st.sum": {
+          "reference": {
+            "value": 391770.0,
+            "unit": "sector"
+          },
+          "rows2": {
+            "value": 0.0,
+            "unit": "sector"
+          },
+          "descriptive_percent": -100.0
+        },
+        "gpu__time_duration.sum": {
+          "reference": {
+            "value": 124768.0,
+            "unit": "ns"
+          },
+          "rows2": {
+            "value": 106912.0,
+            "unit": "ns"
+          },
+          "descriptive_percent": -14.311361887663498
+        }
+      }
+    },
+    {
+      "target": "gate4",
+      "run": 2,
+      "compatible_geometry": true,
+      "common_possible_shapes": [
+        {
+          "blocks_per_row": 122,
+          "min_rows": 5803,
+          "max_rows": 5804
+        },
+        {
+          "blocks_per_row": 40,
+          "min_rows": 17407,
+          "max_rows": 17412
+        }
+      ],
+      "proven_same_tensor": false,
+      "observations": {
+        "l1tex__t_sectors_pipe_lsu_mem_local_op_ld.sum": {
+          "reference": {
+            "value": 4200645.0,
+            "unit": "sector"
+          },
+          "rows2": {
+            "value": 0.0,
+            "unit": "sector"
+          },
+          "descriptive_percent": -100.0
+        },
+        "l1tex__t_sectors_pipe_lsu_mem_local_op_st.sum": {
+          "reference": {
+            "value": 3482400.0,
+            "unit": "sector"
+          },
+          "rows2": {
+            "value": 0.0,
+            "unit": "sector"
+          },
+          "descriptive_percent": -100.0
+        },
+        "gpu__time_duration.sum": {
+          "reference": {
+            "value": 582208.0,
+            "unit": "ns"
+          },
+          "rows2": {
+            "value": 128608.0,
+            "unit": "ns"
+          },
+          "descriptive_percent": -77.91030009893372
+        }
+      }
+    },
+    {
+      "target": "gate4",
+      "run": 3,
+      "compatible_geometry": true,
+      "common_possible_shapes": [
+        {
+          "blocks_per_row": 122,
+          "min_rows": 5803,
+          "max_rows": 5804
+        },
+        {
+          "blocks_per_row": 40,
+          "min_rows": 17407,
+          "max_rows": 17412
+        }
+      ],
+      "proven_same_tensor": false,
+      "observations": {
+        "l1tex__t_sectors_pipe_lsu_mem_local_op_ld.sum": {
+          "reference": {
+            "value": 4200645.0,
+            "unit": "sector"
+          },
+          "rows2": {
+            "value": 0.0,
+            "unit": "sector"
+          },
+          "descriptive_percent": -100.0
+        },
+        "l1tex__t_sectors_pipe_lsu_mem_local_op_st.sum": {
+          "reference": {
+            "value": 3482400.0,
+            "unit": "sector"
+          },
+          "rows2": {
+            "value": 0.0,
+            "unit": "sector"
+          },
+          "descriptive_percent": -100.0
+        },
+        "gpu__time_duration.sum": {
+          "reference": {
+            "value": 596736.0,
+            "unit": "ns"
+          },
+          "rows2": {
+            "value": 128672.0,
+            "unit": "ns"
+          },
+          "descriptive_percent": -78.43736593736594
+        }
+      }
+    },
+    {
+      "target": "control4",
+      "run": 3,
+      "compatible_geometry": true,
+      "common_possible_shapes": [
+        {
+          "blocks_per_row": 48,
+          "min_rows": 5113,
+          "max_rows": 5120
+        }
+      ],
+      "proven_same_tensor": false,
+      "observations": {
+        "l1tex__t_sectors_pipe_lsu_mem_local_op_ld.sum": {
+          "reference": {
+            "value": 0.0,
+            "unit": "sector"
+          },
+          "rows2": {
+            "value": 0.0,
+            "unit": "sector"
+          },
+          "descriptive_percent": null
+        },
+        "l1tex__t_sectors_pipe_lsu_mem_local_op_st.sum": {
+          "reference": {
+            "value": 0.0,
+            "unit": "sector"
+          },
+          "rows2": {
+            "value": 0.0,
+            "unit": "sector"
+          },
+          "descriptive_percent": null
+        },
+        "gpu__time_duration.sum": {
+          "reference": {
+            "value": 32640.0,
+            "unit": "ns"
+          },
+          "rows2": {
+            "value": 29152.0,
+            "unit": "ns"
+          },
+          "descriptive_percent": -10.686274509803917
+        }
+      }
+    },
+    {
+      "target": "control3",
+      "run": 3,
+      "compatible_geometry": true,
+      "common_possible_shapes": [
+        {
+          "blocks_per_row": 48,
+          "min_rows": 5113,
+          "max_rows": 5120
+        }
+      ],
+      "proven_same_tensor": false,
+      "observations": {
+        "l1tex__t_sectors_pipe_lsu_mem_local_op_ld.sum": {
+          "reference": {
+            "value": 0.0,
+            "unit": "sector"
+          },
+          "rows2": {
+            "value": 0.0,
+            "unit": "sector"
+          },
+          "descriptive_percent": null
+        },
+        "l1tex__t_sectors_pipe_lsu_mem_local_op_st.sum": {
+          "reference": {
+            "value": 0.0,
+            "unit": "sector"
+          },
+          "rows2": {
+            "value": 0.0,
+            "unit": "sector"
+          },
+          "descriptive_percent": null
+        },
+        "gpu__time_duration.sum": {
+          "reference": {
+            "value": 28032.0,
+            "unit": "ns"
+          },
+          "rows2": {
+            "value": 27968.0,
+            "unit": "ns"
+          },
+          "descriptive_percent": -0.22831050228310223
+        }
+      }
+    },
+    {
+      "target": "gate3",
+      "run": 3,
+      "compatible_geometry": true,
+      "common_possible_shapes": [
+        {
+          "blocks_per_row": 122,
+          "min_rows": 5803,
+          "max_rows": 5804
+        },
+        {
+          "blocks_per_row": 40,
+          "min_rows": 17407,
+          "max_rows": 17412
+        }
+      ],
+      "proven_same_tensor": false,
+      "observations": {
+        "l1tex__t_sectors_pipe_lsu_mem_local_op_ld.sum": {
+          "reference": {
+            "value": 544125.0,
+            "unit": "sector"
+          },
+          "rows2": {
+            "value": 0.0,
+            "unit": "sector"
+          },
+          "descriptive_percent": -100.0
+        },
+        "l1tex__t_sectors_pipe_lsu_mem_local_op_st.sum": {
+          "reference": {
+            "value": 391770.0,
+            "unit": "sector"
+          },
+          "rows2": {
+            "value": 0.0,
+            "unit": "sector"
+          },
+          "descriptive_percent": -100.0
+        },
+        "gpu__time_duration.sum": {
+          "reference": {
+            "value": 130080.0,
+            "unit": "ns"
+          },
+          "rows2": {
+            "value": 107392.0,
+            "unit": "ns"
+          },
+          "descriptive_percent": -17.441574415744153
+        }
+      }
+    }
+  ]
+}

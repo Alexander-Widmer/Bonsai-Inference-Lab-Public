@@ -1,0 +1,18 @@
+{
+  "model": "Bonsai-2.5-27B-MTP-Vision",
+  "tasks": [
+    "18-lru"
+  ],
+  "checks": 4,
+  "runs": 1,
+  "repairs": 1,
+  "max_tokens": 8192,
+  "seed": 42,
+  "fixture_sha256": "2e602fc9c8c7fcf7175bd7e8fe9c87bbf56dbabe138db28382dce57404567dac",
+  "gpu_sampler": true,
+  "mode": "model",
+  "image_id": "sha256:1c547a334138af68cb39bc40ac7cb312d805818994691ac7bd4548340947a0fa",
+  "gpu_before": "NVIDIA GeForce RTX 3060 Ti, 100.00, 21.07, 7815, 8192, 41.16, 5, 210, 405",
+  "git_commit": "47480a186dfef49368670d05b59daa2ddf21b044",
+  "gpu_after": "NVIDIA GeForce RTX 3060 Ti, 100.00, 99.84, 7792, 8192, 57.75, 98, 795, 6801"
+}

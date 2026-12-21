@@ -1,0 +1,420 @@
+{
+  "schema": 13,
+  "kind": "cuda-rows2-counters-v13",
+  "schedule": [
+    {
+      "target": "control3",
+      "run": 1,
+      "runtime": "reference",
+      "binary_symbol_sha256": "59e3b43704d9f67d07d36ab0643ae9e7eb7b0363d68481494cf7d76280c5f3f8"
+    },
+    {
+      "target": "control3",
+      "run": 1,
+      "runtime": "rows2",
+      "binary_symbol_sha256": "176a4031b5ec4b323f98060394a45bc773fb16c078809ed73231ca0b06f0fc92"
+    },
+    {
+      "target": "gate4",
+      "run": 1,
+      "runtime": "rows2",
+      "binary_symbol_sha256": "5390374d89f8444d61ef19738e9d4d9b64e8fd22134a957afef063db6ffc9137"
+    },
+    {
+      "target": "gate4",
+      "run": 1,
+      "runtime": "reference",
+      "binary_symbol_sha256": "378eb40dffaa2f98b76b84be942a2d4101b753f04774ab60f2e2878cf5d15b5c"
+    },
+    {
+      "target": "control4",
+      "run": 1,
+      "runtime": "reference",
+      "binary_symbol_sha256": "e641b97b863c455a8bc212b579a3b7d0dfb52ec86b88a2fe6ee42d9a2774dea1"
+    },
+    {
+      "target": "control4",
+      "run": 1,
+      "runtime": "rows2",
+      "binary_symbol_sha256": "c3b03ccd14b53c9dc0886351c1c826ea691157c07a2ed04ba6f2d988111f3a38"
+    },
+    {
+      "target": "gate3",
+      "run": 1,
+      "runtime": "rows2",
+      "binary_symbol_sha256": "81634f48fc396ec676f2a6a7d4412438183cb4eafb2ea9036682ec8a7657ab9b"
+    },
+    {
+      "target": "gate3",
+      "run": 1,
+      "runtime": "reference",
+      "binary_symbol_sha256": "4dc1f1d77d87fde1c89a6641287633b3b7224230480e3640ecb1f8aba0650d71"
+    },
+    {
+      "target": "control4",
+      "run": 2,
+      "runtime": "rows2",
+      "binary_symbol_sha256": "c3b03ccd14b53c9dc0886351c1c826ea691157c07a2ed04ba6f2d988111f3a38"
+    },
+    {
+      "target": "control4",
+      "run": 2,
+      "runtime": "reference",
+      "binary_symbol_sha256": "e641b97b863c455a8bc212b579a3b7d0dfb52ec86b88a2fe6ee42d9a2774dea1"
+    },
+    {
+      "target": "control3",
+      "run": 2,
+      "runtime": "reference",
+      "binary_symbol_sha256": "59e3b43704d9f67d07d36ab0643ae9e7eb7b0363d68481494cf7d76280c5f3f8"
+    },
+    {
+      "target": "control3",
+      "run": 2,
+      "runtime": "rows2",
+      "binary_symbol_sha256": "176a4031b5ec4b323f98060394a45bc773fb16c078809ed73231ca0b06f0fc92"
+    },
+    {
+      "target": "gate3",
+      "run": 2,
+      "runtime": "rows2",
+      "binary_symbol_sha256": "81634f48fc396ec676f2a6a7d4412438183cb4eafb2ea9036682ec8a7657ab9b"
+    },
+    {
+      "target": "gate3",
+      "run": 2,
+      "runtime": "reference",
+      "binary_symbol_sha256": "4dc1f1d77d87fde1c89a6641287633b3b7224230480e3640ecb1f8aba0650d71"
+    },
+    {
+      "target": "gate4",
+      "run": 2,
+      "runtime": "reference",
+      "binary_symbol_sha256": "378eb40dffaa2f98b76b84be942a2d4101b753f04774ab60f2e2878cf5d15b5c"
+    },
+    {
+      "target": "gate4",
+      "run": 2,
+      "runtime": "rows2",
+      "binary_symbol_sha256": "5390374d89f8444d61ef19738e9d4d9b64e8fd22134a957afef063db6ffc9137"
+    },
+    {
+      "target": "gate4",
+      "run": 3,
+      "runtime": "reference",
+      "binary_symbol_sha256": "378eb40dffaa2f98b76b84be942a2d4101b753f04774ab60f2e2878cf5d15b5c"
+    },
+    {
+      "target": "gate4",
+      "run": 3,
+      "runtime": "rows2",
+      "binary_symbol_sha256": "5390374d89f8444d61ef19738e9d4d9b64e8fd22134a957afef063db6ffc9137"
+    },
+    {
+      "target": "control4",
+      "run": 3,
+      "runtime": "rows2",
+      "binary_symbol_sha256": "c3b03ccd14b53c9dc0886351c1c826ea691157c07a2ed04ba6f2d988111f3a38"
+    },
+    {
+      "target": "control4",
+      "run": 3,
+      "runtime": "reference",
+      "binary_symbol_sha256": "e641b97b863c455a8bc212b579a3b7d0dfb52ec86b88a2fe6ee42d9a2774dea1"
+    },
+    {
+      "target": "control3",
+      "run": 3,
+      "runtime": "reference",
+      "binary_symbol_sha256": "59e3b43704d9f67d07d36ab0643ae9e7eb7b0363d68481494cf7d76280c5f3f8"
+    },
+    {
+      "target": "control3",
+      "run": 3,
+      "runtime": "rows2",
+      "binary_symbol_sha256": "176a4031b5ec4b323f98060394a45bc773fb16c078809ed73231ca0b06f0fc92"
+    },
+    {
+      "target": "gate3",
+      "run": 3,
+      "runtime": "rows2",
+      "binary_symbol_sha256": "81634f48fc396ec676f2a6a7d4412438183cb4eafb2ea9036682ec8a7657ab9b"
+    },
+    {
+      "target": "gate3",
+      "run": 3,
+      "runtime": "reference",
+      "binary_symbol_sha256": "4dc1f1d77d87fde1c89a6641287633b3b7224230480e3640ecb1f8aba0650d71"
+    }
+  ],
+  "candidate_session": "2026-12-17_23-58-52",
+  "comparison_session": "2026-12-18_00-22-09",
+  "candidate_dll": {
+    "bytes": 43974144,
+    "sha256": "ddd1856fbee9beac709535dac635c7fef4d556f5afb36bc30f43d5d77c3aa751"
+  },
+  "reference_session": "2026-12-17_22-31-12",
+  "source": {
+    "repository": "https://github.com/PrismML-Eng/llama.cpp",
+    "commit": "ba8becbe83fc7026ead9775f9f9696b576f64417",
+    "path": "ggml/src/ggml-cuda/mmvq-ptq1_0.cuh",
+    "blob_sha": "577ac774bef1fba836c064c764314bcc477d0d72",
+    "template_parameters": [
+      "ncols",
+      "ROWS",
+      "has_fusion",
+      "has_gate"
+    ],
+    "verification": "reported runtime commit resolved in PrismML fork; not a reproducible-build proof"
+  },
+  "flags": {
+    "--n-gpu-layers": "99",
+    "--parallel": "1",
+    "--flash-attn": "on",
+    "--cache-type-k": "q8_0",
+    "--cache-type-v": "q8_0",
+    "--spec-type": "draft-mtp",
+    "--spec-draft-type-k": "q4_0",
+    "--spec-draft-type-v": "q4_0",
+    "--ctx-size": "16384",
+    "--spec-draft-n-max": "2",
+    "--spec-draft-window": "2048",
+    "--spec-draft-p-min": "0.25"
+  },
+  "workload": "short",
+  "tokens": 256,
+  "seed": 42,
+  "temperature": 0,
+  "prompt_sha256": "3f75598b43c115e7ff7b12f29cd044854747dce4e8894bf1a04e4d37e43b5fc5",
+  "launch_skip": 0,
+  "launch_count": 1,
+  "max_attempt_seconds": 300,
+  "power_limit_w": 100,
+  "clock_control": "none",
+  "cache_control": "none",
+  "graph_profiling": "node",
+  "replay_mode": "kernel",
+  "production_changes": false,
+  "deploy": false,
+  "expected_shapes": {
+    "gate3": {
+      "shapes": null
+    },
+    "gate4": {
+      "shapes": null
+    },
+    "control3": {
+      "shapes": null
+    },
+    "control4": {
+      "shapes": null
+    }
+  },
+  "comparison_sha256": "305ddda5e6e394405b42db063e8c105b47d627e185b6e1e07635fb3c40b05b30",
+  "static_resources": {
+    "reference-gate3": {
+      "REG": 168,
+      "STACK": 72,
+      "SHARED": 0,
+      "LOCAL": 0,
+      "CONSTANT[2]": 48,
+      "CONSTANT[0]": 528,
+      "TEXTURE": 0,
+      "SURFACE": 0,
+      "SAMPLER": 0
+    },
+    "reference-gate4": {
+      "REG": 168,
+      "STACK": 608,
+      "SHARED": 0,
+      "LOCAL": 0,
+      "CONSTANT[2]": 48,
+      "CONSTANT[0]": 528,
+      "TEXTURE": 0,
+      "SURFACE": 0,
+      "SAMPLER": 0
+    },
+    "reference-control3": {
+      "REG": 168,
+      "STACK": 0,
+      "SHARED": 0,
+      "LOCAL": 0,
+      "CONSTANT[0]": 528,
+      "TEXTURE": 0,
+      "SURFACE": 0,
+      "SAMPLER": 0
+    },
+    "reference-control4": {
+      "REG": 168,
+      "STACK": 0,
+      "SHARED": 0,
+      "LOCAL": 0,
+      "CONSTANT[0]": 528,
+      "TEXTURE": 0,
+      "SURFACE": 0,
+      "SAMPLER": 0
+    },
+    "rows2-gate3": {
+      "REG": 163,
+      "STACK": 0,
+      "SHARED": 0,
+      "LOCAL": 0,
+      "CONSTANT[2]": 48,
+      "CONSTANT[0]": 528,
+      "TEXTURE": 0,
+      "SURFACE": 0,
+      "SAMPLER": 0
+    },
+    "rows2-gate4": {
+      "REG": 168,
+      "STACK": 0,
+      "SHARED": 0,
+      "LOCAL": 0,
+      "CONSTANT[2]": 48,
+      "CONSTANT[0]": 528,
+      "TEXTURE": 0,
+      "SURFACE": 0,
+      "SAMPLER": 0
+    },
+    "rows2-control3": {
+      "REG": 162,
+      "STACK": 0,
+      "SHARED": 0,
+      "LOCAL": 0,
+      "CONSTANT[0]": 528,
+      "TEXTURE": 0,
+      "SURFACE": 0,
+      "SAMPLER": 0
+    },
+    "rows2-control4": {
+      "REG": 167,
+      "STACK": 0,
+      "SHARED": 0,
+      "LOCAL": 0,
+      "CONSTANT[0]": 528,
+      "TEXTURE": 0,
+      "SURFACE": 0,
+      "SAMPLER": 0
+    }
+  },
+  "gpu": {
+    "index": "0",
+    "name": "NVIDIA GeForce RTX 3060 Ti",
+    "driver": "621.24",
+    "power_limit_w": 100.0,
+    "vram_mib": 8192.0
+  },
+  "nvcc_version": "nvcc: NVIDIA (R) Cuda compiler driver\nCopyright (c) 2005-2026 NVIDIA Corporation\nBuilt on Sun_Oct_12_19:25:36_Pacific_Standard_Time_2026\nCuda compilation tools, release 13.5, V13.5.37\nBuild cuda_13.5.r13.5/compiler.39125733_0",
+  "tool_version": "NVIDIA (R) Nsight Compute Command Line Profiler\nCopyright (c) 2018-2026 NVIDIA Corporation\nVersion 2026.4.0.0 (build 39012641) (public-release)",
+  "metrics_collected": [
+    "l1tex__t_sectors_pipe_lsu_mem_local_op_ld.sum",
+    "l1tex__t_sectors_pipe_lsu_mem_local_op_st.sum",
+    "gpu__time_duration.sum",
+    "sm__warps_active.avg.pct_of_peak_sustained_active",
+    "sm__throughput.avg.pct_of_peak_sustained_elapsed",
+    "dram__throughput.avg.pct_of_peak_sustained_elapsed",
+    "dram__bytes_read.sum",
+    "dram__bytes_write.sum",
+    "l1tex__t_sector_hit_rate.pct",
+    "lts__t_sector_hit_rate.pct",
+    "smsp__warp_issue_stalled_long_scoreboard_per_warp_active.pct",
+    "smsp__warp_issue_stalled_short_scoreboard_per_warp_active.pct",
+    "smsp__warp_issue_stalled_wait_per_warp_active.pct"
+  ],
+  "runtime_artifacts": {
+    "reference": {
+      "ggml-base.dll": {
+        "bytes": 749056,
+        "sha256": "d93b244d1f6e5e518b9ea48ea8c9d724a290bf6e84ce5939c01f6541e8b6ea1a"
+      },
+      "ggml-cpu.dll": {
+        "bytes": 1211392,
+        "sha256": "8eee8f54e90e89da38d33d68458a924a0acb824a1d57e902b5b49775c662c03e"
+      },
+      "ggml-cuda.dll": {
+        "bytes": 44040704,
+        "sha256": "cb9d1c44eb2cf526ececaeba135dfc5fce4105896ba94bbe1680c051a716c851"
+      },
+      "ggml.dll": {
+        "bytes": 62464,
+        "sha256": "ab5d8aa8f3813a24b2ad2681b310998c26c86c48e503ada3f4224227baac47d4"
+      },
+      "llama-common.dll": {
+        "bytes": 9150464,
+        "sha256": "c9803d686ad39d97693241ab9e2df883446a410e34c1666f2379c029c77f195b"
+      },
+      "llama-server-impl.dll": {
+        "bytes": 3768320,
+        "sha256": "d62ba79d4056f94947af035508b9470aa489eec7798aa0e5e788c1d56142b603"
+      },
+      "llama-server.exe": {
+        "bytes": 10240,
+        "sha256": "3a4ce45c30aeedf51f8f022c8e72044c9095c9e2ed30621f992eeb22927cce45"
+      },
+      "llama.dll": {
+        "bytes": 3183616,
+        "sha256": "f80ff1c63e60f149fc4b58c258c049c71c6dc64a6c1d87cb11259100eebb3b03"
+      },
+      "mtmd.dll": {
+        "bytes": 2733056,
+        "sha256": "f69b58726d48944553cfe19146b9d6a40a9c5b9257ec5c8b33515e5883df90ee"
+      },
+      "test-backend-ops.exe": {
+        "bytes": 1546240,
+        "sha256": "133c9e49c80537cc1225f1414580b227132fd2dce0d8ca354005486b7948a847"
+      }
+    },
+    "rows2": {
+      "ggml-base.dll": {
+        "bytes": 749056,
+        "sha256": "d93b244d1f6e5e518b9ea48ea8c9d724a290bf6e84ce5939c01f6541e8b6ea1a"
+      },
+      "ggml-cpu.dll": {
+        "bytes": 1211392,
+        "sha256": "8eee8f54e90e89da38d33d68458a924a0acb824a1d57e902b5b49775c662c03e"
+      },
+      "ggml-cuda.dll": {
+        "bytes": 43974144,
+        "sha256": "ddd1856fbee9beac709535dac635c7fef4d556f5afb36bc30f43d5d77c3aa751"
+      },
+      "ggml.dll": {
+        "bytes": 62464,
+        "sha256": "ab5d8aa8f3813a24b2ad2681b310998c26c86c48e503ada3f4224227baac47d4"
+      },
+      "llama-common.dll": {
+        "bytes": 9150464,
+        "sha256": "c9803d686ad39d97693241ab9e2df883446a410e34c1666f2379c029c77f195b"
+      },
+      "llama-server-impl.dll": {
+        "bytes": 3768320,
+        "sha256": "d62ba79d4056f94947af035508b9470aa489eec7798aa0e5e788c1d56142b603"
+      },
+      "llama-server.exe": {
+        "bytes": 10240,
+        "sha256": "3a4ce45c30aeedf51f8f022c8e72044c9095c9e2ed30621f992eeb22927cce45"
+      },
+      "llama.dll": {
+        "bytes": 3183616,
+        "sha256": "f80ff1c63e60f149fc4b58c258c049c71c6dc64a6c1d87cb11259100eebb3b03"
+      },
+      "mtmd.dll": {
+        "bytes": 2733056,
+        "sha256": "f69b58726d48944553cfe19146b9d6a40a9c5b9257ec5c8b33515e5883df90ee"
+      },
+      "test-backend-ops.exe": {
+        "bytes": 1546240,
+        "sha256": "133c9e49c80537cc1225f1414580b227132fd2dce0d8ca354005486b7948a847"
+      }
+    }
+  },
+  "model_artifacts": {
+    "Ternary-Bonsai-2.5-27B-PTQ1_0-mtp.gguf": {
+      "bytes": 6232818944,
+      "sha256": "e0fc5f3d47b9c926d52677d303b19df356a2376614b3e1cb9973865fc04ca431"
+    },
+    "Ternary-Bonsai-2.5-27B-mmproj-BF16.gguf": {
+      "bytes": 931145856,
+      "sha256": "e287342d92332fa3577ed1d42e921dac9370c08da58ba9337fa450f6cc76cfd7"
+    }
+  }
+}

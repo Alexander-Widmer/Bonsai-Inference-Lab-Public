@@ -1,0 +1,14 @@
+{
+  "id": "10-async-retry",
+  "category": "Async",
+  "description": "Call operation up to maxAttempts times. Retry only InvalidOperationException, propagate last exception, never retry cancellation. Validate maxAttempts >= 1; check token before each attempt.",
+  "signature": "public static async Task<int> Solve(Func<CancellationToken,Task<int>> operation,int maxAttempts,CancellationToken token)",
+  "reference": "if(maxAttempts<1)throw new ArgumentOutOfRangeException(nameof(maxAttempts));for(int attempt=1;;attempt++){token.ThrowIfCancellationRequested();try{return await operation(token);}catch(InvalidOperationException) when(attempt<maxAttempts){}}",
+  "checks": [
+    "Check(()=>{int n=0;return Solution.Solve(ct=>++n<3?Task.FromException<int>(new InvalidOperationException()):Task.FromResult(7),3,CancellationToken.None).GetAwaiter().GetResult()==7&&n==3;})",
+    "Check(()=>{int n=0;return Throws<InvalidOperationException>(()=>Solution.Solve(ct=>{n++;return Task.FromException<int>(new InvalidOperationException());},2,CancellationToken.None).GetAwaiter().GetResult())&&n==2;})",
+    "Throws<ArgumentOutOfRangeException>(()=>Solution.Solve(ct=>Task.FromResult(0),0,CancellationToken.None).GetAwaiter().GetResult())",
+    "Check(()=>{int n=0;return Throws<OperationCanceledException>(()=>Solution.Solve(ct=>{n++;return Task.FromResult(0);},2,new CancellationToken(true)).GetAwaiter().GetResult())&&n==0;})"
+  ],
+  "starter": null
+}

@@ -1,0 +1,38 @@
+{
+  "publishedUtc": "2026-12-17T21:57:21.1890812Z",
+  "schema": 1,
+  "files": [
+    {
+      "path": "Analysis.json.txt",
+      "bytes": 7461,
+      "sha256": "1563D39DD53649A39BA8BBF651C6CED9EBD8E423651752E82D7EC3FAD6204868"
+    },
+    {
+      "path": "Analysis.md.txt",
+      "bytes": 732,
+      "sha256": "D8FC9389768AB44E0D6CE9C3E01A04F22BDA6F9536EB18E656C50D4DCB758513"
+    },
+    {
+      "path": "Completed.json.txt",
+      "bytes": 124,
+      "sha256": "9EE4C784E03B0426438EDC400290FC1C8E133EC3B32B4F7CEB79DDC37BE3EF24"
+    },
+    {
+      "path": "PerformanceSummary.json.txt",
+      "bytes": 7463,
+      "sha256": "6432913872ECD39F825AE94ADF7BB6B90A9510FD1B83499DC6850E2BC1234D1E"
+    },
+    {
+      "path": "PerformanceSummary.md.txt",
+      "bytes": 732,
+      "sha256": "D8FC9389768AB44E0D6CE9C3E01A04F22BDA6F9536EB18E656C50D4DCB758513"
+    },
+    {
+      "path": "RunManifest.json.txt",
+      "bytes": 2848,
+      "sha256": "34F0E70E8288A81E92A9B8B21F82D579CACAF0595140F758E6F164AE3A544070"
+    }
+  ],
+  "kind": "Tuning",
+  "session": "2026-12-17_22-31-12"
+}

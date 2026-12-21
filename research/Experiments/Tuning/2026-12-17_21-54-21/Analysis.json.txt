@@ -1,0 +1,321 @@
+{
+  "kind": "cuda-hardware-counters-v10",
+  "data": [
+    {
+      "target": "control4",
+      "launch": {
+        "gridX": 640,
+        "gridY": 1,
+        "gridZ": 1,
+        "blockX": 128,
+        "blockY": 1,
+        "blockZ": 1,
+        "registersPerThread": 168,
+        "staticSharedMemory": 0,
+        "dynamicSharedMemory": 6272
+      },
+      "binary_symbol_sha256": "e641b97b863c455a8bc212b579a3b7d0dfb52ec86b88a2fe6ee42d9a2774dea1",
+      "metrics": {
+        "l1tex__t_sectors_pipe_lsu_mem_local_op_ld.sum": {
+          "value": 0.0,
+          "unit": "sector"
+        },
+        "l1tex__t_sectors_pipe_lsu_mem_local_op_st.sum": {
+          "value": 0.0,
+          "unit": "sector"
+        },
+        "gpu__time_duration.sum": {
+          "value": 36928.0,
+          "unit": "ns"
+        },
+        "sm__warps_active.avg.pct_of_peak_sustained_active": {
+          "value": 20.1,
+          "unit": "%"
+        },
+        "sm__throughput.avg.pct_of_peak_sustained_elapsed": {
+          "value": 42.97,
+          "unit": "%"
+        },
+        "dram__throughput.avg.pct_of_peak_sustained_elapsed": {
+          "value": 45.05,
+          "unit": "%"
+        },
+        "dram__bytes_read.sum": {
+          "value": 7037312.0,
+          "unit": "byte"
+        },
+        "dram__bytes_write.sum": {
+          "value": 191872.0,
+          "unit": "byte"
+        },
+        "l1tex__t_sector_hit_rate.pct": {
+          "value": 88.84,
+          "unit": "%"
+        },
+        "lts__t_sector_hit_rate.pct": {
+          "value": 32.54,
+          "unit": "%"
+        },
+        "smsp__warp_issue_stalled_long_scoreboard_per_warp_active.pct": {
+          "value": 14.28,
+          "unit": "%"
+        },
+        "smsp__warp_issue_stalled_short_scoreboard_per_warp_active.pct": {
+          "value": 0.23,
+          "unit": "%"
+        },
+        "smsp__warp_issue_stalled_wait_per_warp_active.pct": {
+          "value": 15.56,
+          "unit": "%"
+        }
+      },
+      "run": 1,
+      "request_status": "INTERRUPTED_BY_PROFILER_OR_TRANSPORT",
+      "reported_replay_pass_counts": [
+        8
+      ],
+      "profiler_warning_count": 3,
+      "report_format": ".ncu-repz",
+      "raw_encoding": "cp1252",
+      "report_sha256": "ab88309906835564cc49eb8755bb3af19ad911c8ad11cc0cc5ebbb84be181950",
+      "raw_sha256": "dee8cb506ac6f456a6a4b92f5f00f817d1eccb26c2588303dbc301daf95ed0c6"
+    },
+    {
+      "target": "gate4",
+      "launch": {
+        "gridX": 1451,
+        "gridY": 1,
+        "gridZ": 1,
+        "blockX": 128,
+        "blockY": 1,
+        "blockZ": 1,
+        "registersPerThread": 168,
+        "staticSharedMemory": 0,
+        "dynamicSharedMemory": 15744
+      },
+      "binary_symbol_sha256": "378eb40dffaa2f98b76b84be942a2d4101b753f04774ab60f2e2878cf5d15b5c",
+      "metrics": {
+        "l1tex__t_sectors_pipe_lsu_mem_local_op_ld.sum": {
+          "value": 4200645.0,
+          "unit": "sector"
+        },
+        "l1tex__t_sectors_pipe_lsu_mem_local_op_st.sum": {
+          "value": 3482400.0,
+          "unit": "sector"
+        },
+        "gpu__time_duration.sum": {
+          "value": 623872.0,
+          "unit": "ns"
+        },
+        "sm__warps_active.avg.pct_of_peak_sustained_active": {
+          "value": 24.65,
+          "unit": "%"
+        },
+        "sm__throughput.avg.pct_of_peak_sustained_elapsed": {
+          "value": 15.42,
+          "unit": "%"
+        },
+        "dram__throughput.avg.pct_of_peak_sustained_elapsed": {
+          "value": 85.1,
+          "unit": "%"
+        },
+        "dram__bytes_read.sum": {
+          "value": 121963392.0,
+          "unit": "byte"
+        },
+        "dram__bytes_write.sum": {
+          "value": 108877184.0,
+          "unit": "byte"
+        },
+        "l1tex__t_sector_hit_rate.pct": {
+          "value": 52.91,
+          "unit": "%"
+        },
+        "lts__t_sector_hit_rate.pct": {
+          "value": 63.72,
+          "unit": "%"
+        },
+        "smsp__warp_issue_stalled_long_scoreboard_per_warp_active.pct": {
+          "value": 77.9,
+          "unit": "%"
+        },
+        "smsp__warp_issue_stalled_short_scoreboard_per_warp_active.pct": {
+          "value": 0.31,
+          "unit": "%"
+        },
+        "smsp__warp_issue_stalled_wait_per_warp_active.pct": {
+          "value": 3.9,
+          "unit": "%"
+        }
+      },
+      "run": 1,
+      "request_status": "INTERRUPTED_BY_PROFILER_OR_TRANSPORT",
+      "reported_replay_pass_counts": [
+        8
+      ],
+      "profiler_warning_count": 3,
+      "report_format": ".ncu-repz",
+      "raw_encoding": "cp1252",
+      "report_sha256": "d8deaeb3c2d6530108b067384c1dba6c4a8de98b2f0faa42ea4dbb1fd8f14adc",
+      "raw_sha256": "55d98bfae4ceb32de63970dfc4705f8d36069a5f2c835f7a99e0173648cabdb8"
+    },
+    {
+      "target": "control4",
+      "launch": {
+        "gridX": 640,
+        "gridY": 1,
+        "gridZ": 1,
+        "blockX": 128,
+        "blockY": 1,
+        "blockZ": 1,
+        "registersPerThread": 168,
+        "staticSharedMemory": 0,
+        "dynamicSharedMemory": 6272
+      },
+      "binary_symbol_sha256": "e641b97b863c455a8bc212b579a3b7d0dfb52ec86b88a2fe6ee42d9a2774dea1",
+      "metrics": {
+        "l1tex__t_sectors_pipe_lsu_mem_local_op_ld.sum": {
+          "value": 0.0,
+          "unit": "sector"
+        },
+        "l1tex__t_sectors_pipe_lsu_mem_local_op_st.sum": {
+          "value": 0.0,
+          "unit": "sector"
+        },
+        "gpu__time_duration.sum": {
+          "value": 31520.0,
+          "unit": "ns"
+        },
+        "sm__warps_active.avg.pct_of_peak_sustained_active": {
+          "value": 20.16,
+          "unit": "%"
+        },
+        "sm__throughput.avg.pct_of_peak_sustained_elapsed": {
+          "value": 39.15,
+          "unit": "%"
+        },
+        "dram__throughput.avg.pct_of_peak_sustained_elapsed": {
+          "value": 53.09,
+          "unit": "%"
+        },
+        "dram__bytes_read.sum": {
+          "value": 7044224.0,
+          "unit": "byte"
+        },
+        "dram__bytes_write.sum": {
+          "value": 227968.0,
+          "unit": "byte"
+        },
+        "l1tex__t_sector_hit_rate.pct": {
+          "value": 88.59,
+          "unit": "%"
+        },
+        "lts__t_sector_hit_rate.pct": {
+          "value": 34.56,
+          "unit": "%"
+        },
+        "smsp__warp_issue_stalled_long_scoreboard_per_warp_active.pct": {
+          "value": 21.16,
+          "unit": "%"
+        },
+        "smsp__warp_issue_stalled_short_scoreboard_per_warp_active.pct": {
+          "value": 0.21,
+          "unit": "%"
+        },
+        "smsp__warp_issue_stalled_wait_per_warp_active.pct": {
+          "value": 14.19,
+          "unit": "%"
+        }
+      },
+      "run": 2,
+      "request_status": "INTERRUPTED_BY_PROFILER_OR_TRANSPORT",
+      "reported_replay_pass_counts": [
+        8
+      ],
+      "profiler_warning_count": 3,
+      "report_format": ".ncu-repz",
+      "raw_encoding": "cp1252",
+      "report_sha256": "ae89f06aba57b3706906076d5352afb91d14fc9bae826ce28599e80578a080cf",
+      "raw_sha256": "0749b7a20aafb7c2908f08395db52e243737b7e43b62b0cd1e95b66dffef782f"
+    },
+    {
+      "target": "gate4",
+      "launch": {
+        "gridX": 1451,
+        "gridY": 1,
+        "gridZ": 1,
+        "blockX": 128,
+        "blockY": 1,
+        "blockZ": 1,
+        "registersPerThread": 168,
+        "staticSharedMemory": 0,
+        "dynamicSharedMemory": 15744
+      },
+      "binary_symbol_sha256": "378eb40dffaa2f98b76b84be942a2d4101b753f04774ab60f2e2878cf5d15b5c",
+      "metrics": {
+        "l1tex__t_sectors_pipe_lsu_mem_local_op_ld.sum": {
+          "value": 4200645.0,
+          "unit": "sector"
+        },
+        "l1tex__t_sectors_pipe_lsu_mem_local_op_st.sum": {
+          "value": 3482400.0,
+          "unit": "sector"
+        },
+        "gpu__time_duration.sum": {
+          "value": 578304.0,
+          "unit": "ns"
+        },
+        "sm__warps_active.avg.pct_of_peak_sustained_active": {
+          "value": 24.63,
+          "unit": "%"
+        },
+        "sm__throughput.avg.pct_of_peak_sustained_elapsed": {
+          "value": 15.79,
+          "unit": "%"
+        },
+        "dram__throughput.avg.pct_of_peak_sustained_elapsed": {
+          "value": 90.11,
+          "unit": "%"
+        },
+        "dram__bytes_read.sum": {
+          "value": 117645056.0,
+          "unit": "byte"
+        },
+        "dram__bytes_write.sum": {
+          "value": 108940416.0,
+          "unit": "byte"
+        },
+        "l1tex__t_sector_hit_rate.pct": {
+          "value": 52.62,
+          "unit": "%"
+        },
+        "lts__t_sector_hit_rate.pct": {
+          "value": 62.51,
+          "unit": "%"
+        },
+        "smsp__warp_issue_stalled_long_scoreboard_per_warp_active.pct": {
+          "value": 78.88,
+          "unit": "%"
+        },
+        "smsp__warp_issue_stalled_short_scoreboard_per_warp_active.pct": {
+          "value": 0.34,
+          "unit": "%"
+        },
+        "smsp__warp_issue_stalled_wait_per_warp_active.pct": {
+          "value": 3.86,
+          "unit": "%"
+        }
+      },
+      "run": 2,
+      "request_status": "INTERRUPTED_BY_PROFILER_OR_TRANSPORT",
+      "reported_replay_pass_counts": [
+        8
+      ],
+      "profiler_warning_count": 3,
+      "report_format": ".ncu-repz",
+      "raw_encoding": "cp1252",
+      "report_sha256": "5a4e7ccca065988f5a7e4bd57e17796a8d61e99be522ad51fd8e0bf3b8e30faa",
+      "raw_sha256": "a78e76445d1d869b131756a10bc0a32e69236572e6d6f5142abe664f928dbb9d"
+    }
+  ]
+}

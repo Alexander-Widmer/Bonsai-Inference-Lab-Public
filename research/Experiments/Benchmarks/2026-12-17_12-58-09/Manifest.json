@@ -1,0 +1,38 @@
+{
+  "files": [
+    {
+      "path": "Analysis.json.txt",
+      "bytes": 11158,
+      "sha256": "934F2E17695654B89BA7F6BC2981E2D917B1FD933866A43F80C345CC0257A908"
+    },
+    {
+      "path": "Analysis.md.txt",
+      "bytes": 2917,
+      "sha256": "6EDD99318A8655D8DDEF9EF083729FD428A07FC677DD67444A407336E63EB16B"
+    },
+    {
+      "path": "CodingSummary.json.txt",
+      "bytes": 11160,
+      "sha256": "909CBACE7F8E2FF722E129295F483EB48A0868D1959E9BC3BD2CA4F754CFAFE9"
+    },
+    {
+      "path": "CodingSummary.md.txt",
+      "bytes": 2917,
+      "sha256": "6EDD99318A8655D8DDEF9EF083729FD428A07FC677DD67444A407336E63EB16B"
+    },
+    {
+      "path": "Completed.json.txt",
+      "bytes": 42,
+      "sha256": "856180E923C700EF878FE458348C8584E7426C0656081128A87CB5579E429A3F"
+    },
+    {
+      "path": "RunManifest.json.txt",
+      "bytes": 6174,
+      "sha256": "E19A43B5C8636D0C44866FEEB8F2073E2A68BEBCB244ED2567B82AC3F42597DE"
+    }
+  ],
+  "schema": 1,
+  "session": "2026-12-17_12-58-09",
+  "publishedUtc": "2026-12-17T13:18:03.0064642Z",
+  "kind": "Benchmarks"
+}

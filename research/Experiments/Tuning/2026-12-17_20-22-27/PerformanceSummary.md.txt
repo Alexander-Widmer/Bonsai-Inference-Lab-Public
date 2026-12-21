@@ -1,0 +1,29 @@
+# Offline CUDA launch-shape comparison (V7)
+
+Fast source: 2026-12-17_20-08-38; slow source: 2026-12-17_20-10-24.
+No CUDA workload was launched. Whole-trace aggregate timing includes startup and prefill.
+
+- Same grid/block geometry counts: True
+- Same observed launch signature counts: True
+- Same ordered signature fingerprint: True
+- Core resource metadata complete: True
+
+| Kernel | Fast calls | Slow calls | Fast ms | Slow ms | Slow/Fast |
+|---|---:|---:|---:|---:|---:|
+| `void mul_mat_vec_ptq1_0_pt<(int)3, (int)4, (bool)1, (bool)1>` | 7488 | 7488 | 1229.919 | 3244.383 | 2.638 |
+| `void mul_mat_vec_ptq1_0_pt<(int)4, (int)4, (bool)1, (bool)1>` | 64 | 64 | 37.925 | 354.578 | 9.349 |
+| `void mul_mat_vec_ptq1_0_pt<(int)2, (int)4, (bool)0, (bool)0>` | 145 | 145 | 3.720 | 3.731 | 1.003 |
+| `void mul_mat_vec_ptq1_0_pt<(int)2, (int)4, (bool)1, (bool)1>` | 63 | 63 | 6.286 | 6.282 | 0.999 |
+| `void mul_mat_vec_ptq1_0_pt<(int)2, (int)4, (bool)1, (bool)0>` | 126 | 126 | 5.150 | 5.126 | 0.995 |
+| `void mul_mat_vec_ptq1_0_pt<(int)4, (int)4, (bool)1, (bool)0>` | 128 | 128 | 8.766 | 8.545 | 0.975 |
+| `void mul_mat_vec_ptq1_0_pt<(int)4, (int)4, (bool)0, (bool)0>` | 144 | 144 | 4.430 | 4.203 | 0.949 |
+| `void mul_mat_vec_ptq1_0_pt<(int)1, (int)1, (bool)1, (bool)1>` | 65 | 65 | 6.660 | 6.427 | 0.965 |
+| `void mul_mat_vec_ptq1_0_pt<(int)1, (int)1, (bool)1, (bool)0>` | 129 | 129 | 5.300 | 4.936 | 0.931 |
+| `void mul_mat_vec_ptq1_0_pt<(int)1, (int)1, (bool)0, (bool)0>` | 381 | 381 | 175.045 | 169.254 | 0.967 |
+| `void mul_mat_vec_ptq1_0_pt<(int)3, (int)4, (bool)0, (bool)0>` | 16965 | 16965 | 769.536 | 575.187 | 0.747 |
+| `void mul_mat_vec_ptq1_0_pt<(int)3, (int)4, (bool)1, (bool)0>` | 14976 | 14976 | 1047.739 | 795.569 | 0.759 |
+
+Full launch groups, distributions, relative timing ranges and distinct context/stream counts are in PerformanceSummary.json.
+Relative time starts at the first recorded kernel, not at inference start. No phase boundaries, live arguments, occupancy, GPU clocks or hardware counters are inferred.
+Same launch geometry does not prove identical live tensor addresses, residency or instruction paths.
+Missing optional metadata is null; raw SQLite and trace files remain private.

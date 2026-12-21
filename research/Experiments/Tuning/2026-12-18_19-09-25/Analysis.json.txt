@@ -1,0 +1,1831 @@
+{
+  "schema": 21,
+  "kind": "gate34-rows2-differential-trace-v21",
+  "prior_session": "2026-12-18_16-07-34",
+  "build_session": "2026-12-18_12-21-36",
+  "expected_dll": {
+    "bytes": 44006912,
+    "sha256": "a7d3b945f1fcd35ca5be905bba9c9838d2fed833a08535247fa7b4e60350516b"
+  },
+  "driver": "621.24",
+  "flags": {
+    "--n-gpu-layers": "99",
+    "--parallel": "1",
+    "--flash-attn": "on",
+    "--cache-type-k": "q8_0",
+    "--cache-type-v": "q8_0",
+    "--spec-type": "draft-mtp",
+    "--spec-draft-type-k": "q4_0",
+    "--spec-draft-type-v": "q4_0",
+    "--ctx-size": "16384",
+    "--spec-draft-n-max": "2",
+    "--spec-draft-window": "2048",
+    "--spec-draft-p-min": "0.25"
+  },
+  "power_limit_w": 100,
+  "production_changes": false,
+  "deploy": false,
+  "sampling": {
+    "temperature": 0,
+    "seed": 42,
+    "top_k": 20,
+    "top_p": 0.95,
+    "min_p": 0,
+    "cache_prompt": false
+  },
+  "workload": "long",
+  "prompt_sha256": "bf27debad95b9bf29f951b9768d161a900a78e87ea56f5cbbf44207d72107850",
+  "schedule": [
+    {
+      "sequence": 1,
+      "tokens": 256,
+      "phase": "warmup"
+    },
+    {
+      "sequence": 2,
+      "tokens": 256,
+      "phase": "warmup"
+    },
+    {
+      "sequence": 3,
+      "tokens": 1,
+      "phase": "probe"
+    },
+    {
+      "sequence": 4,
+      "tokens": 128,
+      "phase": "probe"
+    },
+    {
+      "sequence": 5,
+      "tokens": 128,
+      "phase": "probe"
+    },
+    {
+      "sequence": 6,
+      "tokens": 1,
+      "phase": "probe"
+    }
+  ],
+  "capture_seconds": 300,
+  "request_timeout_seconds": 60,
+  "deadline_margin_seconds": 10,
+  "finalization_grace_seconds": 60,
+  "idle_gap_seconds": 5,
+  "split_gap_seconds": 2.0,
+  "cuda_graph_trace": "node",
+  "trace": "cuda",
+  "profiler_replay": false,
+  "scope": "Two fresh isolated Systems node traces; signed 128-minus-1-token differential. No replay, hardware counters, exact phase attribution, or native throughput claim.",
+  "reference_session": "2026-12-18_12-21-36",
+  "reference_dll": {
+    "bytes": 44006912,
+    "sha256": "a7d3b945f1fcd35ca5be905bba9c9838d2fed833a08535247fa7b4e60350516b"
+  },
+  "candidate_session": "2026-12-17_23-58-52",
+  "candidate_dll": {
+    "bytes": 43974144,
+    "sha256": "ddd1856fbee9beac709535dac635c7fef4d556f5afb36bc30f43d5d77c3aa751"
+  },
+  "order": [
+    "reference",
+    "rows2"
+  ],
+  "expected_geometry": {
+    "reference": {
+      "gridX": 640,
+      "gridY": 1,
+      "gridZ": 1,
+      "blockX": 128,
+      "blockY": 1,
+      "blockZ": 1,
+      "registersPerThread": 168,
+      "staticSharedMemory": 0,
+      "dynamicSharedMemory": 13152
+    },
+    "rows2": {
+      "gridX": 640,
+      "gridY": 1,
+      "gridZ": 1,
+      "blockX": 128,
+      "blockY": 1,
+      "blockZ": 1,
+      "registersPerThread": 162,
+      "staticSharedMemory": 0,
+      "dynamicSharedMemory": 13152
+    }
+  },
+  "templates": {
+    "reference": [
+      3,
+      4,
+      1,
+      0
+    ],
+    "rows2": [
+      3,
+      2,
+      1,
+      0
+    ]
+  },
+  "gpu": {
+    "index": "0",
+    "name": "NVIDIA GeForce RTX 3060 Ti",
+    "driver": "621.24",
+    "power_limit_w": 100.0,
+    "vram_mib": 8192.0
+  },
+  "runtime_artifacts": {
+    "reference": {
+      "ggml-base.dll": {
+        "bytes": 749056,
+        "sha256": "d93b244d1f6e5e518b9ea48ea8c9d724a290bf6e84ce5939c01f6541e8b6ea1a"
+      },
+      "ggml-cpu.dll": {
+        "bytes": 1211392,
+        "sha256": "8eee8f54e90e89da38d33d68458a924a0acb824a1d57e902b5b49775c662c03e"
+      },
+      "ggml-cuda.dll": {
+        "bytes": 44006912,
+        "sha256": "a7d3b945f1fcd35ca5be905bba9c9838d2fed833a08535247fa7b4e60350516b"
+      },
+      "ggml.dll": {
+        "bytes": 62464,
+        "sha256": "ab5d8aa8f3813a24b2ad2681b310998c26c86c48e503ada3f4224227baac47d4"
+      },
+      "llama-common.dll": {
+        "bytes": 9150464,
+        "sha256": "c9803d686ad39d97693241ab9e2df883446a410e34c1666f2379c029c77f195b"
+      },
+      "llama-server-impl.dll": {
+        "bytes": 3768320,
+        "sha256": "d62ba79d4056f94947af035508b9470aa489eec7798aa0e5e788c1d56142b603"
+      },
+      "llama-server.exe": {
+        "bytes": 10240,
+        "sha256": "3a4ce45c30aeedf51f8f022c8e72044c9095c9e2ed30621f992eeb22927cce45"
+      },
+      "llama.dll": {
+        "bytes": 3183616,
+        "sha256": "f80ff1c63e60f149fc4b58c258c049c71c6dc64a6c1d87cb11259100eebb3b03"
+      },
+      "mtmd.dll": {
+        "bytes": 2733056,
+        "sha256": "f69b58726d48944553cfe19146b9d6a40a9c5b9257ec5c8b33515e5883df90ee"
+      },
+      "test-backend-ops.exe": {
+        "bytes": 1546240,
+        "sha256": "133c9e49c80537cc1225f1414580b227132fd2dce0d8ca354005486b7948a847"
+      }
+    },
+    "rows2": {
+      "ggml-base.dll": {
+        "bytes": 749056,
+        "sha256": "d93b244d1f6e5e518b9ea48ea8c9d724a290bf6e84ce5939c01f6541e8b6ea1a"
+      },
+      "ggml-cpu.dll": {
+        "bytes": 1211392,
+        "sha256": "8eee8f54e90e89da38d33d68458a924a0acb824a1d57e902b5b49775c662c03e"
+      },
+      "ggml-cuda.dll": {
+        "bytes": 43974144,
+        "sha256": "ddd1856fbee9beac709535dac635c7fef4d556f5afb36bc30f43d5d77c3aa751"
+      },
+      "ggml.dll": {
+        "bytes": 62464,
+        "sha256": "ab5d8aa8f3813a24b2ad2681b310998c26c86c48e503ada3f4224227baac47d4"
+      },
+      "llama-common.dll": {
+        "bytes": 9150464,
+        "sha256": "c9803d686ad39d97693241ab9e2df883446a410e34c1666f2379c029c77f195b"
+      },
+      "llama-server-impl.dll": {
+        "bytes": 3768320,
+        "sha256": "d62ba79d4056f94947af035508b9470aa489eec7798aa0e5e788c1d56142b603"
+      },
+      "llama-server.exe": {
+        "bytes": 10240,
+        "sha256": "3a4ce45c30aeedf51f8f022c8e72044c9095c9e2ed30621f992eeb22927cce45"
+      },
+      "llama.dll": {
+        "bytes": 3183616,
+        "sha256": "f80ff1c63e60f149fc4b58c258c049c71c6dc64a6c1d87cb11259100eebb3b03"
+      },
+      "mtmd.dll": {
+        "bytes": 2733056,
+        "sha256": "f69b58726d48944553cfe19146b9d6a40a9c5b9257ec5c8b33515e5883df90ee"
+      },
+      "test-backend-ops.exe": {
+        "bytes": 1546240,
+        "sha256": "133c9e49c80537cc1225f1414580b227132fd2dce0d8ca354005486b7948a847"
+      }
+    }
+  },
+  "model_artifacts": {
+    "Ternary-Bonsai-2.5-27B-PTQ1_0-mtp.gguf": {
+      "bytes": 6232818944,
+      "sha256": "e0fc5f3d47b9c926d52677d303b19df356a2376614b3e1cb9973865fc04ca431"
+    },
+    "Ternary-Bonsai-2.5-27B-mmproj-BF16.gguf": {
+      "bytes": 931145856,
+      "sha256": "e287342d92332fa3577ed1d42e921dac9370c08da58ba9337fa450f6cc76cfd7"
+    }
+  },
+  "comparison_sha256": "305ddda5e6e394405b42db063e8c105b47d627e185b6e1e07635fb3c40b05b30",
+  "profiler_version": "NVIDIA Nsight Systems version 2026.6.1.251-266139333969v0",
+  "captures": {
+    "reference": {
+      "runtime": "reference",
+      "requests": [
+        {
+          "sequence": 1,
+          "phase": "warmup",
+          "tokens": 256,
+          "kernel_calls": 139188,
+          "kernel_sum_ns": 28295741454,
+          "kernel_union_ns": 28282928452,
+          "kernel_span_ns": 28743057219,
+          "evidence": {
+            "sequence": 1,
+            "tokens": 256,
+            "phase": "warmup",
+            "completion_tokens": 256,
+            "prompt_tokens": 2797,
+            "prompt_ms": 17028.227,
+            "prompt_tokens_per_second": 164.25667804405003,
+            "generation_ms": 11766.528,
+            "generation_tokens_per_second": 21.67164349585536,
+            "draft_tokens": 191,
+            "accepted_draft_tokens": 159,
+            "output_sha256": "d6221190caab07f918bd69adf937acbde41fc7144046153a050e3c6df3e5c451"
+          }
+        },
+        {
+          "sequence": 2,
+          "phase": "warmup",
+          "tokens": 256,
+          "kernel_calls": 139188,
+          "kernel_sum_ns": 27986784350,
+          "kernel_union_ns": 27960792775,
+          "kernel_span_ns": 28304279483,
+          "evidence": {
+            "sequence": 2,
+            "tokens": 256,
+            "phase": "warmup",
+            "completion_tokens": 256,
+            "prompt_tokens": 2797,
+            "prompt_ms": 16558.845,
+            "prompt_tokens_per_second": 168.91274723569185,
+            "generation_ms": 11767.42,
+            "generation_tokens_per_second": 21.670000730831397,
+            "draft_tokens": 191,
+            "accepted_draft_tokens": 159,
+            "output_sha256": "d6221190caab07f918bd69adf937acbde41fc7144046153a050e3c6df3e5c451"
+          }
+        },
+        {
+          "sequence": 3,
+          "phase": "probe",
+          "tokens": 1,
+          "kernel_calls": 14871,
+          "kernel_sum_ns": 16374469130,
+          "kernel_union_ns": 16356477947,
+          "kernel_span_ns": 16461154458,
+          "evidence": {
+            "sequence": 3,
+            "tokens": 1,
+            "phase": "probe",
+            "completion_tokens": 1,
+            "prompt_tokens": 2797,
+            "draft_tokens": 0,
+            "accepted_draft_tokens": 0,
+            "output_sha256": "12974c598966dd7ffc8723df005a08ff5e03f6886dcc7309700e774b72ba1ab4"
+          }
+        },
+        {
+          "sequence": 4,
+          "phase": "probe",
+          "tokens": 128,
+          "kernel_calls": 78271,
+          "kernel_sum_ns": 22837631708,
+          "kernel_union_ns": 22821504427,
+          "kernel_span_ns": 23111535904,
+          "evidence": {
+            "sequence": 4,
+            "tokens": 128,
+            "phase": "probe",
+            "completion_tokens": 128,
+            "prompt_tokens": 2797,
+            "prompt_ms": 17115.818,
+            "prompt_tokens_per_second": 163.41608680344697,
+            "generation_ms": 6020.0,
+            "generation_tokens_per_second": 21.096345514950166,
+            "draft_tokens": 95,
+            "accepted_draft_tokens": 78,
+            "output_sha256": "ed5ce0bea1257c7faf75f04e361ffe314aa071fcaf53e0da5e302a21b4dce8ac"
+          }
+        },
+        {
+          "sequence": 5,
+          "phase": "probe",
+          "tokens": 128,
+          "kernel_calls": 78271,
+          "kernel_sum_ns": 22116429187,
+          "kernel_union_ns": 22113447848,
+          "kernel_span_ns": 22354919626,
+          "evidence": {
+            "sequence": 5,
+            "tokens": 128,
+            "phase": "probe",
+            "completion_tokens": 128,
+            "prompt_tokens": 2797,
+            "prompt_ms": 16465.742,
+            "prompt_tokens_per_second": 169.86783832760167,
+            "generation_ms": 5910.273,
+            "generation_tokens_per_second": 21.48800909873368,
+            "draft_tokens": 95,
+            "accepted_draft_tokens": 78,
+            "output_sha256": "ed5ce0bea1257c7faf75f04e361ffe314aa071fcaf53e0da5e302a21b4dce8ac"
+          }
+        },
+        {
+          "sequence": 6,
+          "phase": "probe",
+          "tokens": 1,
+          "kernel_calls": 14871,
+          "kernel_sum_ns": 17175699541,
+          "kernel_union_ns": 17160657597,
+          "kernel_span_ns": 17268927162,
+          "evidence": {
+            "sequence": 6,
+            "tokens": 1,
+            "phase": "probe",
+            "completion_tokens": 1,
+            "prompt_tokens": 2797,
+            "draft_tokens": 0,
+            "accepted_draft_tokens": 0,
+            "output_sha256": "12974c598966dd7ffc8723df005a08ff5e03f6886dcc7309700e774b72ba1ab4"
+          }
+        }
+      ],
+      "target_geometry": {
+        "gridX": 640,
+        "gridY": 1,
+        "gridZ": 1,
+        "blockX": 128,
+        "blockY": 1,
+        "blockZ": 1,
+        "registersPerThread": 168,
+        "staticSharedMemory": 0,
+        "dynamicSharedMemory": 13152
+      },
+      "target_requests": [
+        {
+          "large_calls": 6080,
+          "large_ns": 6059721253,
+          "geometries": [
+            {
+              "kernel": "void mul_mat_vec_ptq1_0_pt<(int)3, (int)4, (bool)1, (bool)0>(const void *, const void *, ggml_cuda_mm_fusion_args_device, float *, int, int, int, int, int, int, uint3, uint3, bool, const char *, int, int)",
+              "launch": {
+                "gridX": 640,
+                "gridY": 1,
+                "gridZ": 1,
+                "blockX": 128,
+                "blockY": 1,
+                "blockZ": 1,
+                "registersPerThread": 168,
+                "staticSharedMemory": 0,
+                "dynamicSharedMemory": 4704
+              },
+              "calls": 6080,
+              "total_ns": 247897774
+            },
+            {
+              "kernel": "void mul_mat_vec_ptq1_0_pt<(int)3, (int)4, (bool)1, (bool)0>(const void *, const void *, ggml_cuda_mm_fusion_args_device, float *, int, int, int, int, int, int, uint3, uint3, bool, const char *, int, int)",
+              "launch": {
+                "gridX": 640,
+                "gridY": 1,
+                "gridZ": 1,
+                "blockX": 128,
+                "blockY": 1,
+                "blockZ": 1,
+                "registersPerThread": 168,
+                "staticSharedMemory": 0,
+                "dynamicSharedMemory": 13152
+              },
+              "calls": 6080,
+              "total_ns": 6059721253
+            }
+          ]
+        },
+        {
+          "large_calls": 6080,
+          "large_ns": 6072873104,
+          "geometries": [
+            {
+              "kernel": "void mul_mat_vec_ptq1_0_pt<(int)3, (int)4, (bool)1, (bool)0>(const void *, const void *, ggml_cuda_mm_fusion_args_device, float *, int, int, int, int, int, int, uint3, uint3, bool, const char *, int, int)",
+              "launch": {
+                "gridX": 640,
+                "gridY": 1,
+                "gridZ": 1,
+                "blockX": 128,
+                "blockY": 1,
+                "blockZ": 1,
+                "registersPerThread": 168,
+                "staticSharedMemory": 0,
+                "dynamicSharedMemory": 4704
+              },
+              "calls": 6080,
+              "total_ns": 250315997
+            },
+            {
+              "kernel": "void mul_mat_vec_ptq1_0_pt<(int)3, (int)4, (bool)1, (bool)0>(const void *, const void *, ggml_cuda_mm_fusion_args_device, float *, int, int, int, int, int, int, uint3, uint3, bool, const char *, int, int)",
+              "launch": {
+                "gridX": 640,
+                "gridY": 1,
+                "gridZ": 1,
+                "blockX": 128,
+                "blockY": 1,
+                "blockZ": 1,
+                "registersPerThread": 168,
+                "staticSharedMemory": 0,
+                "dynamicSharedMemory": 13152
+              },
+              "calls": 6080,
+              "total_ns": 6072873104
+            }
+          ]
+        },
+        {
+          "large_calls": 0,
+          "large_ns": 0,
+          "geometries": []
+        },
+        {
+          "large_calls": 3008,
+          "large_ns": 3048259425,
+          "geometries": [
+            {
+              "kernel": "void mul_mat_vec_ptq1_0_pt<(int)3, (int)4, (bool)1, (bool)0>(const void *, const void *, ggml_cuda_mm_fusion_args_device, float *, int, int, int, int, int, int, uint3, uint3, bool, const char *, int, int)",
+              "launch": {
+                "gridX": 640,
+                "gridY": 1,
+                "gridZ": 1,
+                "blockX": 128,
+                "blockY": 1,
+                "blockZ": 1,
+                "registersPerThread": 168,
+                "staticSharedMemory": 0,
+                "dynamicSharedMemory": 4704
+              },
+              "calls": 3008,
+              "total_ns": 128740788
+            },
+            {
+              "kernel": "void mul_mat_vec_ptq1_0_pt<(int)3, (int)4, (bool)1, (bool)0>(const void *, const void *, ggml_cuda_mm_fusion_args_device, float *, int, int, int, int, int, int, uint3, uint3, bool, const char *, int, int)",
+              "launch": {
+                "gridX": 640,
+                "gridY": 1,
+                "gridZ": 1,
+                "blockX": 128,
+                "blockY": 1,
+                "blockZ": 1,
+                "registersPerThread": 168,
+                "staticSharedMemory": 0,
+                "dynamicSharedMemory": 13152
+              },
+              "calls": 3008,
+              "total_ns": 3048259425
+            }
+          ]
+        },
+        {
+          "large_calls": 3008,
+          "large_ns": 3002218539,
+          "geometries": [
+            {
+              "kernel": "void mul_mat_vec_ptq1_0_pt<(int)3, (int)4, (bool)1, (bool)0>(const void *, const void *, ggml_cuda_mm_fusion_args_device, float *, int, int, int, int, int, int, uint3, uint3, bool, const char *, int, int)",
+              "launch": {
+                "gridX": 640,
+                "gridY": 1,
+                "gridZ": 1,
+                "blockX": 128,
+                "blockY": 1,
+                "blockZ": 1,
+                "registersPerThread": 168,
+                "staticSharedMemory": 0,
+                "dynamicSharedMemory": 4704
+              },
+              "calls": 3008,
+              "total_ns": 123466202
+            },
+            {
+              "kernel": "void mul_mat_vec_ptq1_0_pt<(int)3, (int)4, (bool)1, (bool)0>(const void *, const void *, ggml_cuda_mm_fusion_args_device, float *, int, int, int, int, int, int, uint3, uint3, bool, const char *, int, int)",
+              "launch": {
+                "gridX": 640,
+                "gridY": 1,
+                "gridZ": 1,
+                "blockX": 128,
+                "blockY": 1,
+                "blockZ": 1,
+                "registersPerThread": 168,
+                "staticSharedMemory": 0,
+                "dynamicSharedMemory": 13152
+              },
+              "calls": 3008,
+              "total_ns": 3002218539
+            }
+          ]
+        },
+        {
+          "large_calls": 0,
+          "large_ns": 0,
+          "geometries": []
+        }
+      ],
+      "target_pairs": [
+        {
+          "pair": 1,
+          "short_calls": 0,
+          "long_calls": 3008,
+          "delta_calls": 3008,
+          "delta_ns": 3048259425,
+          "delta_ns_per_extra_token": 24002042.716535434,
+          "mean_ns_per_incremental_call": 1013384.1173537234,
+          "total_delta_kernel_ns_per_extra_token": 50891043.92125984
+        },
+        {
+          "pair": 2,
+          "short_calls": 0,
+          "long_calls": 3008,
+          "delta_calls": 3008,
+          "delta_ns": 3002218539,
+          "delta_ns_per_extra_token": 23639516.05511811,
+          "mean_ns_per_incremental_call": 998077.9717420213,
+          "total_delta_kernel_ns_per_extra_token": 38903383.03937008
+        }
+      ],
+      "within_runtime": {
+        "requests": [
+          {
+            "sequence": 1,
+            "phase": "warmup",
+            "tokens": 256,
+            "kernel_calls": 139188,
+            "kernel_sum_ns": 28295741454,
+            "kernel_union_ns": 28282928452,
+            "kernel_span_ns": 28743057219,
+            "evidence": {
+              "sequence": 1,
+              "tokens": 256,
+              "phase": "warmup",
+              "completion_tokens": 256,
+              "prompt_tokens": 2797,
+              "prompt_ms": 17028.227,
+              "prompt_tokens_per_second": 164.25667804405003,
+              "generation_ms": 11766.528,
+              "generation_tokens_per_second": 21.67164349585536,
+              "draft_tokens": 191,
+              "accepted_draft_tokens": 159,
+              "output_sha256": "d6221190caab07f918bd69adf937acbde41fc7144046153a050e3c6df3e5c451"
+            }
+          },
+          {
+            "sequence": 2,
+            "phase": "warmup",
+            "tokens": 256,
+            "kernel_calls": 139188,
+            "kernel_sum_ns": 27986784350,
+            "kernel_union_ns": 27960792775,
+            "kernel_span_ns": 28304279483,
+            "evidence": {
+              "sequence": 2,
+              "tokens": 256,
+              "phase": "warmup",
+              "completion_tokens": 256,
+              "prompt_tokens": 2797,
+              "prompt_ms": 16558.845,
+              "prompt_tokens_per_second": 168.91274723569185,
+              "generation_ms": 11767.42,
+              "generation_tokens_per_second": 21.670000730831397,
+              "draft_tokens": 191,
+              "accepted_draft_tokens": 159,
+              "output_sha256": "d6221190caab07f918bd69adf937acbde41fc7144046153a050e3c6df3e5c451"
+            }
+          },
+          {
+            "sequence": 3,
+            "phase": "probe",
+            "tokens": 1,
+            "kernel_calls": 14871,
+            "kernel_sum_ns": 16374469130,
+            "kernel_union_ns": 16356477947,
+            "kernel_span_ns": 16461154458,
+            "evidence": {
+              "sequence": 3,
+              "tokens": 1,
+              "phase": "probe",
+              "completion_tokens": 1,
+              "prompt_tokens": 2797,
+              "draft_tokens": 0,
+              "accepted_draft_tokens": 0,
+              "output_sha256": "12974c598966dd7ffc8723df005a08ff5e03f6886dcc7309700e774b72ba1ab4"
+            }
+          },
+          {
+            "sequence": 4,
+            "phase": "probe",
+            "tokens": 128,
+            "kernel_calls": 78271,
+            "kernel_sum_ns": 22837631708,
+            "kernel_union_ns": 22821504427,
+            "kernel_span_ns": 23111535904,
+            "evidence": {
+              "sequence": 4,
+              "tokens": 128,
+              "phase": "probe",
+              "completion_tokens": 128,
+              "prompt_tokens": 2797,
+              "prompt_ms": 17115.818,
+              "prompt_tokens_per_second": 163.41608680344697,
+              "generation_ms": 6020.0,
+              "generation_tokens_per_second": 21.096345514950166,
+              "draft_tokens": 95,
+              "accepted_draft_tokens": 78,
+              "output_sha256": "ed5ce0bea1257c7faf75f04e361ffe314aa071fcaf53e0da5e302a21b4dce8ac"
+            }
+          },
+          {
+            "sequence": 5,
+            "phase": "probe",
+            "tokens": 128,
+            "kernel_calls": 78271,
+            "kernel_sum_ns": 22116429187,
+            "kernel_union_ns": 22113447848,
+            "kernel_span_ns": 22354919626,
+            "evidence": {
+              "sequence": 5,
+              "tokens": 128,
+              "phase": "probe",
+              "completion_tokens": 128,
+              "prompt_tokens": 2797,
+              "prompt_ms": 16465.742,
+              "prompt_tokens_per_second": 169.86783832760167,
+              "generation_ms": 5910.273,
+              "generation_tokens_per_second": 21.48800909873368,
+              "draft_tokens": 95,
+              "accepted_draft_tokens": 78,
+              "output_sha256": "ed5ce0bea1257c7faf75f04e361ffe314aa071fcaf53e0da5e302a21b4dce8ac"
+            }
+          },
+          {
+            "sequence": 6,
+            "phase": "probe",
+            "tokens": 1,
+            "kernel_calls": 14871,
+            "kernel_sum_ns": 17175699541,
+            "kernel_union_ns": 17160657597,
+            "kernel_span_ns": 17268927162,
+            "evidence": {
+              "sequence": 6,
+              "tokens": 1,
+              "phase": "probe",
+              "completion_tokens": 1,
+              "prompt_tokens": 2797,
+              "draft_tokens": 0,
+              "accepted_draft_tokens": 0,
+              "output_sha256": "12974c598966dd7ffc8723df005a08ff5e03f6886dcc7309700e774b72ba1ab4"
+            }
+          }
+        ],
+        "pairs": [
+          {
+            "short_sequence": 3,
+            "long_sequence": 4,
+            "extra_tokens": 127,
+            "delta_kernel_ns": 6463162578,
+            "delta_kernel_ns_per_extra_token": 50891043.92125984,
+            "delta_active_ns": 6465026480,
+            "delta_calls": 63400,
+            "top": [
+              {
+                "name": "void mul_mat_vec_ptq1_0_pt<(int)3, (int)4, (bool)1, (bool)0>(const void *, const void *, ggml_cuda_mm_fusion_args_device, float *, int, int, int, int, int, int, uint3, uint3, bool, const char *, int, int)",
+                "delta_calls": 6016,
+                "delta_ns": 3177000213,
+                "delta_ns_per_extra_token": 25015749.70866142
+              },
+              {
+                "name": "void mul_mat_vec_ptq1_0_pt<(int)3, (int)2, (bool)1, (bool)1>(const void *, const void *, ggml_cuda_mm_fusion_args_device, float *, int, int, int, int, int, int, uint3, uint3, bool, const char *, int, int)",
+                "delta_calls": 3008,
+                "delta_ns": 1040903038,
+                "delta_ns_per_extra_token": 8196086.913385827
+              },
+              {
+                "name": "void mul_mat_vec_ptq1_0_pt<(int)3, (int)4, (bool)0, (bool)0>(const void *, const void *, ggml_cuda_mm_fusion_args_device, float *, int, int, int, int, int, int, uint3, uint3, bool, const char *, int, int)",
+                "delta_calls": 6815,
+                "delta_ns": 625383944,
+                "delta_ns_per_extra_token": 4924283.023622047
+              },
+              {
+                "name": "void gated_delta_net_cuda<(int)128, (bool)0, (bool)1, (bool)1, (bool)0>(const float *, const float *, const float *, const float *, const float *, const float *, const float *, const float *, float *, float *, long long, long long, long long, long long, long long, long long, long long, long long, long long, long long, long long, long long, uint3, uint3, float, long long, int, const int *, long long)",
+                "delta_calls": 2352,
+                "delta_ns": 288452360,
+                "delta_ns_per_extra_token": 2271278.42519685
+              },
+              {
+                "name": "void mul_mat_vec_f<float, float, (int)3, (int)256, (bool)0, (bool)0>(const T1 *, const float *, const int *, ggml_cuda_mm_fusion_args_device, float *, int, uint3, int, int, int, uint3, int, int, int, uint3, int, int, int, int)",
+                "delta_calls": 2256,
+                "delta_ns": 226691830,
+                "delta_ns_per_extra_token": 1784975.0393700788
+              },
+              {
+                "name": "void mul_mat_q<(ggml_type)143, (int)128, (bool)0, (ggml_prec)30, (bool)0>(const char *, const char *, const int *, const int *, const int *, float *, float *, const float *, ggml_glu_op, float, uint3, int, int, int, int, int, uint3, uint3, int, int, int, uint3, uint3, int, int, int, uint3)",
+                "delta_calls": 0,
+                "delta_ns": 129967497,
+                "delta_ns_per_extra_token": 1023366.1181102362
+              },
+              {
+                "name": "void fwht_quantize_q8_1<(int)1024, (int)512, (ggml_cuda_q8_1_layout)2, float, (bool)1>(const T4 *, const float *, void *, long long, long long, unsigned int, uint3, float)",
+                "delta_calls": 12689,
+                "delta_ns": 95262296,
+                "delta_ns_per_extra_token": 750096.8188976378
+              },
+              {
+                "name": "void unary_gated_op_kernel<&op_silu, float>(const T2 *, const T2 *, T2 *, long long, long long, long long, long long)",
+                "delta_calls": 2400,
+                "delta_ns": 92040497,
+                "delta_ns_per_extra_token": 724728.3228346456
+              },
+              {
+                "name": "void flash_attn_ext_f16<(int)256, (int)256, (int)8, (int)8, (bool)0, (bool)0, (bool)0, (ggml_type)8>(const char *, const char *, const char *, const char *, const char *, const int *, float *, float2 *, float, float, float, float, unsigned int, float, int, uint3, int, int, int, int, int, int, int, int, int, int, int, long long, int, int, long long, int, int, int, int, int, long long)",
+                "delta_calls": 752,
+                "delta_ns": 84175645,
+                "delta_ns_per_extra_token": 662800.3543307086
+              },
+              {
+                "name": "void mul_mat_vec_ptq1_0_pt<(int)1, (int)1, (bool)0, (bool)0>(const void *, const void *, ggml_cuda_mm_fusion_args_device, float *, int, int, int, int, int, int, uint3, uint3, bool, const char *, int, int)",
+                "delta_calls": 241,
+                "delta_ns": 72805604,
+                "delta_ns_per_extra_token": 573272.4724409449
+              },
+              {
+                "name": "void fwht_cuda_block<(int)1024, (int)256, float, (bool)1>(const T3 *, float *, long long, float, const float *, int)",
+                "delta_calls": 0,
+                "delta_ns": 55353222,
+                "delta_ns_per_extra_token": 435852.14173228346
+              },
+              {
+                "name": "void quantize_mmq_q8_1<(mmq_q8_1_ds_layout)0, (bool)0, (bool)0, (bool)0>(const float *, const int *, void *, long long, long long, long long, long long, long long, int, int, int, const float *, const float *, const float *)",
+                "delta_calls": 0,
+                "delta_ns": 50271813,
+                "delta_ns_per_extra_token": 395841.0472440945
+              },
+              {
+                "name": "void rms_norm_f32<(int)1024, (int)4, (bool)1, (bool)1, (bool)0, (bool)0>(const float *, float *, int, int, int, long long, long long, long long, float, const float *, long long, long long, long long, uint3, uint3, uint3, uint3, const float *, long long, long long, long long, uint3, uint3, uint3, uint3, float)",
+                "delta_calls": 6710,
+                "delta_ns": 48383925,
+                "delta_ns_per_extra_token": 380975.7874015748
+              },
+              {
+                "name": "concat_dim0_transpose_u32(const unsigned int *, const char *, unsigned int *, int, int, int, unsigned long long, int)",
+                "delta_calls": 0,
+                "delta_ns": 46829332,
+                "delta_ns_per_extra_token": 368734.89763779525
+              },
+              {
+                "name": "void rms_norm_mul_rope_f32<(int)64, (bool)0, float, (bool)1>(const float *, T3 *, int, int, int, long long, long long, long long, long long, long long, long long, float, const float *, long long, long long, long long, uint3, uint3, uint3, uint3, int, const int *, float, float, float, rope_corr_dims, float, const float *, mrope_sections, const long long *, int, bool, bool, bool)",
+                "delta_calls": 1632,
+                "delta_ns": 45407699,
+                "delta_ns_per_extra_token": 357540.937007874
+              },
+              {
+                "name": "void mul_mat_vec_ptq1_0_pt<(int)2, (int)4, (bool)1, (bool)0>(const void *, const void *, ggml_cuda_mm_fusion_args_device, float *, int, int, int, int, int, int, uint3, uint3, bool, const char *, int, int)",
+                "delta_calls": 128,
+                "delta_ns": 35812237,
+                "delta_ns_per_extra_token": 281986.11811023625
+              },
+              {
+                "name": "void ssm_conv_gdn_fused_f32<(int)4>(const float *, const int *, long long, const float *, long long, long long, const float *, int, float *, ggml_cuda_gdn_conv_snaps, int, float *, float *, int, int, int, float)",
+                "delta_calls": 2352,
+                "delta_ns": 28420620,
+                "delta_ns_per_extra_token": 223784.4094488189
+              },
+              {
+                "name": "void add_rms_norm_f32<(int)1024>(const float *, const float *, const float *, float *, float *, int, float)",
+                "delta_calls": 96,
+                "delta_ns": 27514177,
+                "delta_ns_per_extra_token": 216647.06299212598
+              },
+              {
+                "name": "void cpy_scalar<&cpy_1_scalar<float, float>>(const char *, char *, long long, long long, long long, long long, long long, long long, long long, long long, long long, long long, long long, long long, long long, long long, long long)",
+                "delta_calls": 3233,
+                "delta_ns": 27207309,
+                "delta_ns_per_extra_token": 214230.77952755906
+              },
+              {
+                "name": "void mul_mat_vec_q<(ggml_type)2, (int)4, (bool)0, (bool)0, (bool)0, (bool)0, (bool)0, (bool)0>(const void *, const void *, const int *, ggml_cuda_mm_fusion_args_device, float *, unsigned int, uint3, unsigned int, unsigned int, unsigned int, uint3, unsigned int, unsigned int, unsigned int, uint3, unsigned int, unsigned int, unsigned int, unsigned int)",
+                "delta_calls": 288,
+                "delta_ns": 23991022,
+                "delta_ns_per_extra_token": 188905.6850393701
+              }
+            ]
+          },
+          {
+            "short_sequence": 6,
+            "long_sequence": 5,
+            "extra_tokens": 127,
+            "delta_kernel_ns": 4940729646,
+            "delta_kernel_ns_per_extra_token": 38903383.03937008,
+            "delta_active_ns": 4952790251,
+            "delta_calls": 63400,
+            "top": [
+              {
+                "name": "void mul_mat_vec_ptq1_0_pt<(int)3, (int)4, (bool)1, (bool)0>(const void *, const void *, ggml_cuda_mm_fusion_args_device, float *, int, int, int, int, int, int, uint3, uint3, bool, const char *, int, int)",
+                "delta_calls": 6016,
+                "delta_ns": 3125684741,
+                "delta_ns_per_extra_token": 24611690.87401575
+              },
+              {
+                "name": "void mul_mat_vec_ptq1_0_pt<(int)3, (int)2, (bool)1, (bool)1>(const void *, const void *, ggml_cuda_mm_fusion_args_device, float *, int, int, int, int, int, int, uint3, uint3, bool, const char *, int, int)",
+                "delta_calls": 3008,
+                "delta_ns": 1022136627,
+                "delta_ns_per_extra_token": 8048319.897637796
+              },
+              {
+                "name": "void mul_mat_vec_ptq1_0_pt<(int)3, (int)4, (bool)0, (bool)0>(const void *, const void *, ggml_cuda_mm_fusion_args_device, float *, int, int, int, int, int, int, uint3, uint3, bool, const char *, int, int)",
+                "delta_calls": 6815,
+                "delta_ns": 612930379,
+                "delta_ns_per_extra_token": 4826223.456692914
+              },
+              {
+                "name": "void mul_mat_vec_f<float, float, (int)3, (int)256, (bool)0, (bool)0>(const T1 *, const float *, const int *, ggml_cuda_mm_fusion_args_device, float *, int, uint3, int, int, int, uint3, int, int, int, uint3, int, int, int, int)",
+                "delta_calls": 2256,
+                "delta_ns": 224781324,
+                "delta_ns_per_extra_token": 1769931.68503937
+              },
+              {
+                "name": "void fwht_quantize_q8_1<(int)1024, (int)512, (ggml_cuda_q8_1_layout)2, float, (bool)1>(const T4 *, const float *, void *, long long, long long, unsigned int, uint3, float)",
+                "delta_calls": 12689,
+                "delta_ns": 94824355,
+                "delta_ns_per_extra_token": 746648.4645669291
+              },
+              {
+                "name": "void flash_attn_ext_f16<(int)256, (int)256, (int)8, (int)8, (bool)0, (bool)0, (bool)0, (ggml_type)8>(const char *, const char *, const char *, const char *, const char *, const int *, float *, float2 *, float, float, float, float, unsigned int, float, int, uint3, int, int, int, int, int, int, int, int, int, int, int, long long, int, int, long long, int, int, int, int, int, long long)",
+                "delta_calls": 752,
+                "delta_ns": 81358806,
+                "delta_ns_per_extra_token": 640620.5196850394
+              },
+              {
+                "name": "void mul_mat_vec_ptq1_0_pt<(int)1, (int)1, (bool)0, (bool)0>(const void *, const void *, ggml_cuda_mm_fusion_args_device, float *, int, int, int, int, int, int, uint3, uint3, bool, const char *, int, int)",
+                "delta_calls": 241,
+                "delta_ns": 71469372,
+                "delta_ns_per_extra_token": 562750.9606299213
+              },
+              {
+                "name": "void rms_norm_f32<(int)1024, (int)4, (bool)1, (bool)1, (bool)0, (bool)0>(const float *, float *, int, int, int, long long, long long, long long, float, const float *, long long, long long, long long, uint3, uint3, uint3, uint3, const float *, long long, long long, long long, uint3, uint3, uint3, uint3, float)",
+                "delta_calls": 6710,
+                "delta_ns": 42535687,
+                "delta_ns_per_extra_token": 334926.6692913386
+              },
+              {
+                "name": "void gated_delta_net_cuda<(int)128, (bool)0, (bool)1, (bool)1, (bool)0>(const float *, const float *, const float *, const float *, const float *, const float *, const float *, const float *, float *, float *, long long, long long, long long, long long, long long, long long, long long, long long, long long, long long, long long, long long, uint3, uint3, float, long long, int, const int *, long long)",
+                "delta_calls": 2352,
+                "delta_ns": 42498772,
+                "delta_ns_per_extra_token": 334636.0
+              },
+              {
+                "name": "void mul_mat_vec_ptq1_0_pt<(int)2, (int)4, (bool)1, (bool)0>(const void *, const void *, ggml_cuda_mm_fusion_args_device, float *, int, int, int, int, int, int, uint3, uint3, bool, const char *, int, int)",
+                "delta_calls": 128,
+                "delta_ns": 35852039,
+                "delta_ns_per_extra_token": 282299.51968503935
+              },
+              {
+                "name": "void ssm_conv_gdn_fused_f32<(int)4>(const float *, const int *, long long, const float *, long long, long long, const float *, int, float *, ggml_cuda_gdn_conv_snaps, int, float *, float *, int, int, int, float)",
+                "delta_calls": 2352,
+                "delta_ns": 29040013,
+                "delta_ns_per_extra_token": 228661.51968503938
+              },
+              {
+                "name": "void mul_mat_vec_q<(ggml_type)2, (int)4, (bool)0, (bool)0, (bool)0, (bool)0, (bool)0, (bool)0>(const void *, const void *, const int *, ggml_cuda_mm_fusion_args_device, float *, unsigned int, uint3, unsigned int, unsigned int, unsigned int, uint3, unsigned int, unsigned int, unsigned int, uint3, unsigned int, unsigned int, unsigned int, unsigned int)",
+                "delta_calls": 288,
+                "delta_ns": 24022192,
+                "delta_ns_per_extra_token": 189151.11811023622
+              },
+              {
+                "name": "void mul_mat_vec_q<(ggml_type)2, (int)1, (bool)1, (bool)1, (bool)0, (bool)0, (bool)0, (bool)0>(const void *, const void *, const int *, ggml_cuda_mm_fusion_args_device, float *, unsigned int, uint3, unsigned int, unsigned int, unsigned int, uint3, unsigned int, unsigned int, unsigned int, uint3, unsigned int, unsigned int, unsigned int, unsigned int)",
+                "delta_calls": 49,
+                "delta_ns": 12589144,
+                "delta_ns_per_extra_token": 99127.11811023622
+              },
+              {
+                "name": "void mul_mat_vec_ptq1_0_pt<(int)1, (int)1, (bool)1, (bool)0>(const void *, const void *, ggml_cuda_mm_fusion_args_device, float *, int, int, int, int, int, int, uint3, uint3, bool, const char *, int, int)",
+                "delta_calls": 128,
+                "delta_ns": 12365687,
+                "delta_ns_per_extra_token": 97367.61417322834
+              },
+              {
+                "name": "void mul_mat_vec_ptq1_0_pt<(int)2, (int)4, (bool)1, (bool)1>(const void *, const void *, ggml_cuda_mm_fusion_args_device, float *, int, int, int, int, int, int, uint3, uint3, bool, const char *, int, int)",
+                "delta_calls": 64,
+                "delta_ns": 11742970,
+                "delta_ns_per_extra_token": 92464.33070866142
+              },
+              {
+                "name": "void rms_norm_f32<(int)32, (int)1, (bool)1, (bool)1, (bool)0, (bool)0>(const float *, float *, int, int, int, long long, long long, long long, float, const float *, long long, long long, long long, uint3, uint3, uint3, uint3, const float *, long long, long long, long long, uint3, uint3, uint3, uint3, float)",
+                "delta_calls": 2352,
+                "delta_ns": 11067322,
+                "delta_ns_per_extra_token": 87144.26771653544
+              },
+              {
+                "name": "void mul_mat_vec_ptq1_0_pt<(int)2, (int)4, (bool)0, (bool)0>(const void *, const void *, ggml_cuda_mm_fusion_args_device, float *, int, int, int, int, int, int, uint3, uint3, bool, const char *, int, int)",
+                "delta_calls": 145,
+                "delta_ns": 11062138,
+                "delta_ns_per_extra_token": 87103.44881889764
+              },
+              {
+                "name": "pad_f32(const float *, unsigned long long, unsigned long long, unsigned long long, unsigned long long, float *, int, int, int, int, int, int, int, int, int, int, int, int, bool)",
+                "delta_calls": 96,
+                "delta_ns": 9902809,
+                "delta_ns_per_extra_token": 77974.87401574804
+              },
+              {
+                "name": "void rms_norm_mul_rope_f32<(int)64, (bool)0, float, (bool)1>(const float *, T3 *, int, int, int, long long, long long, long long, long long, long long, long long, float, const float *, long long, long long, long long, uint3, uint3, uint3, uint3, int, const int *, float, float, float, rope_corr_dims, float, const float *, mrope_sections, const long long *, int, bool, bool, bool)",
+                "delta_calls": 1632,
+                "delta_ns": 9601693,
+                "delta_ns_per_extra_token": 75603.88188976378
+              },
+              {
+                "name": "void mul_mat_vec_q<(ggml_type)2, (int)1, (bool)0, (bool)0, (bool)0, (bool)0, (bool)0, (bool)0>(const void *, const void *, const int *, ggml_cuda_mm_fusion_args_device, float *, unsigned int, uint3, unsigned int, unsigned int, unsigned int, uint3, unsigned int, unsigned int, unsigned int, uint3, unsigned int, unsigned int, unsigned int, unsigned int)",
+                "delta_calls": 196,
+                "delta_ns": 8640314,
+                "delta_ns_per_extra_token": 68033.96850393701
+              }
+            ]
+          }
+        ],
+        "ignored_startup_groups": 1,
+        "feasible_offset_width_ns": 244072838,
+        "mean_delta_kernel_ns_per_extra_token": 44897213.48031496,
+        "scope": "One-token prefill-dominated reference subtraction; approximate incremental decode workload, not exact phase boundaries."
+      },
+      "module_checks": {
+        "verified_modules": [
+          "cublas64_13.dll",
+          "cublaslt64_13.dll",
+          "ggml-base.dll",
+          "ggml-cpu.dll",
+          "ggml-cuda.dll",
+          "ggml.dll",
+          "llama-common.dll",
+          "llama-server-impl.dll",
+          "llama-server.exe",
+          "llama.dll",
+          "mtmd.dll"
+        ],
+        "cuda_dependencies": {
+          "cublas64_13.dll": {
+            "bytes": 55212656,
+            "sha256": "db5a1d5a0ed0ef126e005fc7449d3584353aaeb8739a18d716fe74be1254a3da"
+          },
+          "cublaslt64_13.dll": {
+            "bytes": 499102832,
+            "sha256": "ca478e1ea932f883ef4fc284f8f33d910079df4e77f9a2ec38d9b4387795f96f"
+          }
+        }
+      },
+      "sqlite_sha256": "86a757c7d8a7f6b5a4186e6f483d9320b36f5868ee6b78084580a951f3cd6b44",
+      "trace_sha256": "e2c0d6b71e19381ca729a836c00aa4ab0d45a52f5eeeace10f5fcea8d2c2f0a9"
+    },
+    "rows2": {
+      "runtime": "rows2",
+      "requests": [
+        {
+          "sequence": 1,
+          "phase": "warmup",
+          "tokens": 256,
+          "kernel_calls": 139188,
+          "kernel_sum_ns": 33379964688,
+          "kernel_union_ns": 33367495815,
+          "kernel_span_ns": 33888305404,
+          "evidence": {
+            "sequence": 1,
+            "tokens": 256,
+            "phase": "warmup",
+            "completion_tokens": 256,
+            "prompt_tokens": 2797,
+            "prompt_ms": 18297.756,
+            "prompt_tokens_per_second": 152.8602742325343,
+            "generation_ms": 15643.368,
+            "generation_tokens_per_second": 16.30083751785421,
+            "draft_tokens": 191,
+            "accepted_draft_tokens": 159,
+            "output_sha256": "d6221190caab07f918bd69adf937acbde41fc7144046153a050e3c6df3e5c451"
+          }
+        },
+        {
+          "sequence": 2,
+          "phase": "warmup",
+          "tokens": 256,
+          "kernel_calls": 139188,
+          "kernel_sum_ns": 33872021896,
+          "kernel_union_ns": 33865948297,
+          "kernel_span_ns": 34246587957,
+          "evidence": {
+            "sequence": 2,
+            "tokens": 256,
+            "phase": "warmup",
+            "completion_tokens": 256,
+            "prompt_tokens": 2797,
+            "prompt_ms": 19261.13,
+            "prompt_tokens_per_second": 145.2147407758527,
+            "generation_ms": 15007.676,
+            "generation_tokens_per_second": 16.991304982863436,
+            "draft_tokens": 191,
+            "accepted_draft_tokens": 159,
+            "output_sha256": "d6221190caab07f918bd69adf937acbde41fc7144046153a050e3c6df3e5c451"
+          }
+        },
+        {
+          "sequence": 3,
+          "phase": "probe",
+          "tokens": 1,
+          "kernel_calls": 14871,
+          "kernel_sum_ns": 16995596131,
+          "kernel_union_ns": 16980388590,
+          "kernel_span_ns": 17085120614,
+          "evidence": {
+            "sequence": 3,
+            "tokens": 1,
+            "phase": "probe",
+            "completion_tokens": 1,
+            "prompt_tokens": 2797,
+            "draft_tokens": 0,
+            "accepted_draft_tokens": 0,
+            "output_sha256": "12974c598966dd7ffc8723df005a08ff5e03f6886dcc7309700e774b72ba1ab4"
+          }
+        },
+        {
+          "sequence": 4,
+          "phase": "probe",
+          "tokens": 128,
+          "kernel_calls": 78271,
+          "kernel_sum_ns": 24437604179,
+          "kernel_union_ns": 24421492766,
+          "kernel_span_ns": 24662260074,
+          "evidence": {
+            "sequence": 4,
+            "tokens": 128,
+            "phase": "probe",
+            "completion_tokens": 128,
+            "prompt_tokens": 2797,
+            "prompt_ms": 17183.917,
+            "prompt_tokens_per_second": 162.76847705910126,
+            "generation_ms": 7504.12,
+            "generation_tokens_per_second": 16.92403639600646,
+            "draft_tokens": 95,
+            "accepted_draft_tokens": 78,
+            "output_sha256": "ed5ce0bea1257c7faf75f04e361ffe314aa071fcaf53e0da5e302a21b4dce8ac"
+          }
+        },
+        {
+          "sequence": 5,
+          "phase": "probe",
+          "tokens": 128,
+          "kernel_calls": 78271,
+          "kernel_sum_ns": 24338834775,
+          "kernel_union_ns": 24319252101,
+          "kernel_span_ns": 24574582082,
+          "evidence": {
+            "sequence": 5,
+            "tokens": 128,
+            "phase": "probe",
+            "completion_tokens": 128,
+            "prompt_tokens": 2797,
+            "prompt_ms": 17083.347,
+            "prompt_tokens_per_second": 163.72669828693404,
+            "generation_ms": 7512.406,
+            "generation_tokens_per_second": 16.905369597969013,
+            "draft_tokens": 95,
+            "accepted_draft_tokens": 78,
+            "output_sha256": "ed5ce0bea1257c7faf75f04e361ffe314aa071fcaf53e0da5e302a21b4dce8ac"
+          }
+        },
+        {
+          "sequence": 6,
+          "phase": "probe",
+          "tokens": 1,
+          "kernel_calls": 14871,
+          "kernel_sum_ns": 17085953736,
+          "kernel_union_ns": 17067982613,
+          "kernel_span_ns": 17172278192,
+          "evidence": {
+            "sequence": 6,
+            "tokens": 1,
+            "phase": "probe",
+            "completion_tokens": 1,
+            "prompt_tokens": 2797,
+            "draft_tokens": 0,
+            "accepted_draft_tokens": 0,
+            "output_sha256": "12974c598966dd7ffc8723df005a08ff5e03f6886dcc7309700e774b72ba1ab4"
+          }
+        }
+      ],
+      "target_geometry": {
+        "gridX": 640,
+        "gridY": 1,
+        "gridZ": 1,
+        "blockX": 128,
+        "blockY": 1,
+        "blockZ": 1,
+        "registersPerThread": 162,
+        "staticSharedMemory": 0,
+        "dynamicSharedMemory": 13152
+      },
+      "target_requests": [
+        {
+          "large_calls": 6080,
+          "large_ns": 10096454256,
+          "geometries": [
+            {
+              "kernel": "void mul_mat_vec_ptq1_0_pt<(int)3, (int)2, (bool)1, (bool)0>(const void *, const void *, ggml_cuda_mm_fusion_args_device, float *, int, int, int, int, int, int, uint3, uint3, bool, const char *, int, int)",
+              "launch": {
+                "gridX": 320,
+                "gridY": 1,
+                "gridZ": 1,
+                "blockX": 128,
+                "blockY": 1,
+                "blockZ": 1,
+                "registersPerThread": 162,
+                "staticSharedMemory": 0,
+                "dynamicSharedMemory": 9408
+              },
+              "calls": 6080,
+              "total_ns": 230276165
+            },
+            {
+              "kernel": "void mul_mat_vec_ptq1_0_pt<(int)3, (int)2, (bool)1, (bool)0>(const void *, const void *, ggml_cuda_mm_fusion_args_device, float *, int, int, int, int, int, int, uint3, uint3, bool, const char *, int, int)",
+              "launch": {
+                "gridX": 640,
+                "gridY": 1,
+                "gridZ": 1,
+                "blockX": 128,
+                "blockY": 1,
+                "blockZ": 1,
+                "registersPerThread": 162,
+                "staticSharedMemory": 0,
+                "dynamicSharedMemory": 13152
+              },
+              "calls": 6080,
+              "total_ns": 10096454256
+            }
+          ]
+        },
+        {
+          "large_calls": 6080,
+          "large_ns": 9726020601,
+          "geometries": [
+            {
+              "kernel": "void mul_mat_vec_ptq1_0_pt<(int)3, (int)2, (bool)1, (bool)0>(const void *, const void *, ggml_cuda_mm_fusion_args_device, float *, int, int, int, int, int, int, uint3, uint3, bool, const char *, int, int)",
+              "launch": {
+                "gridX": 320,
+                "gridY": 1,
+                "gridZ": 1,
+                "blockX": 128,
+                "blockY": 1,
+                "blockZ": 1,
+                "registersPerThread": 162,
+                "staticSharedMemory": 0,
+                "dynamicSharedMemory": 9408
+              },
+              "calls": 6080,
+              "total_ns": 222379460
+            },
+            {
+              "kernel": "void mul_mat_vec_ptq1_0_pt<(int)3, (int)2, (bool)1, (bool)0>(const void *, const void *, ggml_cuda_mm_fusion_args_device, float *, int, int, int, int, int, int, uint3, uint3, bool, const char *, int, int)",
+              "launch": {
+                "gridX": 640,
+                "gridY": 1,
+                "gridZ": 1,
+                "blockX": 128,
+                "blockY": 1,
+                "blockZ": 1,
+                "registersPerThread": 162,
+                "staticSharedMemory": 0,
+                "dynamicSharedMemory": 13152
+              },
+              "calls": 6080,
+              "total_ns": 9726020601
+            }
+          ]
+        },
+        {
+          "large_calls": 0,
+          "large_ns": 0,
+          "geometries": []
+        },
+        {
+          "large_calls": 3008,
+          "large_ns": 4800078144,
+          "geometries": [
+            {
+              "kernel": "void mul_mat_vec_ptq1_0_pt<(int)3, (int)2, (bool)1, (bool)0>(const void *, const void *, ggml_cuda_mm_fusion_args_device, float *, int, int, int, int, int, int, uint3, uint3, bool, const char *, int, int)",
+              "launch": {
+                "gridX": 320,
+                "gridY": 1,
+                "gridZ": 1,
+                "blockX": 128,
+                "blockY": 1,
+                "blockZ": 1,
+                "registersPerThread": 162,
+                "staticSharedMemory": 0,
+                "dynamicSharedMemory": 9408
+              },
+              "calls": 3008,
+              "total_ns": 109901323
+            },
+            {
+              "kernel": "void mul_mat_vec_ptq1_0_pt<(int)3, (int)2, (bool)1, (bool)0>(const void *, const void *, ggml_cuda_mm_fusion_args_device, float *, int, int, int, int, int, int, uint3, uint3, bool, const char *, int, int)",
+              "launch": {
+                "gridX": 640,
+                "gridY": 1,
+                "gridZ": 1,
+                "blockX": 128,
+                "blockY": 1,
+                "blockZ": 1,
+                "registersPerThread": 162,
+                "staticSharedMemory": 0,
+                "dynamicSharedMemory": 13152
+              },
+              "calls": 3008,
+              "total_ns": 4800078144
+            }
+          ]
+        },
+        {
+          "large_calls": 3008,
+          "large_ns": 4813408589,
+          "geometries": [
+            {
+              "kernel": "void mul_mat_vec_ptq1_0_pt<(int)3, (int)2, (bool)1, (bool)0>(const void *, const void *, ggml_cuda_mm_fusion_args_device, float *, int, int, int, int, int, int, uint3, uint3, bool, const char *, int, int)",
+              "launch": {
+                "gridX": 320,
+                "gridY": 1,
+                "gridZ": 1,
+                "blockX": 128,
+                "blockY": 1,
+                "blockZ": 1,
+                "registersPerThread": 162,
+                "staticSharedMemory": 0,
+                "dynamicSharedMemory": 9408
+              },
+              "calls": 3008,
+              "total_ns": 109548447
+            },
+            {
+              "kernel": "void mul_mat_vec_ptq1_0_pt<(int)3, (int)2, (bool)1, (bool)0>(const void *, const void *, ggml_cuda_mm_fusion_args_device, float *, int, int, int, int, int, int, uint3, uint3, bool, const char *, int, int)",
+              "launch": {
+                "gridX": 640,
+                "gridY": 1,
+                "gridZ": 1,
+                "blockX": 128,
+                "blockY": 1,
+                "blockZ": 1,
+                "registersPerThread": 162,
+                "staticSharedMemory": 0,
+                "dynamicSharedMemory": 13152
+              },
+              "calls": 3008,
+              "total_ns": 4813408589
+            }
+          ]
+        },
+        {
+          "large_calls": 0,
+          "large_ns": 0,
+          "geometries": []
+        }
+      ],
+      "target_pairs": [
+        {
+          "pair": 1,
+          "short_calls": 0,
+          "long_calls": 3008,
+          "delta_calls": 3008,
+          "delta_ns": 4800078144,
+          "delta_ns_per_extra_token": 37795890.89763779,
+          "mean_ns_per_incremental_call": 1595770.6595744682,
+          "total_delta_kernel_ns_per_extra_token": 58598488.56692913
+        },
+        {
+          "pair": 2,
+          "short_calls": 0,
+          "long_calls": 3008,
+          "delta_calls": 3008,
+          "delta_ns": 4813408589,
+          "delta_ns_per_extra_token": 37900855.03149606,
+          "mean_ns_per_incremental_call": 1600202.3234707448,
+          "total_delta_kernel_ns_per_extra_token": 57109299.51968504
+        }
+      ],
+      "within_runtime": {
+        "requests": [
+          {
+            "sequence": 1,
+            "phase": "warmup",
+            "tokens": 256,
+            "kernel_calls": 139188,
+            "kernel_sum_ns": 33379964688,
+            "kernel_union_ns": 33367495815,
+            "kernel_span_ns": 33888305404,
+            "evidence": {
+              "sequence": 1,
+              "tokens": 256,
+              "phase": "warmup",
+              "completion_tokens": 256,
+              "prompt_tokens": 2797,
+              "prompt_ms": 18297.756,
+              "prompt_tokens_per_second": 152.8602742325343,
+              "generation_ms": 15643.368,
+              "generation_tokens_per_second": 16.30083751785421,
+              "draft_tokens": 191,
+              "accepted_draft_tokens": 159,
+              "output_sha256": "d6221190caab07f918bd69adf937acbde41fc7144046153a050e3c6df3e5c451"
+            }
+          },
+          {
+            "sequence": 2,
+            "phase": "warmup",
+            "tokens": 256,
+            "kernel_calls": 139188,
+            "kernel_sum_ns": 33872021896,
+            "kernel_union_ns": 33865948297,
+            "kernel_span_ns": 34246587957,
+            "evidence": {
+              "sequence": 2,
+              "tokens": 256,
+              "phase": "warmup",
+              "completion_tokens": 256,
+              "prompt_tokens": 2797,
+              "prompt_ms": 19261.13,
+              "prompt_tokens_per_second": 145.2147407758527,
+              "generation_ms": 15007.676,
+              "generation_tokens_per_second": 16.991304982863436,
+              "draft_tokens": 191,
+              "accepted_draft_tokens": 159,
+              "output_sha256": "d6221190caab07f918bd69adf937acbde41fc7144046153a050e3c6df3e5c451"
+            }
+          },
+          {
+            "sequence": 3,
+            "phase": "probe",
+            "tokens": 1,
+            "kernel_calls": 14871,
+            "kernel_sum_ns": 16995596131,
+            "kernel_union_ns": 16980388590,
+            "kernel_span_ns": 17085120614,
+            "evidence": {
+              "sequence": 3,
+              "tokens": 1,
+              "phase": "probe",
+              "completion_tokens": 1,
+              "prompt_tokens": 2797,
+              "draft_tokens": 0,
+              "accepted_draft_tokens": 0,
+              "output_sha256": "12974c598966dd7ffc8723df005a08ff5e03f6886dcc7309700e774b72ba1ab4"
+            }
+          },
+          {
+            "sequence": 4,
+            "phase": "probe",
+            "tokens": 128,
+            "kernel_calls": 78271,
+            "kernel_sum_ns": 24437604179,
+            "kernel_union_ns": 24421492766,
+            "kernel_span_ns": 24662260074,
+            "evidence": {
+              "sequence": 4,
+              "tokens": 128,
+              "phase": "probe",
+              "completion_tokens": 128,
+              "prompt_tokens": 2797,
+              "prompt_ms": 17183.917,
+              "prompt_tokens_per_second": 162.76847705910126,
+              "generation_ms": 7504.12,
+              "generation_tokens_per_second": 16.92403639600646,
+              "draft_tokens": 95,
+              "accepted_draft_tokens": 78,
+              "output_sha256": "ed5ce0bea1257c7faf75f04e361ffe314aa071fcaf53e0da5e302a21b4dce8ac"
+            }
+          },
+          {
+            "sequence": 5,
+            "phase": "probe",
+            "tokens": 128,
+            "kernel_calls": 78271,
+            "kernel_sum_ns": 24338834775,
+            "kernel_union_ns": 24319252101,
+            "kernel_span_ns": 24574582082,
+            "evidence": {
+              "sequence": 5,
+              "tokens": 128,
+              "phase": "probe",
+              "completion_tokens": 128,
+              "prompt_tokens": 2797,
+              "prompt_ms": 17083.347,
+              "prompt_tokens_per_second": 163.72669828693404,
+              "generation_ms": 7512.406,
+              "generation_tokens_per_second": 16.905369597969013,
+              "draft_tokens": 95,
+              "accepted_draft_tokens": 78,
+              "output_sha256": "ed5ce0bea1257c7faf75f04e361ffe314aa071fcaf53e0da5e302a21b4dce8ac"
+            }
+          },
+          {
+            "sequence": 6,
+            "phase": "probe",
+            "tokens": 1,
+            "kernel_calls": 14871,
+            "kernel_sum_ns": 17085953736,
+            "kernel_union_ns": 17067982613,
+            "kernel_span_ns": 17172278192,
+            "evidence": {
+              "sequence": 6,
+              "tokens": 1,
+              "phase": "probe",
+              "completion_tokens": 1,
+              "prompt_tokens": 2797,
+              "draft_tokens": 0,
+              "accepted_draft_tokens": 0,
+              "output_sha256": "12974c598966dd7ffc8723df005a08ff5e03f6886dcc7309700e774b72ba1ab4"
+            }
+          }
+        ],
+        "pairs": [
+          {
+            "short_sequence": 3,
+            "long_sequence": 4,
+            "extra_tokens": 127,
+            "delta_kernel_ns": 7442008048,
+            "delta_kernel_ns_per_extra_token": 58598488.56692913,
+            "delta_active_ns": 7441104176,
+            "delta_calls": 63400,
+            "top": [
+              {
+                "name": "void mul_mat_vec_ptq1_0_pt<(int)3, (int)2, (bool)1, (bool)0>(const void *, const void *, ggml_cuda_mm_fusion_args_device, float *, int, int, int, int, int, int, uint3, uint3, bool, const char *, int, int)",
+                "delta_calls": 6016,
+                "delta_ns": 4909979467,
+                "delta_ns_per_extra_token": 38661255.64566929
+              },
+              {
+                "name": "void mul_mat_vec_ptq1_0_pt<(int)3, (int)2, (bool)1, (bool)1>(const void *, const void *, ggml_cuda_mm_fusion_args_device, float *, int, int, int, int, int, int, uint3, uint3, bool, const char *, int, int)",
+                "delta_calls": 3008,
+                "delta_ns": 1027584722,
+                "delta_ns_per_extra_token": 8091218.283464567
+              },
+              {
+                "name": "void mul_mat_vec_ptq1_0_pt<(int)3, (int)2, (bool)0, (bool)0>(const void *, const void *, ggml_cuda_mm_fusion_args_device, float *, int, int, int, int, int, int, uint3, uint3, bool, const char *, int, int)",
+                "delta_calls": 6815,
+                "delta_ns": 407955786,
+                "delta_ns_per_extra_token": 3212250.283464567
+              },
+              {
+                "name": "void mul_mat_vec_f<float, float, (int)3, (int)256, (bool)0, (bool)0>(const T1 *, const float *, const int *, ggml_cuda_mm_fusion_args_device, float *, int, uint3, int, int, int, uint3, int, int, int, uint3, int, int, int, int)",
+                "delta_calls": 2256,
+                "delta_ns": 223752136,
+                "delta_ns_per_extra_token": 1761827.842519685
+              },
+              {
+                "name": "void gated_delta_net_cuda<(int)128, (bool)0, (bool)1, (bool)1, (bool)0>(const float *, const float *, const float *, const float *, const float *, const float *, const float *, const float *, float *, float *, long long, long long, long long, long long, long long, long long, long long, long long, long long, long long, long long, long long, uint3, uint3, float, long long, int, const int *, long long)",
+                "delta_calls": 2352,
+                "delta_ns": 213264224,
+                "delta_ns_per_extra_token": 1679245.8582677166
+              },
+              {
+                "name": "void fwht_quantize_q8_1<(int)1024, (int)512, (ggml_cuda_q8_1_layout)2, float, (bool)1>(const T4 *, const float *, void *, long long, long long, unsigned int, uint3, float)",
+                "delta_calls": 12689,
+                "delta_ns": 99752847,
+                "delta_ns_per_extra_token": 785455.4881889764
+              },
+              {
+                "name": "void flash_attn_ext_f16<(int)256, (int)256, (int)8, (int)8, (bool)0, (bool)0, (bool)0, (ggml_type)8>(const char *, const char *, const char *, const char *, const char *, const int *, float *, float2 *, float, float, float, float, unsigned int, float, int, uint3, int, int, int, int, int, int, int, int, int, int, int, long long, int, int, long long, int, int, int, int, int, long long)",
+                "delta_calls": 752,
+                "delta_ns": 84526557,
+                "delta_ns_per_extra_token": 665563.4409448819
+              },
+              {
+                "name": "void mul_mat_vec_ptq1_0_pt<(int)1, (int)1, (bool)0, (bool)0>(const void *, const void *, ggml_cuda_mm_fusion_args_device, float *, int, int, int, int, int, int, uint3, uint3, bool, const char *, int, int)",
+                "delta_calls": 241,
+                "delta_ns": 70324195,
+                "delta_ns_per_extra_token": 553733.8188976378
+              },
+              {
+                "name": "void rms_norm_f32<(int)1024, (int)4, (bool)1, (bool)1, (bool)0, (bool)0>(const float *, float *, int, int, int, long long, long long, long long, float, const float *, long long, long long, long long, uint3, uint3, uint3, uint3, const float *, long long, long long, long long, uint3, uint3, uint3, uint3, float)",
+                "delta_calls": 6710,
+                "delta_ns": 43772220,
+                "delta_ns_per_extra_token": 344663.14960629924
+              },
+              {
+                "name": "void unary_gated_op_kernel<&op_silu, float>(const T2 *, const T2 *, T2 *, long long, long long, long long, long long)",
+                "delta_calls": 2400,
+                "delta_ns": 36706540,
+                "delta_ns_per_extra_token": 289027.87401574804
+              },
+              {
+                "name": "void mul_mat_vec_ptq1_0_pt<(int)2, (int)4, (bool)1, (bool)0>(const void *, const void *, ggml_cuda_mm_fusion_args_device, float *, int, int, int, int, int, int, uint3, uint3, bool, const char *, int, int)",
+                "delta_calls": 128,
+                "delta_ns": 34052349,
+                "delta_ns_per_extra_token": 268128.7322834646
+              },
+              {
+                "name": "void rms_norm_mul_rope_f32<(int)64, (bool)0, float, (bool)1>(const float *, T3 *, int, int, int, long long, long long, long long, long long, long long, long long, float, const float *, long long, long long, long long, uint3, uint3, uint3, uint3, int, const int *, float, float, float, rope_corr_dims, float, const float *, mrope_sections, const long long *, int, bool, bool, bool)",
+                "delta_calls": 1632,
+                "delta_ns": 30071337,
+                "delta_ns_per_extra_token": 236782.1811023622
+              },
+              {
+                "name": "void ssm_conv_gdn_fused_f32<(int)4>(const float *, const int *, long long, const float *, long long, long long, const float *, int, float *, ggml_cuda_gdn_conv_snaps, int, float *, float *, int, int, int, float)",
+                "delta_calls": 2352,
+                "delta_ns": 27444897,
+                "delta_ns_per_extra_token": 216101.55118110238
+              },
+              {
+                "name": "void mul_mat_vec_q<(ggml_type)2, (int)4, (bool)0, (bool)0, (bool)0, (bool)0, (bool)0, (bool)0>(const void *, const void *, const int *, ggml_cuda_mm_fusion_args_device, float *, unsigned int, uint3, unsigned int, unsigned int, unsigned int, uint3, unsigned int, unsigned int, unsigned int, uint3, unsigned int, unsigned int, unsigned int, unsigned int)",
+                "delta_calls": 288,
+                "delta_ns": 24130189,
+                "delta_ns_per_extra_token": 190001.48818897636
+              },
+              {
+                "name": "void cpy_scalar<&cpy_1_scalar<float, float>>(const char *, char *, long long, long long, long long, long long, long long, long long, long long, long long, long long, long long, long long, long long, long long, long long, long long)",
+                "delta_calls": 3233,
+                "delta_ns": 18137889,
+                "delta_ns_per_extra_token": 142818.02362204724
+              },
+              {
+                "name": "void rms_norm_f32<(int)32, (int)1, (bool)1, (bool)1, (bool)0, (bool)0>(const float *, float *, int, int, int, long long, long long, long long, float, const float *, long long, long long, long long, uint3, uint3, uint3, uint3, const float *, long long, long long, long long, uint3, uint3, uint3, uint3, float)",
+                "delta_calls": 2352,
+                "delta_ns": 15073597,
+                "delta_ns_per_extra_token": 118689.74015748031
+              },
+              {
+                "name": "void mul_mat_vec_q<(ggml_type)2, (int)1, (bool)1, (bool)1, (bool)0, (bool)0, (bool)0, (bool)0>(const void *, const void *, const int *, ggml_cuda_mm_fusion_args_device, float *, unsigned int, uint3, unsigned int, unsigned int, unsigned int, uint3, unsigned int, unsigned int, unsigned int, uint3, unsigned int, unsigned int, unsigned int, unsigned int)",
+                "delta_calls": 49,
+                "delta_ns": 12827797,
+                "delta_ns_per_extra_token": 101006.27559055119
+              },
+              {
+                "name": "void mul_mat_vec_ptq1_0_pt<(int)2, (int)4, (bool)1, (bool)1>(const void *, const void *, ggml_cuda_mm_fusion_args_device, float *, int, int, int, int, int, int, uint3, uint3, bool, const char *, int, int)",
+                "delta_calls": 64,
+                "delta_ns": 11759414,
+                "delta_ns_per_extra_token": 92593.81102362205
+              },
+              {
+                "name": "void mul_mat_q<(ggml_type)143, (int)128, (bool)0, (ggml_prec)30, (bool)0>(const char *, const char *, const int *, const int *, const int *, float *, float *, const float *, ggml_glu_op, float, uint3, int, int, int, int, int, uint3, uint3, int, int, int, uint3, uint3, int, int, int, uint3)",
+                "delta_calls": 0,
+                "delta_ns": 11403872,
+                "delta_ns_per_extra_token": 89794.26771653544
+              },
+              {
+                "name": "void mul_mat_vec_ptq1_0_pt<(int)1, (int)1, (bool)1, (bool)0>(const void *, const void *, ggml_cuda_mm_fusion_args_device, float *, int, int, int, int, int, int, uint3, uint3, bool, const char *, int, int)",
+                "delta_calls": 128,
+                "delta_ns": 11165881,
+                "delta_ns_per_extra_token": 87920.32283464567
+              }
+            ]
+          },
+          {
+            "short_sequence": 6,
+            "long_sequence": 5,
+            "extra_tokens": 127,
+            "delta_kernel_ns": 7252881039,
+            "delta_kernel_ns_per_extra_token": 57109299.51968504,
+            "delta_active_ns": 7251269488,
+            "delta_calls": 63400,
+            "top": [
+              {
+                "name": "void mul_mat_vec_ptq1_0_pt<(int)3, (int)2, (bool)1, (bool)0>(const void *, const void *, ggml_cuda_mm_fusion_args_device, float *, int, int, int, int, int, int, uint3, uint3, bool, const char *, int, int)",
+                "delta_calls": 6016,
+                "delta_ns": 4922957036,
+                "delta_ns_per_extra_token": 38763441.22834646
+              },
+              {
+                "name": "void mul_mat_vec_ptq1_0_pt<(int)3, (int)2, (bool)1, (bool)1>(const void *, const void *, ggml_cuda_mm_fusion_args_device, float *, int, int, int, int, int, int, uint3, uint3, bool, const char *, int, int)",
+                "delta_calls": 3008,
+                "delta_ns": 1029483608,
+                "delta_ns_per_extra_token": 8106170.141732284
+              },
+              {
+                "name": "void mul_mat_vec_ptq1_0_pt<(int)3, (int)2, (bool)0, (bool)0>(const void *, const void *, ggml_cuda_mm_fusion_args_device, float *, int, int, int, int, int, int, uint3, uint3, bool, const char *, int, int)",
+                "delta_calls": 6815,
+                "delta_ns": 408175598,
+                "delta_ns_per_extra_token": 3213981.0866141734
+              },
+              {
+                "name": "void mul_mat_vec_f<float, float, (int)3, (int)256, (bool)0, (bool)0>(const T1 *, const float *, const int *, ggml_cuda_mm_fusion_args_device, float *, int, uint3, int, int, int, uint3, int, int, int, uint3, int, int, int, int)",
+                "delta_calls": 2256,
+                "delta_ns": 222571708,
+                "delta_ns_per_extra_token": 1752533.1338582677
+              },
+              {
+                "name": "void gated_delta_net_cuda<(int)128, (bool)0, (bool)1, (bool)1, (bool)0>(const float *, const float *, const float *, const float *, const float *, const float *, const float *, const float *, float *, float *, long long, long long, long long, long long, long long, long long, long long, long long, long long, long long, long long, long long, uint3, uint3, float, long long, int, const int *, long long)",
+                "delta_calls": 2352,
+                "delta_ns": 142238662,
+                "delta_ns_per_extra_token": 1119989.464566929
+              },
+              {
+                "name": "void fwht_quantize_q8_1<(int)1024, (int)512, (ggml_cuda_q8_1_layout)2, float, (bool)1>(const T4 *, const float *, void *, long long, long long, unsigned int, uint3, float)",
+                "delta_calls": 12689,
+                "delta_ns": 99277319,
+                "delta_ns_per_extra_token": 781711.1732283465
+              },
+              {
+                "name": "void flash_attn_ext_f16<(int)256, (int)256, (int)8, (int)8, (bool)0, (bool)0, (bool)0, (ggml_type)8>(const char *, const char *, const char *, const char *, const char *, const int *, float *, float2 *, float, float, float, float, unsigned int, float, int, uint3, int, int, int, int, int, int, int, int, int, int, int, long long, int, int, long long, int, int, int, int, int, long long)",
+                "delta_calls": 752,
+                "delta_ns": 84047541,
+                "delta_ns_per_extra_token": 661791.6614173228
+              },
+              {
+                "name": "void mul_mat_vec_ptq1_0_pt<(int)1, (int)1, (bool)0, (bool)0>(const void *, const void *, ggml_cuda_mm_fusion_args_device, float *, int, int, int, int, int, int, uint3, uint3, bool, const char *, int, int)",
+                "delta_calls": 241,
+                "delta_ns": 71006564,
+                "delta_ns_per_extra_token": 559106.8031496063
+              },
+              {
+                "name": "void rms_norm_f32<(int)1024, (int)4, (bool)1, (bool)1, (bool)0, (bool)0>(const float *, float *, int, int, int, long long, long long, long long, float, const float *, long long, long long, long long, uint3, uint3, uint3, uint3, const float *, long long, long long, long long, uint3, uint3, uint3, uint3, float)",
+                "delta_calls": 6710,
+                "delta_ns": 41619588,
+                "delta_ns_per_extra_token": 327713.2913385827
+              },
+              {
+                "name": "void mul_mat_vec_ptq1_0_pt<(int)2, (int)4, (bool)1, (bool)0>(const void *, const void *, ggml_cuda_mm_fusion_args_device, float *, int, int, int, int, int, int, uint3, uint3, bool, const char *, int, int)",
+                "delta_calls": 128,
+                "delta_ns": 33874951,
+                "delta_ns_per_extra_token": 266731.89763779525
+              },
+              {
+                "name": "void rms_norm_mul_rope_f32<(int)64, (bool)0, float, (bool)1>(const float *, T3 *, int, int, int, long long, long long, long long, long long, long long, long long, float, const float *, long long, long long, long long, uint3, uint3, uint3, uint3, int, const int *, float, float, float, rope_corr_dims, float, const float *, mrope_sections, const long long *, int, bool, bool, bool)",
+                "delta_calls": 1632,
+                "delta_ns": 29989486,
+                "delta_ns_per_extra_token": 236137.6850393701
+              },
+              {
+                "name": "void ssm_conv_gdn_fused_f32<(int)4>(const float *, const int *, long long, const float *, long long, long long, const float *, int, float *, ggml_cuda_gdn_conv_snaps, int, float *, float *, int, int, int, float)",
+                "delta_calls": 2352,
+                "delta_ns": 27040776,
+                "delta_ns_per_extra_token": 212919.4960629921
+              },
+              {
+                "name": "void mul_mat_vec_q<(ggml_type)2, (int)4, (bool)0, (bool)0, (bool)0, (bool)0, (bool)0, (bool)0>(const void *, const void *, const int *, ggml_cuda_mm_fusion_args_device, float *, unsigned int, uint3, unsigned int, unsigned int, unsigned int, uint3, unsigned int, unsigned int, unsigned int, uint3, unsigned int, unsigned int, unsigned int, unsigned int)",
+                "delta_calls": 288,
+                "delta_ns": 24047340,
+                "delta_ns_per_extra_token": 189349.1338582677
+              },
+              {
+                "name": "void cpy_scalar<&cpy_1_scalar<float, float>>(const char *, char *, long long, long long, long long, long long, long long, long long, long long, long long, long long, long long, long long, long long, long long, long long, long long)",
+                "delta_calls": 3233,
+                "delta_ns": 13587249,
+                "delta_ns_per_extra_token": 106986.21259842519
+              },
+              {
+                "name": "void mul_mat_vec_q<(ggml_type)2, (int)1, (bool)1, (bool)1, (bool)0, (bool)0, (bool)0, (bool)0>(const void *, const void *, const int *, ggml_cuda_mm_fusion_args_device, float *, unsigned int, uint3, unsigned int, unsigned int, unsigned int, uint3, unsigned int, unsigned int, unsigned int, uint3, unsigned int, unsigned int, unsigned int, unsigned int)",
+                "delta_calls": 49,
+                "delta_ns": 11760567,
+                "delta_ns_per_extra_token": 92602.88976377953
+              },
+              {
+                "name": "void mul_mat_vec_ptq1_0_pt<(int)2, (int)4, (bool)1, (bool)1>(const void *, const void *, ggml_cuda_mm_fusion_args_device, float *, int, int, int, int, int, int, uint3, uint3, bool, const char *, int, int)",
+                "delta_calls": 64,
+                "delta_ns": 11644149,
+                "delta_ns_per_extra_token": 91686.21259842519
+              },
+              {
+                "name": "void mul_mat_vec_ptq1_0_pt<(int)1, (int)1, (bool)1, (bool)0>(const void *, const void *, ggml_cuda_mm_fusion_args_device, float *, int, int, int, int, int, int, uint3, uint3, bool, const char *, int, int)",
+                "delta_calls": 128,
+                "delta_ns": 11090939,
+                "delta_ns_per_extra_token": 87330.22834645669
+              },
+              {
+                "name": "void mul_mat_vec_ptq1_0_pt<(int)2, (int)4, (bool)0, (bool)0>(const void *, const void *, ggml_cuda_mm_fusion_args_device, float *, int, int, int, int, int, int, uint3, uint3, bool, const char *, int, int)",
+                "delta_calls": 145,
+                "delta_ns": 10193497,
+                "delta_ns_per_extra_token": 80263.75590551182
+              },
+              {
+                "name": "void rms_norm_f32<(int)32, (int)1, (bool)1, (bool)1, (bool)0, (bool)0>(const float *, float *, int, int, int, long long, long long, long long, float, const float *, long long, long long, long long, uint3, uint3, uint3, uint3, const float *, long long, long long, long long, uint3, uint3, uint3, uint3, float)",
+                "delta_calls": 2352,
+                "delta_ns": 9907121,
+                "delta_ns_per_extra_token": 78008.82677165355
+              },
+              {
+                "name": "pad_f32(const float *, unsigned long long, unsigned long long, unsigned long long, unsigned long long, float *, int, int, int, int, int, int, int, int, int, int, int, int, bool)",
+                "delta_calls": 96,
+                "delta_ns": 9816923,
+                "delta_ns_per_extra_token": 77298.6062992126
+              }
+            ]
+          }
+        ],
+        "ignored_startup_groups": 1,
+        "feasible_offset_width_ns": 254572238,
+        "mean_delta_kernel_ns_per_extra_token": 57853894.04330708,
+        "scope": "One-token prefill-dominated reference subtraction; approximate incremental decode workload, not exact phase boundaries."
+      },
+      "module_checks": {
+        "verified_modules": [
+          "cublas64_13.dll",
+          "cublaslt64_13.dll",
+          "ggml-base.dll",
+          "ggml-cpu.dll",
+          "ggml-cuda.dll",
+          "ggml.dll",
+          "llama-common.dll",
+          "llama-server-impl.dll",
+          "llama-server.exe",
+          "llama.dll",
+          "mtmd.dll"
+        ],
+        "cuda_dependencies": {
+          "cublas64_13.dll": {
+            "bytes": 55212656,
+            "sha256": "db5a1d5a0ed0ef126e005fc7449d3584353aaeb8739a18d716fe74be1254a3da"
+          },
+          "cublaslt64_13.dll": {
+            "bytes": 499102832,
+            "sha256": "ca478e1ea932f883ef4fc284f8f33d910079df4e77f9a2ec38d9b4387795f96f"
+          }
+        }
+      },
+      "sqlite_sha256": "19502f22bee69d988a6ccf6e618b5ed02e56353cf3f0804f484edc7d93e7f6bb",
+      "trace_sha256": "5a41905d9e8fe3ed4bcdffbc2c069d5f0c43c6a270f9c7cfb8ad96e05c93fc7e"
+    }
+  },
+  "comparison": {
+    "request_evidence_matches": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "comparable": true,
+    "pairs": [
+      {
+        "pair": 1,
+        "reference": {
+          "pair": 1,
+          "short_calls": 0,
+          "long_calls": 3008,
+          "delta_calls": 3008,
+          "delta_ns": 3048259425,
+          "delta_ns_per_extra_token": 24002042.716535434,
+          "mean_ns_per_incremental_call": 1013384.1173537234,
+          "total_delta_kernel_ns_per_extra_token": 50891043.92125984
+        },
+        "rows2": {
+          "pair": 1,
+          "short_calls": 0,
+          "long_calls": 3008,
+          "delta_calls": 3008,
+          "delta_ns": 4800078144,
+          "delta_ns_per_extra_token": 37795890.89763779,
+          "mean_ns_per_incremental_call": 1595770.6595744682,
+          "total_delta_kernel_ns_per_extra_token": 58598488.56692913
+        },
+        "comparable": true,
+        "large_latency_change_pct": 57.469476010887746,
+        "total_kernel_delta_change_pct": 15.144992226126242
+      },
+      {
+        "pair": 2,
+        "reference": {
+          "pair": 2,
+          "short_calls": 0,
+          "long_calls": 3008,
+          "delta_calls": 3008,
+          "delta_ns": 3002218539,
+          "delta_ns_per_extra_token": 23639516.05511811,
+          "mean_ns_per_incremental_call": 998077.9717420213,
+          "total_delta_kernel_ns_per_extra_token": 38903383.03937008
+        },
+        "rows2": {
+          "pair": 2,
+          "short_calls": 0,
+          "long_calls": 3008,
+          "delta_calls": 3008,
+          "delta_ns": 4813408589,
+          "delta_ns_per_extra_token": 37900855.03149606,
+          "mean_ns_per_incremental_call": 1600202.3234707448,
+          "total_delta_kernel_ns_per_extra_token": 57109299.51968504
+        },
+        "comparable": true,
+        "large_latency_change_pct": 60.32838803944245,
+        "total_kernel_delta_change_pct": 46.797771962121224
+      }
+    ],
+    "mean_large_latency_change_pct": 58.898932025165095,
+    "mean_total_kernel_delta_change_pct": 30.971382094123733,
+    "proven_same_tensor": false,
+    "native_throughput_measured": false,
+    "deploy": false
+  }
+}

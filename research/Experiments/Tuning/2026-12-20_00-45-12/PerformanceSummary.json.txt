@@ -1,0 +1,308 @@
+{
+  "schema": 38,
+  "kind": "gate34-power-aba-v38",
+  "phases": {
+    "A100": 100,
+    "B150": 150,
+    "C100": 100
+  },
+  "flags": {
+    "--n-gpu-layers": "99",
+    "--parallel": "1",
+    "--flash-attn": "on",
+    "--cache-type-k": "q8_0",
+    "--cache-type-v": "q8_0",
+    "--spec-type": "draft-mtp",
+    "--spec-draft-type-k": "q4_0",
+    "--spec-draft-type-v": "q4_0",
+    "--ctx-size": "16384",
+    "--spec-draft-n-max": "2",
+    "--spec-draft-window": "2048",
+    "--spec-draft-p-min": "0.25",
+    "--verbosity": "4",
+    "--ubatch-size": "512"
+  },
+  "rounds": 4,
+  "requests": 36,
+  "warmups": 12,
+  "schedule": [
+    [
+      "short",
+      "long",
+      "vision"
+    ],
+    [
+      "vision",
+      "long",
+      "short"
+    ],
+    [
+      "short",
+      "long",
+      "vision"
+    ],
+    [
+      "vision",
+      "long",
+      "short"
+    ]
+  ],
+  "projector_loaded": true,
+  "automatic_power_changes": false,
+  "build_session": "2026-12-18_12-21-36",
+  "expected_dll": {
+    "bytes": 44006912,
+    "sha256": "a7d3b945f1fcd35ca5be905bba9c9838d2fed833a08535247fa7b4e60350516b"
+  },
+  "driver": "621.24",
+  "sampling": {
+    "temperature": 0,
+    "seed": 42,
+    "top_k": 20,
+    "top_p": 0.95,
+    "min_p": 0,
+    "cache_prompt": false
+  },
+  "text_tokens": 512,
+  "vision_max_tokens": 4096,
+  "fixture_sha256": "476855ee8327406b3f31fe58ed8380f8da04ad84e8f6c56fff5e7ba044737d9d",
+  "vision_prompt_sha256": "ad342ab214a60ecfab2dec757c3b68d4df4d05f7d5e8f7d45db994bab61718e5",
+  "prompt_sha256": {
+    "short": "3f75598b43c115e7ff7b12f29cd044854747dce4e8894bf1a04e4d37e43b5fc5",
+    "long": "bf27debad95b9bf29f951b9768d161a900a78e87ea56f5cbbf44207d72107850"
+  },
+  "production_changes": false,
+  "deploy": false,
+  "groups": [
+    {
+      "phase": "A100",
+      "task": "short",
+      "tps": 59.94836050117378,
+      "seconds": 8.922,
+      "prompt_tps": 132.75716898232298,
+      "tokens_j": 0.6184181720730446,
+      "watts": 93.98822193841352,
+      "peak_c": 56.34,
+      "peak_mib": 7967.0,
+      "gpu_mhz": 977.2941176470588,
+      "memory_mhz": 6801.0,
+      "gpu_pct": 96.43823529411765,
+      "memory_pct": 57.64901960784314,
+      "reasons": {
+        "sw_power_cap": 1.0,
+        "sw_thermal_slowdown": 0.0,
+        "hw_thermal_slowdown": 0.0,
+        "hw_power_brake_slowdown": 0.0
+      },
+      "slow": 0
+    },
+    {
+      "phase": "A100",
+      "task": "long",
+      "tps": 69.60076952402217,
+      "seconds": 13.148499999999999,
+      "prompt_tps": 509.75966340964317,
+      "tokens_j": 0.4097393113658644,
+      "watts": 96.26369816844173,
+      "peak_c": 56.31,
+      "peak_mib": 7938.0,
+      "gpu_mhz": 1093.1714285714286,
+      "memory_mhz": 6801.0,
+      "gpu_pct": 97.9014880952381,
+      "memory_pct": 47.419404761904765,
+      "reasons": {
+        "sw_power_cap": 0.9880952380952381,
+        "sw_thermal_slowdown": 0.0,
+        "hw_thermal_slowdown": 0.0,
+        "hw_power_brake_slowdown": 0.0
+      },
+      "slow": 0
+    },
+    {
+      "phase": "A100",
+      "task": "vision",
+      "tps": 69.70565427683567,
+      "seconds": 13.805,
+      "prompt_tps": 276.0417758332502,
+      "tokens_j": 0.47683220478385707,
+      "watts": 91.44285792539303,
+      "peak_c": 55.88,
+      "peak_mib": 7953.0,
+      "gpu_mhz": 1155.128855444073,
+      "memory_mhz": 6801.0,
+      "gpu_pct": 97.64514678558156,
+      "memory_pct": 44.22801436888393,
+      "reasons": {
+        "sw_power_cap": 0.8698978075065031,
+        "sw_thermal_slowdown": 0.0,
+        "hw_thermal_slowdown": 0.0,
+        "hw_power_brake_slowdown": 0.0
+      },
+      "slow": 0
+    },
+    {
+      "phase": "B150",
+      "task": "short",
+      "tps": 86.95785685852209,
+      "seconds": 6.140499999999999,
+      "prompt_tps": 144.0234518519146,
+      "tokens_j": 0.6167311202884663,
+      "watts": 135.28064529270378,
+      "peak_c": 62.75,
+      "peak_mib": 7936.0,
+      "gpu_mhz": 1686.6477272727273,
+      "memory_mhz": 6801.0,
+      "gpu_pct": 95.30454545454546,
+      "memory_pct": 83.80681818181819,
+      "reasons": {
+        "sw_power_cap": 1.0,
+        "sw_thermal_slowdown": 0.0,
+        "hw_thermal_slowdown": 0.0,
+        "hw_power_brake_slowdown": 0.0
+      },
+      "slow": 0
+    },
+    {
+      "phase": "B150",
+      "task": "long",
+      "tps": 100.65796683144605,
+      "seconds": 9.148,
+      "prompt_tps": 702.6153135522386,
+      "tokens_j": 0.39850335526982744,
+      "watts": 139.7859105127159,
+      "peak_c": 62.62,
+      "peak_mib": 7944.0,
+      "gpu_mhz": 1702.7328431372548,
+      "memory_mhz": 6801.0,
+      "gpu_pct": 96.77042483660131,
+      "memory_pct": 66.4452614379085,
+      "reasons": {
+        "sw_power_cap": 0.9861111111111112,
+        "sw_thermal_slowdown": 0.0,
+        "hw_thermal_slowdown": 0.0,
+        "hw_power_brake_slowdown": 0.0
+      },
+      "slow": 0
+    },
+    {
+      "phase": "B150",
+      "task": "vision",
+      "tps": 101.43232544163159,
+      "seconds": 10.258,
+      "prompt_tps": 320.50318612089853,
+      "tokens_j": 0.46866324798938946,
+      "watts": 123.38288495532366,
+      "peak_c": 62.06,
+      "peak_mib": 7943.0,
+      "gpu_mhz": 1710.1283539731683,
+      "memory_mhz": 6801.0,
+      "gpu_pct": 97.30650154798762,
+      "memory_pct": 59.25210698314414,
+      "reasons": {
+        "sw_power_cap": 0.7888716890264877,
+        "sw_thermal_slowdown": 0.0,
+        "hw_thermal_slowdown": 0.0,
+        "hw_power_brake_slowdown": 0.0
+      },
+      "slow": 0
+    },
+    {
+      "phase": "C100",
+      "task": "short",
+      "tps": 58.69370610161887,
+      "seconds": 8.9765,
+      "prompt_tps": 128.73525578409206,
+      "tokens_j": 0.6024264726429843,
+      "watts": 94.55373532847527,
+      "peak_c": 55.09,
+      "peak_mib": 7973.0,
+      "gpu_mhz": 1000.5744485294117,
+      "memory_mhz": 6801.0,
+      "gpu_pct": 96.28125,
+      "memory_pct": 57.059742647058826,
+      "reasons": {
+        "sw_power_cap": 1.0,
+        "sw_thermal_slowdown": 0.0,
+        "hw_thermal_slowdown": 0.0,
+        "hw_power_brake_slowdown": 0.0
+      },
+      "slow": 0
+    },
+    {
+      "phase": "C100",
+      "task": "long",
+      "tps": 67.93943659169702,
+      "seconds": 13.164000000000001,
+      "prompt_tps": 508.5192507258624,
+      "tokens_j": 0.40543271925189744,
+      "watts": 96.01583349173161,
+      "peak_c": 55.12,
+      "peak_mib": 7990.0,
+      "gpu_mhz": 1089.650543478261,
+      "memory_mhz": 6801.0,
+      "gpu_pct": 97.70920289855073,
+      "memory_pct": 47.82717391304348,
+      "reasons": {
+        "sw_power_cap": 1.0,
+        "sw_thermal_slowdown": 0.0,
+        "hw_thermal_slowdown": 0.0,
+        "hw_power_brake_slowdown": 0.0
+      },
+      "slow": 0
+    },
+    {
+      "phase": "C100",
+      "task": "vision",
+      "tps": 68.56808426936196,
+      "seconds": 14.055,
+      "prompt_tps": 253.28954686023184,
+      "tokens_j": 0.46243768565043075,
+      "watts": 89.90457536822314,
+      "peak_c": 55.06,
+      "peak_mib": 7958.0,
+      "gpu_mhz": 1169.1984416445623,
+      "memory_mhz": 6801.0,
+      "gpu_pct": 97.96059902740937,
+      "memory_pct": 42.068164235190096,
+      "reasons": {
+        "sw_power_cap": 0.828276967285588,
+        "sw_thermal_slowdown": 0.0,
+        "hw_thermal_slowdown": 0.0,
+        "hw_power_brake_slowdown": 0.0
+      },
+      "slow": 0
+    }
+  ],
+  "comparisons": [
+    {
+      "task": "short",
+      "outputs_match": true,
+      "quality_ok": true,
+      "drift_pct": -2.092891930764884,
+      "decode_pct": 46.58857410104358,
+      "seconds_pct": -31.385311618292032,
+      "efficiency_pct": 1.0335136346392826,
+      "status": "COMPARABLE"
+    },
+    {
+      "task": "long",
+      "outputs_match": true,
+      "quality_ok": true,
+      "drift_pct": -2.386946212931962,
+      "decode_pct": 46.36878869696861,
+      "seconds_pct": -30.466508313539197,
+      "efficiency_pct": -2.2284032567138956,
+      "status": "COMPARABLE"
+    },
+    {
+      "task": "vision",
+      "outputs_match": true,
+      "quality_ok": true,
+      "drift_pct": -1.631962312491697,
+      "decode_pct": 46.71234973189469,
+      "seconds_pct": -26.360373295046667,
+      "efficiency_pct": -0.2069047965127746,
+      "status": "COMPARABLE"
+    }
+  ]
+}

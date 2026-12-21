@@ -1,0 +1,15 @@
+{
+  "id": "20-dependency-sort",
+  "category": "Component",
+  "description": "Given dictionary of node => prerequisite keys, return a topological order. Select lexicographically smallest available node (ordinal). Reject cycle or missing prerequisite with ArgumentException. Duplicate edges count once.",
+  "signature": "public static string[] Solve(Dictionary<string,string[]> dependencies)",
+  "reference": "var remaining=dependencies.ToDictionary(x=>x.Key,x=>new HashSet<string>(x.Value,StringComparer.Ordinal),StringComparer.Ordinal);if(remaining.Values.SelectMany(x=>x).Any(x=>!remaining.ContainsKey(x)))throw new ArgumentException();var result=new List<string>();while(remaining.Count>0){string? next=remaining.Where(x=>x.Value.Count==0).Select(x=>x.Key).OrderBy(x=>x,StringComparer.Ordinal).FirstOrDefault();if(next==null)throw new ArgumentException();remaining.Remove(next);result.Add(next);foreach(var set in remaining.Values)set.Remove(next);}return result.ToArray();",
+  "checks": [
+    "Seq(Solution.Solve(new(){{\"c\",new[]{\"a\",\"b\"}},{\"b\",Array.Empty<string>()},{\"a\",Array.Empty<string>()}}),new[]{\"a\",\"b\",\"c\"})",
+    "Throws<ArgumentException>(()=>Solution.Solve(new(){{\"a\",new[]{\"b\"}},{\"b\",new[]{\"a\"}}}))",
+    "Throws<ArgumentException>(()=>Solution.Solve(new(){{\"a\",new[]{\"missing\"}}}))",
+    "Seq(Solution.Solve(new(){{\"b\",new[]{\"a\",\"a\"}},{\"a\",Array.Empty<string>()}}),new[]{\"a\",\"b\"})",
+    "Solution.Solve(new()).Length==0"
+  ],
+  "starter": null
+}

@@ -1,0 +1,15 @@
+# V23 — Gate34 context headroom
+
+| Context | Workload | Mean t/s | Median | Min | Slow (<40) | Tokens/J | Headroom MiB | Exact | WDDM requests |
+|---|---|---:|---:|---:|---:|---:|---:|---|---:|
+| ctx16k | short | 50.53 | 51.54 | 40.40 | 0/4 | 0.5124 | 401 | False | 3/4 |
+| ctx16k | long | 52.59 | 59.92 | 22.09 | 1/4 | 0.2484 | 411 | True | 3/4 |
+| ctx16k | vision | 57.57 | 68.21 | 22.22 | 1/4 | 0.3209 | 411 | False | 3/4 |
+| ctx8k | short | 49.32 | 58.63 | 19.46 | 1/4 | 0.4378 | 413 | False | 4/4 |
+| ctx8k | long | 57.01 | 67.93 | 22.67 | 1/4 | 0.3090 | 406 | True | 4/4 |
+| ctx8k | vision | 65.46 | 68.13 | 56.49 | 0/4 | 0.4401 | 405 | False | 4/4 |
+
+**EQUIVALENCE_FAILED**; slow runs 2/12 vs 2/12.
+No slow-run exclusions. WDDM process memory is optional and not proof of migration or paging.
+8K reduces maximum usable conversation length. Fixed-length equivalence is not long-context quality proof.
+Same Gate34 DLL, MTP and KV formats; no hardware or production changes.

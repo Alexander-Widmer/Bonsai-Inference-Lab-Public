@@ -1,0 +1,20 @@
+# Performance V5 — randomized MTP threshold sweep
+
+| Workload | Profile | Paired runs | t/s | Δ vs interpolated control % | Tokens/J | Acceptance % | Control drift max % | Exact match |
+|---|---|---:|---:|---:|---:|---:|---:|---:|
+| short | draft2-p000 | 3/3 | 52.42 | -1.00 | 0.54 | 63.70 | 4.89 | 0/3 |
+| long | draft2-p000 | 3/3 | 61.71 | 8.21 | 0.37 | 87.10 | 6.48 | 0/3 |
+| short | draft2-p010 | 3/3 | 52.64 | -1.17 | 0.55 | 63.70 | 4.89 | 0/3 |
+| long | draft2-p010 | 3/3 | 62.21 | 8.13 | 0.37 | 87.10 | 6.48 | 0/3 |
+| short | draft2-p025 | 3/3 | 52.47 | -1.09 | 0.54 | 65.19 | 4.89 | 0/3 |
+| long | draft2-p025 | 3/3 | 61.99 | 8.22 | 0.38 | 89.34 | 6.48 | 0/3 |
+| short | draft2-p050 | 3/3 | 50.88 | -4.86 | 0.56 | 68.11 | 4.89 | 0/3 |
+| long | draft2-p050 | 3/3 | 63.61 | 10.33 | 0.38 | 91.27 | 6.48 | 0/3 |
+| short | draft2-p075 | 3/3 | 52.92 | -0.48 | 0.57 | 78.04 | 4.89 | 0/3 |
+| long | draft2-p075 | 3/3 | 63.41 | 10.88 | 0.38 | 94.46 | 6.48 | 0/3 |
+| short | draft2-p090 | 3/3 | 50.27 | -4.65 | 0.56 | 80.29 | 4.89 | 0/3 |
+| long | draft2-p090 | 3/3 | 52.95 | -6.62 | 0.34 | 95.15 | 6.48 | 0/3 |
+
+Control interpolation is by sequence, not a correction for all thermal effects.
+Drift above 5% is flagged; repeat before selecting a profile. Output hashes are not correctness tests.
+Counter deltas include sampler margins and query overhead; not decode-only. No automatic deployment.

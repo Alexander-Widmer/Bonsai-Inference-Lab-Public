@@ -1,0 +1,4 @@
+Model,Profile,Task,Category,Run,Attempt,Status,Compiled,PassedChecks,TotalChecks,GenerationTokensPerSecond,PromptTokens,CompletionTokens,DurationSeconds,DraftTokens,AcceptedDraftTokens,FinishReason,ExecutionSeconds,GpuSamples
+Bonsai-2.5-27B-MTP-Vision,Bonsai-2.5-27B-MTP-Vision,01-deduplicate,Algorithms,1,0,PASS,True,4,4,61.5144354548493,189,1676,28.25,934,741,stop,5.281,0
+Bonsai-2.5-27B-MTP-Vision,Bonsai-2.5-27B-MTP-Vision,18-lru,Component,1,0,INVALID_SOURCE,False,0,4,56.6219376864998,213,4096,73.219,2317,1777,length,,43
+Bonsai-2.5-27B-MTP-Vision,Bonsai-2.5-27B-MTP-Vision,18-lru,Component,1,1,INVALID_SOURCE,False,0,4,52.41012402846252,243,4096,78.953,2376,1719,length,,43

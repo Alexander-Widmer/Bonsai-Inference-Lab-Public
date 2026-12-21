@@ -1,0 +1,36 @@
+# V10 — bounded PTQ hardware counters
+
+Instrumented single-launch samples; not a throughput or full-completion benchmark.
+The request is intentionally interrupted after collecting one matching invocation.
+Geometry/resource metadata is checked against V7 and the full symbol against V9.
+Kernel replay may perturb timing and cache state; no fast/slow trace classification.
+Local-memory sectors are measured traffic, not proof of register spilling or shared GPU RAM.
+Other launch shapes or live arguments may differ. WDDM scheduling/residency is not measured.
+Optional counters not advertised: none
+
+Offline recovery from 2026-12-17_21-09-30; no new GPU workload.
+Recovered 1/1 original scheduled captures.
+Missing captures: none
+Original request outcome not persisted; original post-capture DLL hash not verified.
+
+## gate3 / round 1
+
+Launch: {'gridX': 1451, 'gridY': 1, 'gridZ': 1, 'blockX': 128, 'blockY': 1, 'blockZ': 1, 'registersPerThread': 168, 'staticSharedMemory': 0, 'dynamicSharedMemory': 11808}
+Request status: ORIGINAL_REQUEST_STATUS_NOT_RECORDED
+
+| Metric | Value | Unit |
+|---|---:|---|
+| l1tex__t_sectors_pipe_lsu_mem_local_op_ld.sum | 522360.0 | sector |
+| l1tex__t_sectors_pipe_lsu_mem_local_op_st.sum | 413535.0 | sector |
+| gpu__time_duration.sum | 396256.0 | ns |
+| sm__warps_active.avg.pct_of_peak_sustained_active | 23.94 | % |
+| sm__throughput.avg.pct_of_peak_sustained_elapsed | 36.52 | % |
+| dram__throughput.avg.pct_of_peak_sustained_elapsed | 33.04 | % |
+| dram__bytes_read.sum | 39123584.0 | byte |
+| dram__bytes_write.sum | 2726400.0 | byte |
+| l1tex__t_sector_hit_rate.pct | 81.55 | % |
+| lts__t_sector_hit_rate.pct | 43.88 | % |
+| smsp__warp_issue_stalled_long_scoreboard_per_warp_active.pct | 58.34 | % |
+| smsp__warp_issue_stalled_short_scoreboard_per_warp_active.pct | 0.6 | % |
+| smsp__warp_issue_stalled_wait_per_warp_active.pct | 8.3 | % |
+

@@ -1,0 +1,15 @@
+# V37 — Gate34 microbatch headroom
+
+| Profile | Workload | Mean t/s | Median | Median seconds | Min | Slow (<40) | Tokens/J | Headroom MiB | Exact | WDDM requests |
+|---|---|---:|---:|---:|---:|---:|---:|---:|---|---:|
+| default | short | 59.59 | 58.52 | 9.00 | 58.27 | 0/4 | 0.6113 | 218 | False | 3/4 |
+| default | long | 69.21 | 68.07 | 13.11 | 67.53 | 0/4 | 0.4107 | 224 | True | 3/4 |
+| default | vision | 68.73 | 67.95 | 13.88 | 67.16 | 0/4 | 0.4730 | 224 | False | 3/4 |
+| ub128 | short | 58.73 | 58.54 | 8.98 | 57.68 | 0/4 | 0.6002 | 289 | False | 4/4 |
+| ub128 | long | 68.55 | 68.43 | 13.20 | 67.81 | 0/4 | 0.4028 | 269 | False | 4/4 |
+| ub128 | vision | 67.13 | 67.11 | 13.80 | 66.81 | 0/4 | 0.4674 | 251 | False | 4/4 |
+
+**EQUIVALENCE_FAILED**; slow runs 0/12 vs 0/12.
+No slow-run exclusions. WDDM process memory is optional and not proof of migration or paging.
+Both profiles retain 16K and GPU vision. Compare request latency as well as decode speed.
+Same Gate34 DLL, MTP and KV formats; no hardware or production changes.

@@ -1,0 +1,163 @@
+{
+  "schema": 1,
+  "kind": "Tuning",
+  "publishedUtc": "2026-12-17T03:26:29.2944164Z",
+  "session": "2026-12-17_04-05-52",
+  "files": [
+    {
+      "path": "Analysis.json.txt",
+      "bytes": 7354,
+      "sha256": "1C58D399B648F8C2C3B5A5A6249D541D0E9891EB4CF2CEE983387D12CB8A7AB4"
+    },
+    {
+      "path": "Analysis.md.txt",
+      "bytes": 402,
+      "sha256": "C9EC83E433B12EE6DFD2BFB5002031CA109FE39E430A4252548C1FC9EB0DCA33"
+    },
+    {
+      "path": "Ranking.csv.txt",
+      "bytes": 193,
+      "sha256": "A9CA54468CEF109E97EFD2A04D0F6666B21E31431BE74922133C49678D83E26B"
+    },
+    {
+      "path": "Results.csv.txt",
+      "bytes": 1441,
+      "sha256": "D84A1980D4708BAE20F988813FE470DFD5BDAE8A7BDD7267FDD2F912C019B776"
+    },
+    {
+      "path": "text-draft1-chain0-1-gpu.csv.txt",
+      "bytes": 4003,
+      "sha256": "450D28CF3ACE2141870C2DC1E28184D027429B0319DAD06E8703470777602EEF"
+    },
+    {
+      "path": "text-draft1-chain0-1.json.txt",
+      "bytes": 9254,
+      "sha256": "52DC5DAB19FE2774388B92522D7BC1DE291FE7ED52AD87C6EBD392F56E6DCF7E"
+    },
+    {
+      "path": "text-draft1-chain0-2-gpu.csv.txt",
+      "bytes": 4217,
+      "sha256": "BA7E3E650A029F1D5EB998FF6051417F50382554F2EA2E74C155DDB9227D1F3F"
+    },
+    {
+      "path": "text-draft1-chain0-2.json.txt",
+      "bytes": 9255,
+      "sha256": "40C30D8C774EB2766ED6006B80F09904F8F1F2AA7DAC63A5F08F324148EC5CBA"
+    },
+    {
+      "path": "text-draft1-chain0-3-gpu.csv.txt",
+      "bytes": 4345,
+      "sha256": "CFA9C9F45DE94B65E51C0C734FF5958D9D0C82AC6673FA5477B8BB475DD3EA28"
+    },
+    {
+      "path": "text-draft1-chain0-3.json.txt",
+      "bytes": 9254,
+      "sha256": "92BE2FBFBDDCEB922295AACE1F2F84B169BC225AE23F304AEBDC594860E8003C"
+    },
+    {
+      "path": "text-draft1-chain0-config.json.txt",
+      "bytes": 908,
+      "sha256": "05C1B282D3D22EC23582842A1CCEC668255FAD74733824A728CE3991A66A5DAD"
+    },
+    {
+      "path": "text-draft1-chain0-stderr.log.txt",
+      "bytes": 9270,
+      "sha256": "6B038D9E444EEBCD90789989FC44591CA189CC4F1E6DC86684587E72BBE5FCA6"
+    },
+    {
+      "path": "text-draft1-chain0-stdout.log.txt",
+      "bytes": 0,
+      "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+      "path": "text-draft2-chain0-1-gpu.csv.txt",
+      "bytes": 5847,
+      "sha256": "0F1CBBD541DC8BB1736B0A6DAFBED66642529FADEDF9FB6B8340E59B4A4314A5"
+    },
+    {
+      "path": "text-draft2-chain0-1.json.txt",
+      "bytes": 9106,
+      "sha256": "220BC4B1818B5E58D868402802CEF00311798B707546A7168B2805BE9FEB94A6"
+    },
+    {
+      "path": "text-draft2-chain0-2-gpu.csv.txt",
+      "bytes": 5956,
+      "sha256": "24DE59AFC0484D0F90A281943D51256B5D66733881846471065D76583244C4F4"
+    },
+    {
+      "path": "text-draft2-chain0-2.json.txt",
+      "bytes": 9106,
+      "sha256": "E191A000C9FB5276332EBE569B43E05460D1B15B7AD89C7C6E33C6B28555D807"
+    },
+    {
+      "path": "text-draft2-chain0-3-gpu.csv.txt",
+      "bytes": 5957,
+      "sha256": "67B907FA8D14F6990649E20A57FAB1C53F7D7F1ABE59322FDC8DCA5CB835F95F"
+    },
+    {
+      "path": "text-draft2-chain0-3.json.txt",
+      "bytes": 9106,
+      "sha256": "76C4DD576A760F4F9F9034D4E821090A0877BA8B39AA08E5938E1DE26E1D3633"
+    },
+    {
+      "path": "text-draft2-chain0-config.json.txt",
+      "bytes": 908,
+      "sha256": "FB2E12A2883687CA8F3A3D5E40583D91A98F733575D1F625494771CD30B6B785"
+    },
+    {
+      "path": "text-draft2-chain0-stderr.log.txt",
+      "bytes": 10841,
+      "sha256": "C9A5CF5A90B863264A2E45D1AD5495CEF1A0CC276D3287DF7301E3AC73B384C9"
+    },
+    {
+      "path": "text-draft2-chain0-stdout.log.txt",
+      "bytes": 0,
+      "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+      "path": "text-draft3-chain0-1-gpu.csv.txt",
+      "bytes": 30925,
+      "sha256": "46E519B601FA9AC85014F90F5AD534D7411316DB9A9BF3E2AC6A9BAF1F937917"
+    },
+    {
+      "path": "text-draft3-chain0-1.json.txt",
+      "bytes": 9321,
+      "sha256": "743AE8761EB30F3129CCC33EFE067A94A1115116C07ABD0BD5C77B897914F944"
+    },
+    {
+      "path": "text-draft3-chain0-2-gpu.csv.txt",
+      "bytes": 31037,
+      "sha256": "E8265AF275DEBFDDB2EB05976D25002549819B9D8C37AC424150C6D9B609232A"
+    },
+    {
+      "path": "text-draft3-chain0-2.json.txt",
+      "bytes": 9325,
+      "sha256": "6A6218B2645A2C1E134BD9A0F0178C72B202F791B7428F4367617FC25FEE5AAA"
+    },
+    {
+      "path": "text-draft3-chain0-3-gpu.csv.txt",
+      "bytes": 30923,
+      "sha256": "944D11BD39D20817C9151F1496EC3C2603ABC6FC9831E1E067660EEFFBDB9FB6"
+    },
+    {
+      "path": "text-draft3-chain0-3.json.txt",
+      "bytes": 9323,
+      "sha256": "5CD9B4DF770CA517CD1E13663B07638127A6F26925DBF217EB43BD195C270427"
+    },
+    {
+      "path": "text-draft3-chain0-config.json.txt",
+      "bytes": 908,
+      "sha256": "4B0010FAEF307B6A6C44BA53BF86837139AD0F307D0973AE61176A7DD60DF85E"
+    },
+    {
+      "path": "text-draft3-chain0-stderr.log.txt",
+      "bytes": 33193,
+      "sha256": "A9E80694958D22D484484E8061A14AE4535ECA38CB183894E9404B1D1D02BF63"
+    },
+    {
+      "path": "text-draft3-chain0-stdout.log.txt",
+      "bytes": 0,
+      "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "02-brackets",
+  "category": "Algorithms",
+  "description": "Return true for balanced (), [] and {} brackets, ignoring all other characters. Empty text is valid.",
+  "signature": "public static bool Solve(string text)",
+  "reference": "var stack = new Stack<char>(); foreach(char c in text) { if (\"([{\".Contains(c)) stack.Push(c); else if (\")]}\".Contains(c)) { if(stack.Count==0 || \"([{\".IndexOf(stack.Pop()) != \")]}\".IndexOf(c)) return false; } } return stack.Count==0;",
+  "checks": [
+    "Solution.Solve(\"a([{}])\")",
+    "!Solution.Solve(\"([)]\")",
+    "!Solution.Solve(\"]\")",
+    "!Solution.Solve(\"((\")",
+    "Solution.Solve(\"\")"
+  ],
+  "starter": null
+}

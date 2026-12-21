@@ -1,0 +1,208 @@
+{
+  "session": "2026-12-17_04-51-06",
+  "kind": "Tuning",
+  "publishedUtc": "2026-12-17T04:00:07.1682149Z",
+  "schema": 1,
+  "files": [
+    {
+      "path": "Analysis.json.txt",
+      "bytes": 9807,
+      "sha256": "EED8730170B7B3AE30FD7C50ACB4124D2265FE33B38BFA0BFF4B4D85B0114447"
+    },
+    {
+      "path": "Analysis.md.txt",
+      "bytes": 488,
+      "sha256": "90658B99D0BC60407AB59209B37B32618D3ECE9E493E1F0AAF64E3E0CB121F97"
+    },
+    {
+      "path": "Ranking.csv.txt",
+      "bytes": 290,
+      "sha256": "BCF5135C1D8A7AF705BB864800F3281BBBB254236D0B75154D419ABB9C87EE9B"
+    },
+    {
+      "path": "Results.csv.txt",
+      "bytes": 2108,
+      "sha256": "B376502D28D8FA610E5FFA0E9CFBC68C8243AC860FF1F113DB3F3019BA1DA146"
+    },
+    {
+      "path": "vision-ctx16384-draft1-chain0-1-gpu.csv.txt",
+      "bytes": 4335,
+      "sha256": "5E6B23A72CC0AAB5347D23CB0984CD2A2B2C46C90B8701105BD7746E96FAD5E0"
+    },
+    {
+      "path": "vision-ctx16384-draft1-chain0-1.json.txt",
+      "bytes": 9254,
+      "sha256": "A393FC70AB13223FBF835285301026B5F1F9E628EF2F855DCBACDFBC13C3CC91"
+    },
+    {
+      "path": "vision-ctx16384-draft1-chain0-2-gpu.csv.txt",
+      "bytes": 4441,
+      "sha256": "5EAD8D6B0F5D4A6AFA281A3FA3162DDE74412CE2CDAAA8C9C720FB4339E0087E"
+    },
+    {
+      "path": "vision-ctx16384-draft1-chain0-2.json.txt",
+      "bytes": 9254,
+      "sha256": "E108E0503DFF53FBB6FAB3C045DA00AB2F7771ECAC37F309447ED3654D936F11"
+    },
+    {
+      "path": "vision-ctx16384-draft1-chain0-3-gpu.csv.txt",
+      "bytes": 4440,
+      "sha256": "DC4A102EFBBDBA7B05766A436B2009792E63E44D255F706862BFDDC8E7B6BE20"
+    },
+    {
+      "path": "vision-ctx16384-draft1-chain0-3.json.txt",
+      "bytes": 9254,
+      "sha256": "EBAC3DB72A7A0CB190BEC01FA0F6EC598FA91BFC37D1FCD396A94A5DB3B7B256"
+    },
+    {
+      "path": "vision-ctx16384-draft1-chain0-config.json.txt",
+      "bytes": 1026,
+      "sha256": "8E66A4B572708504C8E3588FEC34AF43206EBD1F1D128EE10EDDFCC8D9F62BDE"
+    },
+    {
+      "path": "vision-ctx16384-draft1-chain0-stderr.log.txt",
+      "bytes": 10042,
+      "sha256": "88200E2D2091E925F3E1C1BA90D61E1EFB3CE0E22AADCC83D98153072F1CE8BB"
+    },
+    {
+      "path": "vision-ctx16384-draft1-chain0-stdout.log.txt",
+      "bytes": 0,
+      "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+      "path": "vision-ctx24576-draft1-chain0-1-gpu.csv.txt",
+      "bytes": 4330,
+      "sha256": "2F1CAA16E94FA1293A58EB919BC9DC13A6B433A8A5F7CB45938B5505C2872C95"
+    },
+    {
+      "path": "vision-ctx24576-draft1-chain0-1.json.txt",
+      "bytes": 9254,
+      "sha256": "A35B81928A50F3FA85D00F47F4B7A4DB5CDE2E40B7FE51FF616A9B46F0B4CFE4"
+    },
+    {
+      "path": "vision-ctx24576-draft1-chain0-2-gpu.csv.txt",
+      "bytes": 4446,
+      "sha256": "89D15768D2CD2D8EE24B4C5DE087D7076010E04ACAB967303D6E08BC3DE23AB5"
+    },
+    {
+      "path": "vision-ctx24576-draft1-chain0-2.json.txt",
+      "bytes": 9253,
+      "sha256": "D5A556FB5721E292E207C87EDAAB2F877E3FDBF7BA41200B6593C0BB432AF33D"
+    },
+    {
+      "path": "vision-ctx24576-draft1-chain0-3-gpu.csv.txt",
+      "bytes": 4443,
+      "sha256": "0F9EF03C21F8086CF6CC8811935E0A37EC3D0CB68710385A6BDAA3407B77C7C3"
+    },
+    {
+      "path": "vision-ctx24576-draft1-chain0-3.json.txt",
+      "bytes": 9255,
+      "sha256": "778F093A0DE87B5AE42F73A9A579F440426BF67AAE151382E2FFCF77104BD861"
+    },
+    {
+      "path": "vision-ctx24576-draft1-chain0-config.json.txt",
+      "bytes": 1026,
+      "sha256": "79A08924F27E4DF1F4B79A481CDA3D5BD64FC21828729D16D55FE9892111070B"
+    },
+    {
+      "path": "vision-ctx24576-draft1-chain0-stderr.log.txt",
+      "bytes": 10042,
+      "sha256": "D868F39F5B71A8F48554B5C1D4C3A6CAAD4D77A52781A09D1FD98A8DF6F5E696"
+    },
+    {
+      "path": "vision-ctx24576-draft1-chain0-stdout.log.txt",
+      "bytes": 0,
+      "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+      "path": "vision-ctx32768-draft1-chain0-1-gpu.csv.txt",
+      "bytes": 4338,
+      "sha256": "ADCEFBF770635344FAC960536DD01E920D19DB90735C8967FC73FEA94932BA68"
+    },
+    {
+      "path": "vision-ctx32768-draft1-chain0-1.json.txt",
+      "bytes": 9256,
+      "sha256": "FCD21C6ECB421AEE9A6143D9964B0C69ED323E910F74B9D44E115CB79157C6A9"
+    },
+    {
+      "path": "vision-ctx32768-draft1-chain0-2-gpu.csv.txt",
+      "bytes": 4457,
+      "sha256": "836466E09AC802DC3F79A9E8829329CA572AE0CCCFD181BC73285DBB39EDE66A"
+    },
+    {
+      "path": "vision-ctx32768-draft1-chain0-2.json.txt",
+      "bytes": 9240,
+      "sha256": "F987FE61C84B0F54A401663C2735C825CFB210AE794B552D5B6FE4D9A7D4C6D2"
+    },
+    {
+      "path": "vision-ctx32768-draft1-chain0-3-gpu.csv.txt",
+      "bytes": 4450,
+      "sha256": "EECC7C39BEB2E2B7FFA34D3D5B60B3BE537B5D51F412DA2813B8AE236D819407"
+    },
+    {
+      "path": "vision-ctx32768-draft1-chain0-3.json.txt",
+      "bytes": 9253,
+      "sha256": "649DD38FB5E3C80C301FDE37B2E23C0F7EFF36DAF1221AEAEDF28AB90AD6D3E8"
+    },
+    {
+      "path": "vision-ctx32768-draft1-chain0-config.json.txt",
+      "bytes": 1026,
+      "sha256": "A770B4E0228CBA04DA6BB047206D38A18DA15507EA1DFBFD6F4F1236C7B29C15"
+    },
+    {
+      "path": "vision-ctx32768-draft1-chain0-stderr.log.txt",
+      "bytes": 10042,
+      "sha256": "AFD5F71D68214BCCB21A03A8CDAFD6C7AA787931386FB3DABB90FAFFFBC320D4"
+    },
+    {
+      "path": "vision-ctx32768-draft1-chain0-stdout.log.txt",
+      "bytes": 0,
+      "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+      "path": "vision-ctx8192-draft1-chain0-1-gpu.csv.txt",
+      "bytes": 4024,
+      "sha256": "21A609AD536D4B481C8E24594F49149A5118224FF319BFC839355C14CE388C88"
+    },
+    {
+      "path": "vision-ctx8192-draft1-chain0-1.json.txt",
+      "bytes": 9255,
+      "sha256": "A9638F6E7F5FA0AA3DF6B76C652077D2010B5C596A376EE9DDE81B535819DF97"
+    },
+    {
+      "path": "vision-ctx8192-draft1-chain0-2-gpu.csv.txt",
+      "bytes": 4233,
+      "sha256": "3C4BA2EFB984E58665ABB45E2F26AD5E25AFEBCE6959C96F9DAFA234A05AD159"
+    },
+    {
+      "path": "vision-ctx8192-draft1-chain0-2.json.txt",
+      "bytes": 9257,
+      "sha256": "6C199C374922BFF763EF37366E897830EF023DEF49508E0417E94212EA165A70"
+    },
+    {
+      "path": "vision-ctx8192-draft1-chain0-3-gpu.csv.txt",
+      "bytes": 4341,
+      "sha256": "8814CB8FB250E59B90AB76DB83D7278DD42C7B4B0DFC5331D82C3402F894864A"
+    },
+    {
+      "path": "vision-ctx8192-draft1-chain0-3.json.txt",
+      "bytes": 9253,
+      "sha256": "66902E8C2722F93EAC61C0C29D21AC2187428A871DEC1D6ED5224EFDCF1D6433"
+    },
+    {
+      "path": "vision-ctx8192-draft1-chain0-config.json.txt",
+      "bytes": 1024,
+      "sha256": "3ED29077C42AA6D54C505D0A24966CF82BDFBFC555A146AA495DA755D20793D8"
+    },
+    {
+      "path": "vision-ctx8192-draft1-chain0-stderr.log.txt",
+      "bytes": 9721,
+      "sha256": "9AA3C239CE87920BDA71AFCDA678E26F185E38122D862F51E498C9CF5E4F5C3F"
+    },
+    {
+      "path": "vision-ctx8192-draft1-chain0-stdout.log.txt",
+      "bytes": 0,
+      "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    }
+  ]
+}

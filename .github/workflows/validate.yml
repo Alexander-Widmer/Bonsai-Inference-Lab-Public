@@ -1,0 +1,128 @@
+name: Validate infrastructure
+on:
+  # Manual only: experiment publications must never start billed CI.
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  syntax:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: PowerShell syntax
+        shell: pwsh
+        run: ./tests/Test-Syntax.ps1
+      - name: Context plan tests
+        shell: pwsh
+        run: ./tests/Test-ContextPlan.ps1
+      - name: Python syntax
+        run: python -m compileall -q scripts monitoring
+      - name: Experiment analyzer tests
+        run: python tests/Test-AnalyzeExperiment.py
+      - name: Performance research offline tests
+        run: python tests/Test-PerformanceResearch.py
+      - name: V15 efficiency and browser preview offline tests
+        run: python tests/Test-EfficiencyV15.py
+      - name: V16 threshold screening offline tests
+        run: python tests/Test-EfficiencyV16.py
+      - name: V17 target KV screening offline tests
+        run: python tests/Test-EfficiencyV17.py
+      - name: V18 differential CUDA trace tests
+        run: python tests/Test-CudaDifferentialV18.py
+      - name: Offline CUDA trace comparison tests
+        run: python tests/Test-CudaTraceComparison.py
+      - name: Offline CUDA memory audit tests
+        run: python tests/Test-CudaMemoryAudit.py
+      - name: Offline CUDA binary audit tests
+        run: python tests/Test-CudaBinaryAudit.py
+      - name: CUDA hardware-counter plan and parser tests
+        run: python tests/Test-CudaHardwareCounters.py
+      - name: CUDA source build offline tests
+        run: python tests/Test-CudaSourceBuild.py
+      - name: CUDA runtime comparison offline tests
+        run: python tests/Test-CudaRuntimeComparison.py
+      - name: CUDA rows2 experiment offline tests
+        run: python tests/Test-CudaRows2Experiment.py
+      - name: CUDA rows2 paired counter tests
+        run: python tests/Test-CudaKernelComparison.py
+      - name: CUDA gate hybrid offline tests
+        run: python tests/Test-CudaHybridExperiment.py
+      - name: Performance and profiler plans (PowerShell)
+        shell: pwsh
+        run: |
+          $V5 = ./scripts/Benchmark-PerformanceV5.ps1 -PlanOnly | ConvertFrom-Json
+          if ($V5.requests -ne 32 -or $V5.schedule.Count -ne 16) { throw 'Invalid V5 plan' }
+          $V6 = ./scripts/Profile-CudaV6.ps1 -PlanOnly | ConvertFrom-Json
+          if ($V6.tool -ne 'systems' -or $V6.power_limit_w -ne 100) { throw 'Invalid V6 plan' }
+          $V10 = ./scripts/Profile-CudaV10.ps1 -PlanOnly -Targets all -Runs 2 | ConvertFrom-Json
+          if ($V10.schedule.Count -ne 8 -or $V10.launch_count -ne 1 -or $V10.power_limit_w -ne 100 -or $V10.clock_control -ne 'none') { throw 'Invalid V10 plan' }
+          $V11 = ./scripts/Build-CudaV11.ps1 -PlanOnly | ConvertFrom-Json
+          if ($V11.options.CMAKE_CUDA_ARCHITECTURES -ne '86-real' -or $V11.gpu_workload -or $V11.deploy -or $V11.execute_binaries) { throw 'Invalid V11 plan' }
+          $V11Runtime = ./scripts/Benchmark-RuntimeV11.ps1 -PlanOnly | ConvertFrom-Json
+          if ($V11Runtime.requests -ne 12 -or $V11Runtime.schedule.Count -ne 8 -or $V11Runtime.required_backend_shapes -ne 12 -or $V11Runtime.vision_fields -ne 17 -or $V11Runtime.deploy -or $V11Runtime.production_changes) { throw 'Invalid V11 runtime comparison plan' }
+          $V12 = ./scripts/Experiment-CudaV12.ps1 -PlanOnly | ConvertFrom-Json
+          if ($V12.patch.from -ne 4 -or $V12.patch.to -ne 2 -or $V12.build_target -ne 'ggml-cuda' -or $V12.comparison.requests -ne 24 -or $V12.comparison.schedule.Count -ne 16 -or $V12.production_changes -or $V12.deploy) { throw 'Invalid V12 plan' }
+          $V13 = ./scripts/Profile-CudaV13.ps1 -PlanOnly | ConvertFrom-Json
+          if ($V13.schedule.Count -ne 24 -or $V13.launch_count -ne 1 -or $V13.power_limit_w -ne 100 -or $V13.production_changes -or $V13.deploy) { throw 'Invalid V13 plan' }
+          $V16 = ./scripts/Experiment-EfficiencyV16.ps1 -PlanOnly | ConvertFrom-Json
+          if ($V16.requests -ne 24 -or $V16.warmup_requests -ne 28 -or $V16.schedule.Count -ne 6 -or $V16.power_limit_w -ne 100 -or $V16.deploy -or $V16.production_changes) { throw 'Invalid V16 plan' }
+          $V17 = ./scripts/Experiment-EfficiencyV17.ps1 -PlanOnly | ConvertFrom-Json
+          if ($V17.requests -ne 24 -or $V17.warmup_requests -ne 28 -or $V17.schedule.Count -ne 6 -or $V17.power_limit_w -ne 100 -or $V17.deploy -or $V17.production_changes) { throw 'Invalid V17 plan' }
+          foreach ($Variant in 'gate34','gate4') {
+            $V14 = ./scripts/Experiment-CudaV14.ps1 -PlanOnly -Variant $Variant | ConvertFrom-Json
+            if ($V14.variant -ne $Variant -or $V14.patch.expected_templates.Count -ne 6 -or $V14.comparison.requests -ne 24 -or $V14.comparison.schedule.Count -ne 16 -or $V14.power_limit_w -ne 100 -or $V14.production_changes -or $V14.deploy) { throw 'Invalid V14 plan' }
+          }
+      - name: Vision benchmark tests
+        run: python tests/Test-VisionBenchmark.py
+      - name: Vision plan (PowerShell)
+        shell: pwsh
+        run: |
+          $Plan = ./scripts/Benchmark-Vision.ps1 -PlanOnly | ConvertFrom-Json
+          if ($Plan.profiles.Count -ne 2 -or $Plan.reference_fields -ne 17) { throw 'Invalid vision benchmark plan' }
+          if (($Plan.profiles.draft -join ',') -ne '0,1') { throw 'Unexpected draft configuration' }
+      - name: Router vision request plan
+        shell: pwsh
+        run: |
+          $Plan = ./scripts/Test-RouterVision.ps1 -PlanOnly
+          if ($Plan.Model -ne 'Bonsai-2.5-27B-MTP-Vision') { throw 'Unexpected preferred model' }
+          if (($Plan.ContentTypes -join ',') -ne 'text,image_url') { throw 'Expected real multimodal body' }
+          if ($Plan.Temperature -ne 0 -or $Plan.Seed -ne 42 -or $Plan.MaxTokens -ne 4096 -or $Plan.CachePrompt) { throw 'Unexpected sampling' }
+      - name: Model configuration
+        run: python tests/Test-ModelConfiguration.py
+      - name: Coding benchmark plan and unit tests
+        run: python tests/Test-CodingBenchmark.py
+      - name: Coding plan (PowerShell)
+        shell: pwsh
+        run: |
+          $Plan = ./scripts/Benchmark-Coding.ps1 -PlanOnly | ConvertFrom-Json
+          if ($Plan.tasks.Count -ne 20 -or $Plan.checks -ne 90) { throw 'Invalid coding plan' }
+  coding-reference:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - batch: 1
+            tasks: '01-deduplicate,02-brackets,03-intervals,04-top-frequency,05-bank-account'
+          - batch: 2
+            tasks: '06-inventory,07-temperature,08-circular-buffer,09-async-order,10-async-retry'
+          - batch: 3
+            tasks: '11-async-limit,12-bug-average,13-bug-binary-search,14-bug-money,15-refactor-pricing'
+          - batch: 4
+            tasks: '16-refactor-normalize,17-refactor-counts,18-lru,19-csv,20-dependency-sort'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Pull .NET SDK image
+        run: docker pull mcr.microsoft.com/dotnet/sdk:10.0
+      - name: Verify all reference solutions in isolated containers
+        run: python scripts/Benchmark-Coding.py --references --repairs 0 --no-gpu-sampler --tasks '${{ matrix.tasks }}' --output LocalData/Benchmarks/ci-reference
+      - name: Verify rejection controls
+        if: matrix.batch == 1
+        run: python tests/Test-CodingIsolation.py

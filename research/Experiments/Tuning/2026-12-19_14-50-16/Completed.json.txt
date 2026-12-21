@@ -1,0 +1,8 @@
+{
+  "schema": 27,
+  "complete": true,
+  "kind": "gate34-draft-confidence-v27",
+  "rows": 16,
+  "decision": "EQUIVALENCE_FAILED",
+  "deploy": false
+}

@@ -1,0 +1,27 @@
+# Coding suite comparison
+
+Completed profiles: 16/16. Tasks per profile: 1; repetitions: 1.
+
+| Model | Mode | First pass | Final pass | Checks | Output tokens | Mean t/s | Inference s | Evaluation s | Research s | Search OK/calls | Sync | Session |
+|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|---|
+| Bonsai-2.5-27B-Vision | native | 0/1 | 0/1 | 3/4 | 6349 | 35.80 | 182.67 | 7.30 | 0.00 | 0/0 | PUBLISHED | 2026-12-17_13-38-22 |
+| Bonsai-2.5-27B | native | 0/1 | 0/1 | 3/4 | 6349 | 35.20 | 184.78 | 5.47 | 0.00 | 0/0 | PUBLISHED | 2026-12-17_12-58-10 |
+| Bonsai-2.5-27B-MTP | native | 0/1 | 0/1 | 0/4 | 4732 | 53.59 | 93.34 | 4.58 | 0.00 | 0/0 | PUBLISHED | 2026-12-17_13-23-56 |
+| Bonsai-2.5-27B-MTP-Vision | native | 0/1 | 0/1 | 0/4 | 4732 | 53.91 | 94.20 | 4.47 | 0.00 | 0/0 | PUBLISHED | 2026-12-17_14-03-25 |
+| Bonsai-2.5-27B-MTP-Vision | legacy | 0/1 | 0/1 | 0/4 | 12924 | 53.49 | 246.70 | 2.47 | 0.00 | 0/0 | PUBLISHED | 2026-12-17_14-05-08 |
+| Bonsai-2.5-27B-MTP | legacy | 0/1 | 0/1 | 0/4 | 12924 | 53.24 | 247.33 | 2.56 | 0.00 | 0/0 | PUBLISHED | 2026-12-17_13-25-38 |
+| Bonsai-2.5-27B-MTP | agentic | 0/1 | 0/1 | 0/4 | 12924 | 54.23 | 245.98 | 2.47 | 1.95 | 1/1 | PUBLISHED | 2026-12-17_13-34-08 |
+| Bonsai-2.5-27B-MTP | compiler | 0/1 | 0/1 | 0/4 | 12924 | 52.81 | 250.09 | 2.78 | 0.00 | 0/0 | PUBLISHED | 2026-12-17_13-29-51 |
+| Bonsai-2.5-27B-MTP-Vision | compiler | 0/1 | 0/1 | 0/4 | 12924 | 52.71 | 251.31 | 2.67 | 0.00 | 0/0 | PUBLISHED | 2026-12-17_14-09-21 |
+| Bonsai-2.5-27B-MTP-Vision | agentic | 0/1 | 0/1 | 0/4 | 12924 | 52.55 | 254.39 | 2.47 | 1.89 | 1/1 | PUBLISHED | 2026-12-17_14-13-39 |
+| Bonsai-2.5-27B-Vision | legacy | 0/1 | 0/1 | 0/4 | 14541 | 34.89 | 423.25 | 5.38 | 0.00 | 0/0 | PUBLISHED | 2026-12-17_13-41-36 |
+| Bonsai-2.5-27B-Vision | compiler | 0/1 | 0/1 | 0/4 | 14541 | 34.81 | 423.97 | 8.30 | 0.00 | 0/0 | PUBLISHED | 2026-12-17_13-48-49 |
+| Bonsai-2.5-27B-Vision | agentic | 0/1 | 0/1 | 0/4 | 14541 | 34.49 | 428.50 | 8.12 | 0.00 | 0/0 | PUBLISHED | 2026-12-17_13-56-05 |
+| Bonsai-2.5-27B | legacy | 0/1 | 0/1 | 0/4 | 14541 | 33.73 | 436.98 | 5.58 | 0.00 | 0/0 | PUBLISHED | 2026-12-17_13-01-25 |
+| Bonsai-2.5-27B | agentic | 0/1 | 0/1 | 0/4 | 14541 | 33.53 | 439.41 | 8.67 | 0.00 | 0/0 | PUBLISHED | 2026-12-17_13-16-24 |
+| Bonsai-2.5-27B | compiler | 0/1 | 0/1 | 0/4 | 14541 | 33.52 | 439.67 | 8.78 | 0.00 | 0/0 | PUBLISHED | 2026-12-17_13-08-52 |
+
+Sorted by final task passes, final checks, first-pass tasks, output tokens, then measured phase durations.
+Native gets one attempt only. Agentic may finish without any successful web lookup; see search counts.
+All prompts are text, including Vision presets. Speed is the arithmetic mean of reported per-attempt generation rates, not end-to-end throughput.
+Presets may differ in context size/VRAM behavior. This is a deployed-profile comparison, not isolated weight or MTP causality.

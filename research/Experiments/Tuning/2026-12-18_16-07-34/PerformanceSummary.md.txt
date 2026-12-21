@@ -1,0 +1,22 @@
+# V17 — Gate34 target KV-cache screening
+
+| Profile (K/V) | Workload | Mean t/s | Min t/s | GPU tokens/J | Peak VRAM MiB | Headroom MiB | Active clock MHz | Exact vs q8 |
+|---|---|---:|---:|---:|---:|---:|---:|---|
+| q8_0/q8_0 | long | 64.44 | 63.92 | 0.3812 | 7963 | 229 | 968 | True |
+| q4_0/q8_0 | long | 51.42 | 50.97 | 0.3318 | 7795 | 397 | 960 | False |
+| q8_0/q4_0 | long | 54.61 | 54.39 | 0.3463 | 7728 | 464 | 951 | False |
+| q8_0/q8_0 | short | 55.44 | 54.85 | 0.5631 | 7908 | 284 | 894 | True |
+| q4_0/q8_0 | short | 50.48 | 50.08 | 0.5150 | 7710 | 482 | 873 | False |
+| q8_0/q4_0 | short | 52.39 | 52.17 | 0.5347 | 7702 | 490 | 867 | False |
+
+| Variant | Workload | Round 1 t/s delta | Round 2 t/s delta | Peak MiB saved | Speed & energy improved both rounds |
+|---|---|---:|---:|---:|---|
+| q4k | long | -21.25% | -19.13% | 168 | False |
+| q4v | long | -16.10% | -14.38% | 235 | False |
+| q4k | short | -10.06% | -7.79% | 198 | False |
+| q4v | short | -6.51% | -4.46% | 206 | False |
+
+All profiles retain 16k context, draft2, p-min 0.25 and q4_0 draft KV.
+Peak VRAM is GPU-wide sampled allocation, not evidence of paging or cache-only memory savings.
+Active clocks are request-wide samples, not decode-only or causal evidence.
+Warmup excluded; no quality equivalence inferred from speed or hashes. No deployment.

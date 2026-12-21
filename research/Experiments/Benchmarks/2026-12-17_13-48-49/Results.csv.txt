@@ -1,0 +1,3 @@
+Model,Profile,Task,Category,Run,Attempt,Status,Compiled,PassedChecks,TotalChecks,GenerationTokensPerSecond,PromptTokens,CompletionTokens,DurationSeconds,DraftTokens,AcceptedDraftTokens,FinishReason,ExecutionSeconds,GpuSamples,RepairMode,ThinkingMode,ReasoningChars,FinalCodeChars,ReasoningTokens,CompilerCodes,ResearchStatus,ResearchCalls,ResearchSeconds,ResearchQuery,ResearchSha256,ResearchSources
+Bonsai-2.5-27B-Vision,Bonsai-2.5-27B-Vision,18-lru,Component,1,0,TEST_FAIL,True,3,4,35.717397603403136,213,6349,179.203,,,stop,8.296,178,compiler,default,23091,3657,,,NOT_REQUESTED,0,0,,,
+Bonsai-2.5-27B-Vision,Bonsai-2.5-27B-Vision,18-lru,Component,1,1,TOKEN_LIMIT,False,0,4,33.89909576365844,1128,8192,244.766,,,length,,242,compiler,default,34759,0,,,NOT_REQUESTED,0,0,,,

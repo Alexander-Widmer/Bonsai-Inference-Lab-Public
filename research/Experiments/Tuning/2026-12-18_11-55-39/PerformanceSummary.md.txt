@@ -1,0 +1,35 @@
+# V13 — V12 row-tile counter comparison
+
+One matching native-text launch per fresh server; replay timings are not throughput. 
+Geometry is inferred from the pinned launcher and dynamic shared memory, not actual arguments. 
+Compatible geometry does not prove identical tensor or phase. No vision-specific causality or deployment.
+
+| Target | Repeat | Runtime | Grid X | Dynamic shared B | Local reads | Local writes | Kernel duration |
+|---|---:|---|---:|---:|---:|---:|---:|
+| control3 | 1 | reference | 640 | 4704 | 0.0 | 0.0 | 29696.0 ns |
+| control3 | 1 | rows2 | 320 | 9408 | 0.0 | 0.0 | 27904.0 ns |
+| gate4 | 1 | rows2 | 2902 | 7872 | 0.0 | 0.0 | 127744.0 ns |
+| gate4 | 1 | reference | 1451 | 15744 | 4200645.0 | 3482400.0 | 584992.0 ns |
+| control4 | 1 | reference | 640 | 6272 | 0.0 | 0.0 | 32928.0 ns |
+| control4 | 1 | rows2 | 320 | 12544 | 0.0 | 0.0 | 30752.0 ns |
+| gate3 | 1 | rows2 | 2902 | 5904 | 0.0 | 0.0 | 107200.0 ns |
+| gate3 | 1 | reference | 1451 | 11808 | 544125.0 | 391770.0 | 124576.0 ns |
+| control4 | 2 | rows2 | 320 | 12544 | 0.0 | 0.0 | 29536.0 ns |
+| control4 | 2 | reference | 640 | 6272 | 0.0 | 0.0 | 32128.0 ns |
+| control3 | 2 | reference | 640 | 4704 | 0.0 | 0.0 | 27776.0 ns |
+| control3 | 2 | rows2 | 320 | 9408 | 0.0 | 0.0 | 27040.0 ns |
+| gate3 | 2 | rows2 | 2902 | 5904 | 0.0 | 0.0 | 106912.0 ns |
+| gate3 | 2 | reference | 1451 | 11808 | 544125.0 | 391770.0 | 124768.0 ns |
+| gate4 | 2 | reference | 1451 | 15744 | 4200645.0 | 3482400.0 | 582208.0 ns |
+| gate4 | 2 | rows2 | 2902 | 7872 | 0.0 | 0.0 | 128608.0 ns |
+| gate4 | 3 | reference | 1451 | 15744 | 4200645.0 | 3482400.0 | 596736.0 ns |
+| gate4 | 3 | rows2 | 2902 | 7872 | 0.0 | 0.0 | 128672.0 ns |
+| control4 | 3 | rows2 | 320 | 12544 | 0.0 | 0.0 | 29152.0 ns |
+| control4 | 3 | reference | 640 | 6272 | 0.0 | 0.0 | 32640.0 ns |
+| control3 | 3 | reference | 640 | 4704 | 0.0 | 0.0 | 28032.0 ns |
+| control3 | 3 | rows2 | 320 | 9408 | 0.0 | 0.0 | 27968.0 ns |
+| gate3 | 3 | rows2 | 2902 | 5904 | 0.0 | 0.0 | 107392.0 ns |
+| gate3 | 3 | reference | 1451 | 11808 | 544125.0 | 391770.0 | 130080.0 ns |
+
+Geometry-compatible pairs: 12/12.
+Read the JSON for possible work bounds, raw counters and conditional descriptive deltas.

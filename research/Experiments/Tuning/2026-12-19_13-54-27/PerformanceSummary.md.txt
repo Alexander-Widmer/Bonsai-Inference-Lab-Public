@@ -1,0 +1,15 @@
+# V24 — Gate34 projector offloading
+
+| Projector | Workload | Mean t/s | Median | Min | Slow (<40) | Tokens/J | Headroom MiB | Exact | WDDM requests |
+|---|---|---:|---:|---:|---:|---:|---:|---|---:|
+| gpu-projector | short | 60.35 | 59.35 | 59.13 | 0/4 | 0.6217 | 233 | True | 3/4 |
+| gpu-projector | long | 69.70 | 68.83 | 68.56 | 0/4 | 0.4145 | 254 | True | 3/4 |
+| gpu-projector | vision | 69.37 | 68.74 | 68.27 | 0/4 | 0.4527 | 235 | True | 3/4 |
+| cpu-projector | short | 59.63 | 59.28 | 58.87 | 0/4 | 0.6130 | 361 | True | 4/4 |
+| cpu-projector | long | 69.29 | 69.41 | 68.29 | 0/4 | 0.4144 | 327 | True | 4/4 |
+| cpu-projector | vision | 68.99 | 69.18 | 67.77 | 0/4 | 0.4001 | 321 | False | 4/4 |
+
+**EQUIVALENCE_FAILED**; slow runs 0/12 vs 0/12.
+No slow-run exclusions. WDDM process memory is optional and not proof of migration or paging.
+Both profiles retain 16K context. Equivalence is against observed V23 signatures; V22 evidence remains a prerequisite.
+Same Gate34 DLL, MTP and KV formats; no hardware or production changes.

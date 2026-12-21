@@ -1,0 +1,24 @@
+relative_seconds,timestamp,power.draw,power.limit,memory.used,memory.total,utilization.gpu,utilization.memory,temperature.gpu,clocks.gr,clocks.mem,clocks_event_reasons.sw_power_cap,clocks_event_reasons.sw_thermal_slowdown,clocks_event_reasons.hw_thermal_slowdown,clocks_event_reasons.hw_power_brake_slowdown
+-0.656,2026/12/20 02:09:34.397,101.64,174.00,7957,8192,1,1,56.22,1770,6801,Not Active,Not Active,Not Active,Not Active
+-0.14,2026/12/20 02:09:34.913,50.97,174.00,7957,8192,0,1,55.47,1770,6801,Not Active,Not Active,Not Active,Not Active
+0.375,2026/12/20 02:09:35.429,53.92,174.00,7957,8192,57,16,55.00,1770,6801,Not Active,Not Active,Not Active,Not Active
+0.907,2026/12/20 02:09:35.959,99.83,174.00,7984,8192,100,41,59.28,1770,6801,Not Active,Not Active,Not Active,Not Active
+1.407,2026/12/20 02:09:36.460,113.09,174.00,7988,8192,100,4,56.56,1770,6801,Not Active,Not Active,Not Active,Not Active
+1.922,2026/12/20 02:09:36.975,82.40,174.00,7988,8192,100,3,56.00,1770,6801,Not Active,Not Active,Not Active,Not Active
+2.438,2026/12/20 02:09:37.490,69.76,174.00,7988,8192,100,2,55.75,1770,6801,Not Active,Not Active,Not Active,Not Active
+2.938,2026/12/20 02:09:37.993,68.60,174.00,7988,8192,100,2,55.41,1770,6801,Not Active,Not Active,Not Active,Not Active
+3.454,2026/12/20 02:09:38.506,100.52,174.00,7988,8192,100,47,58.84,1770,6801,Not Active,Not Active,Not Active,Not Active
+3.969,2026/12/20 02:09:39.022,161.87,174.00,7988,8192,100,46,60.06,1770,6801,Not Active,Not Active,Not Active,Not Active
+4.469,2026/12/20 02:09:39.523,157.05,174.00,7988,8192,94,84,59.94,1770,6801,Not Active,Not Active,Not Active,Not Active
+4.985,2026/12/20 02:09:40.037,159.65,174.00,7988,8192,96,87,60.50,1770,6801,Not Active,Not Active,Not Active,Not Active
+5.485,2026/12/20 02:09:40.538,168.66,174.00,7988,8192,96,87,60.66,1770,6801,Not Active,Not Active,Not Active,Not Active
+6.0,2026/12/20 02:09:41.054,169.35,174.00,7988,8192,95,83,60.94,1770,6801,Not Active,Not Active,Not Active,Not Active
+6.516,2026/12/20 02:09:41.568,169.41,174.00,7988,8192,96,87,61.16,1770,6801,Not Active,Not Active,Not Active,Not Active
+7.032,2026/12/20 02:09:42.084,169.63,174.00,7988,8192,96,87,61.22,1770,6801,Not Active,Not Active,Not Active,Not Active
+7.532,2026/12/20 02:09:42.584,168.58,174.00,7988,8192,92,79,61.31,1770,6801,Not Active,Not Active,Not Active,Not Active
+8.032,2026/12/20 02:09:43.086,167.34,174.00,7988,8192,96,87,61.44,1770,6801,Not Active,Not Active,Not Active,Not Active
+8.563,2026/12/20 02:09:43.615,166.47,174.00,7988,8192,91,80,61.34,1770,6801,Not Active,Not Active,Not Active,Not Active
+9.063,2026/12/20 02:09:44.116,168.42,174.00,7988,8192,94,84,61.88,1770,6801,Not Active,Not Active,Not Active,Not Active
+9.579,2026/12/20 02:09:44.631,169.07,174.00,7988,8192,95,85,61.94,1770,6801,Not Active,Not Active,Not Active,Not Active
+10.094,2026/12/20 02:09:45.147,169.88,174.00,7988,8192,95,84,62.06,1770,6801,Not Active,Not Active,Not Active,Not Active
+10.594,2026/12/20 02:09:45.648,127.23,174.00,7988,8192,0,1,57.72,1770,6801,Not Active,Not Active,Not Active,Not Active

@@ -1,0 +1,14 @@
+{
+  "id": "03-intervals",
+  "category": "Algorithms",
+  "description": "Merge inclusive overlapping or adjacent intervals (start <= end). Sort by start. Return a new array. Endpoints are int; avoid overflow when checking adjacency.",
+  "signature": "public static (int Start, int End)[] Solve((int Start,int End)[] intervals)",
+  "reference": "var result=new List<(int Start,int End)>(); foreach(var interval in intervals.OrderBy(x=>x.Start)){ if(result.Count==0 || (long)interval.Start>(long)result[^1].End+1) result.Add(interval); else result[^1]=(result[^1].Start,Math.Max(result[^1].End,interval.End)); } return result.ToArray();",
+  "checks": [
+    "Seq(Solution.Solve(new[]{(5,7),(1,3),(4,4)}),new[]{(1,7)})",
+    "Seq(Solution.Solve(new[]{(1,10),(2,3),(20,21)}),new[]{(1,10),(20,21)})",
+    "Seq(Solution.Solve(new[]{(int.MaxValue,int.MaxValue),(0,0)}),new[]{(0,0),(int.MaxValue,int.MaxValue)})",
+    "Solution.Solve(Array.Empty<(int,int)>()).Length==0"
+  ],
+  "starter": null
+}

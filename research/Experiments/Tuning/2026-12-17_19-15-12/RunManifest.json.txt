@@ -1,0 +1,94 @@
+{
+  "schema": 5,
+  "mode": "text",
+  "runs": 1,
+  "tokens": 512,
+  "order_seed": 42,
+  "sampling_seed": 42,
+  "power_limit_w": 100,
+  "profiles": [
+    "draft2-p025"
+  ],
+  "warmup_tokens_per_server": 128,
+  "workloads": [
+    "short",
+    "long"
+  ],
+  "prompt_sha256": {
+    "short": "3f75598b43c115e7ff7b12f29cd044854747dce4e8894bf1a04e4d37e43b5fc5",
+    "long": "bf27debad95b9bf29f951b9768d161a900a78e87ea56f5cbbf44207d72107850"
+  },
+  "schedule": [
+    {
+      "profile": "baseline-before",
+      "run": 1,
+      "sequence": 1,
+      "workloads": [
+        "long",
+        "short"
+      ],
+      "flags": {
+        "--n-gpu-layers": "99",
+        "--parallel": "1",
+        "--flash-attn": "on",
+        "--cache-type-k": "q8_0",
+        "--cache-type-v": "q8_0",
+        "--spec-type": "draft-mtp",
+        "--spec-draft-type-k": "q4_0",
+        "--spec-draft-type-v": "q4_0",
+        "--ctx-size": "16384",
+        "--spec-draft-n-max": "1",
+        "--spec-draft-window": "2048",
+        "--spec-draft-p-min": "0.00"
+      }
+    },
+    {
+      "profile": "draft2-p025",
+      "run": 1,
+      "sequence": 2,
+      "workloads": [
+        "long",
+        "short"
+      ],
+      "flags": {
+        "--n-gpu-layers": "99",
+        "--parallel": "1",
+        "--flash-attn": "on",
+        "--cache-type-k": "q8_0",
+        "--cache-type-v": "q8_0",
+        "--spec-type": "draft-mtp",
+        "--spec-draft-type-k": "q4_0",
+        "--spec-draft-type-v": "q4_0",
+        "--ctx-size": "16384",
+        "--spec-draft-n-max": "2",
+        "--spec-draft-window": "2048",
+        "--spec-draft-p-min": "0.25"
+      }
+    },
+    {
+      "profile": "baseline-after",
+      "run": 1,
+      "sequence": 3,
+      "workloads": [
+        "short",
+        "long"
+      ],
+      "flags": {
+        "--n-gpu-layers": "99",
+        "--parallel": "1",
+        "--flash-attn": "on",
+        "--cache-type-k": "q8_0",
+        "--cache-type-v": "q8_0",
+        "--spec-type": "draft-mtp",
+        "--spec-draft-type-k": "q4_0",
+        "--spec-draft-type-v": "q4_0",
+        "--ctx-size": "16384",
+        "--spec-draft-n-max": "1",
+        "--spec-draft-window": "2048",
+        "--spec-draft-p-min": "0.00"
+      }
+    }
+  ],
+  "requests": 6,
+  "removed_environment_keys": []
+}

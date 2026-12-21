@@ -1,0 +1,9 @@
+{
+  "schema": 14,
+  "complete": true,
+  "kind": "cuda-hybrid-comparison-v14",
+  "rows": 24,
+  "equivalence_pass": true,
+  "decision": "NO_CLEAR_IMPROVEMENT",
+  "deploy": false
+}

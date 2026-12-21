@@ -1,0 +1,9 @@
+{
+  "schema": 31,
+  "complete": true,
+  "kind": "cuda-control3packed-comparison-v31",
+  "rows": 24,
+  "equivalence_pass": true,
+  "decision": "NO_CLEAR_IMPROVEMENT",
+  "deploy": false
+}

@@ -1,0 +1,16 @@
+relative_seconds,timestamp,power.draw,power.limit,memory.used,memory.total,utilization.gpu,utilization.memory,temperature.gpu,clocks.gr,clocks.mem,clocks_event_reasons.sw_power_cap,clocks_event_reasons.sw_thermal_slowdown,clocks_event_reasons.hw_thermal_slowdown,clocks_event_reasons.hw_power_brake_slowdown
+-0.641,2026/12/20 02:04:10.961,89.59,150.00,7900,8192,0,1,59.53,1785,6801,Not Active,Not Active,Not Active,Not Active
+-0.141,2026/12/20 02:04:11.476,54.27,150.00,7900,8192,0,1,59.06,1785,6801,Not Active,Not Active,Not Active,Not Active
+0.375,2026/12/20 02:04:11.991,58.99,150.00,7900,8192,73,25,60.12,1740,6801,Not Active,Not Active,Not Active,Not Active
+0.891,2026/12/20 02:04:12.506,99.70,150.00,7920,8192,95,84,62.34,1680,6801,Active,Not Active,Not Active,Not Active
+1.406,2026/12/20 02:04:13.022,143.74,150.00,7920,8192,95,84,62.53,1680,6801,Active,Not Active,Not Active,Not Active
+1.922,2026/12/20 02:04:13.537,150.06,150.00,7920,8192,96,85,62.97,1665,6801,Active,Not Active,Not Active,Not Active
+2.422,2026/12/20 02:04:14.039,148.84,150.00,7920,8192,96,84,62.84,1665,6801,Active,Not Active,Not Active,Not Active
+2.937,2026/12/20 02:04:14.553,149.98,150.00,7920,8192,95,84,63.19,1680,6801,Active,Not Active,Not Active,Not Active
+3.453,2026/12/20 02:04:15.069,149.32,150.00,7920,8192,95,83,63.00,1695,6801,Active,Not Active,Not Active,Not Active
+3.953,2026/12/20 02:04:15.570,149.80,150.00,7920,8192,95,84,63.22,1680,6801,Active,Not Active,Not Active,Not Active
+4.469,2026/12/20 02:04:16.085,149.22,150.00,7920,8192,94,83,63.31,1665,6801,Active,Not Active,Not Active,Not Active
+4.984,2026/12/20 02:04:16.600,149.71,150.00,7920,8192,96,84,63.47,1650,6801,Active,Not Active,Not Active,Not Active
+5.5,2026/12/20 02:04:17.115,149.36,150.00,7920,8192,96,84,63.31,1650,6801,Active,Not Active,Not Active,Not Active
+6.0,2026/12/20 02:04:17.616,149.89,150.00,7920,8192,97,85,63.62,1650,6801,Active,Not Active,Not Active,Not Active
+6.516,2026/12/20 02:04:18.132,145.75,150.00,7920,8192,54,46,61.59,1770,6801,Active,Not Active,Not Active,Not Active

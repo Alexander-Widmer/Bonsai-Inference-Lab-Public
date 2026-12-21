@@ -1,0 +1,14 @@
+{
+  "id": "18-lru",
+  "category": "Component",
+  "description": "Implement public sealed class Solution with constructor(int capacity), void Put(int key,int value), bool TryGet(int key,out int value), int Count. Least recently used eviction, reads and updates refresh recency, capacity positive. Thread safe, O(1) operations.",
+  "signature": "public sealed class Solution",
+  "reference": "public sealed class Solution {private readonly object _sync=new();private readonly int _capacity;private readonly Dictionary<int,LinkedListNode<(int Key,int Value)>> _nodes=new();private readonly LinkedList<(int Key,int Value)> _order=new();public Solution(int capacity){if(capacity<=0)throw new ArgumentOutOfRangeException(nameof(capacity));_capacity=capacity;} public int Count{get{lock(_sync)return _nodes.Count;}} public void Put(int key,int value){lock(_sync){if(_nodes.Remove(key,out var old))_order.Remove(old);else if(_nodes.Count==_capacity){_nodes.Remove(_order.Last!.Value.Key);_order.RemoveLast();}_nodes[key]=_order.AddFirst((key,value));}}public bool TryGet(int key,out int value){lock(_sync){if(!_nodes.TryGetValue(key,out var node)){value=default;return false;}_order.Remove(node);_order.AddFirst(node);value=node.Value.Value;return true;}}}",
+  "checks": [
+    "Throws<ArgumentOutOfRangeException>(()=>new Solution(0))",
+    "Check(()=>{var x=new Solution(2);x.Put(1,10);x.Put(2,20);x.TryGet(1,out _);x.Put(3,30);return !x.TryGet(2,out _)&&x.TryGet(1,out int v)&&v==10&&x.Count==2;})",
+    "Check(()=>{var x=new Solution(2);x.Put(1,10);x.Put(2,20);x.Put(1,11);x.Put(3,30);return x.TryGet(1,out int v)&&v==11&&!x.TryGet(2,out _);})",
+    "Check(()=>{var x=new Solution(16);Parallel.For(0,1000,i=>{x.Put(i,i);x.TryGet(i,out _);});return x.Count==16;})"
+  ],
+  "starter": null
+}

@@ -1,0 +1,6 @@
+{
+  "schema": 21,
+  "complete": true,
+  "kind": "gate34-rows2-differential-trace-v21",
+  "deploy": false
+}

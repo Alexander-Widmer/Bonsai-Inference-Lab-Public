@@ -1,0 +1,13 @@
+{
+  "id": "17-refactor-counts",
+  "category": "Refactoring",
+  "description": "Refactor using clear named variables and one pass: return counts of positives, negatives, zeros without mutating input.",
+  "signature": "public static (int Positive,int Negative,int Zero) Solve(int[] values)",
+  "reference": "int positive=0,negative=0,zero=0;foreach(int value in values){if(value>0)positive++;else if(value<0)negative++;else zero++;}return(positive,negative,zero);",
+  "checks": [
+    "Solution.Solve(new[]{1,-2,0,3,0})==(2,1,2)",
+    "Solution.Solve(Array.Empty<int>())==(0,0,0)",
+    "Solution.Solve(new[]{int.MinValue,int.MaxValue})==(1,1,0)"
+  ],
+  "starter": "return(values.Count(x=>x>0),values.Count(x=>x<0),values.Count(x=>x==0));"
+}

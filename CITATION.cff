@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you reference this software or its experimental results, please cite the repository and identify the relevant commit or experiment."
+title: "Bonsai Inference Lab"
+type: software
+authors:
+  - family-names: Widmer
+    given-names: Alexander
+repository-code: "https://github.com/Alexander-Widmer/Bonsai-Inference-Lab"
+license: MIT

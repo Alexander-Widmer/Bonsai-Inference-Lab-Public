@@ -1,0 +1,16 @@
+relative_seconds,timestamp,power.draw,power.limit,memory.used,memory.total,utilization.gpu,utilization.memory,temperature.gpu,clocks.gr,clocks.mem,clocks_event_reasons.sw_power_cap,clocks_event_reasons.sw_thermal_slowdown,clocks_event_reasons.hw_thermal_slowdown,clocks_event_reasons.hw_power_brake_slowdown
+-0.657,2026/12/20 02:09:16.664,100.74,174.00,7943,8192,1,1,51.97,1785,6801,Not Active,Not Active,Not Active,Not Active
+-0.141,2026/12/20 02:09:17.194,48.83,174.00,7943,8192,0,1,51.25,1785,6801,Not Active,Not Active,Not Active,Not Active
+0.375,2026/12/20 02:09:17.710,48.49,174.00,7943,8192,3,1,51.47,1785,6801,Not Active,Not Active,Not Active,Not Active
+0.89,2026/12/20 02:09:18.225,87.06,174.00,7963,8192,90,83,55.19,1785,6801,Not Active,Not Active,Not Active,Not Active
+1.39,2026/12/20 02:09:18.725,139.41,174.00,7963,8192,96,86,56.19,1785,6801,Not Active,Not Active,Not Active,Not Active
+1.906,2026/12/20 02:09:19.240,162.28,174.00,7963,8192,96,88,56.56,1785,6801,Not Active,Not Active,Not Active,Not Active
+2.406,2026/12/20 02:09:19.741,164.68,174.00,7963,8192,95,86,57.03,1785,6801,Not Active,Not Active,Not Active,Not Active
+2.922,2026/12/20 02:09:20.256,167.73,174.00,7963,8192,96,86,57.53,1785,6801,Not Active,Not Active,Not Active,Not Active
+3.437,2026/12/20 02:09:20.771,166.51,174.00,7963,8192,95,87,57.44,1785,6801,Not Active,Not Active,Not Active,Not Active
+3.937,2026/12/20 02:09:21.272,165.98,174.00,7963,8192,96,86,57.97,1770,6801,Not Active,Not Active,Not Active,Not Active
+4.453,2026/12/20 02:09:21.788,166.63,174.00,7963,8192,96,87,58.09,1770,6801,Not Active,Not Active,Not Active,Not Active
+4.968,2026/12/20 02:09:22.295,166.93,174.00,7963,8192,96,86,58.22,1770,6801,Not Active,Not Active,Not Active,Not Active
+5.468,2026/12/20 02:09:22.803,167.18,174.00,7963,8192,96,88,58.47,1770,6801,Not Active,Not Active,Not Active,Not Active
+5.984,2026/12/20 02:09:23.304,166.69,174.00,7963,8192,96,87,58.59,1770,6801,Not Active,Not Active,Not Active,Not Active
+6.5,2026/12/20 02:09:23.834,118.79,174.00,7963,8192,0,1,54.22,1770,6801,Not Active,Not Active,Not Active,Not Active

@@ -1,0 +1,17 @@
+# V12 — PTQ1_0_PT_ROWS_34: 4 → 2
+
+Build/static audit only. No GPU execution. Candidate runtime differs from V11 only in ggml-cuda.dll.
+
+Elapsed: 1388.7 s; CUDA command count: 186.
+
+| Columns | Fusion | Gate | REG: V11 → rows2 | STACK: V11 → rows2 |
+|---:|---|---|---:|---:|
+| 3 | False | False | 166 → 164 | 0 → 0 |
+| 3 | True | False | 168 → 162 | 0 → 0 |
+| 3 | True | True | 168 → 163 | 72 → 0 |
+| 4 | False | False | 164 → 161 | 0 → 0 |
+| 4 | True | False | 168 → 167 | 0 → 0 |
+| 4 | True | True | 168 → 168 | 608 → 0 |
+
+Static resources do not prove spill traffic or a runtime speedup.
+No deployment; numeric and performance validation is a separate gate.

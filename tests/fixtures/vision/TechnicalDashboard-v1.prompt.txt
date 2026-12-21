@@ -1,0 +1,20 @@
+Analysiere ausschliesslich den beigefügten Screenshot. Antworte mit genau einem JSON-Objekt, ohne Markdown und ohne zusätzliche Erläuterungen. Verwende null für nicht erkennbare Werte. Zahlen sind JSON-Zahlen ohne Einheit; kopiere Kennungen, Status, Dateinamen und Quellcode exakt aus dem Bild. Korrigiere bei corrected_line ausschliesslich den sichtbaren Syntaxfehler.
+
+Felder:
+build_id: vollständige Build-ID oben rechts
+build_status: sichtbarer Build-Status
+tests_passed: Anzahl bestandener Unit-Tests
+tests_total: Gesamtanzahl Unit-Tests
+power_limit_w: GPU-Powerlimit in Watt
+fastest_run: vollständige Bezeichnung des schnellsten Runs
+fastest_tps: dessen Decode-Rate in t/s
+highest_vram_run: vollständige Bezeichnung des Runs mit höchstem Peak VRAM
+highest_vram_mib: dessen Peak VRAM in MiB
+failed_run: vollständige Bezeichnung des Runs mit FAIL-Status
+failed_marker_color: Farbe des runden Statusmarkers auf Englisch (red, green, blue oder yellow)
+error_code: Compiler-Fehlercode
+error_file: betroffener Dateiname
+error_line: betroffene Zeilennummer
+corrected_line: korrigierte C#-Anweisung ohne führende Einrückung
+speed_difference_tps: Decode-Rate Run B minus Decode-Rate Run C in t/s
+compiler_panel_position: Position des Compiler-Panels relativ zum Quellcode-Panel (left, right, above oder below)

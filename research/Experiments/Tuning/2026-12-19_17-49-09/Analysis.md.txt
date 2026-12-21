@@ -1,0 +1,18 @@
+# V31 — reference vs gate34control3packed
+
+Candidate: 2026-12-19_17-27-12; reference: 2026-12-18_12-21-36.
+Backend gates: reference 18/18, gate34control3packed 18/18.
+Draft=2, p-min=0.25, 100 W.
+
+| Workload | Valid pairs | Reference t/s | gate34control3packed t/s | Paired mean delta | Energy delta | Exact outputs |
+|---|---:|---:|---:|---:|---:|---:|
+| short | 4/4 | 57.13 | 56.72 | -0.70% | -0.84% | 4 |
+| long | 4/4 | 69.27 | 68.44 | -1.17% | -0.99% | 4 |
+| vision | 4/4 | 68.50 | 68.02 | -0.69% | -1.55% | 4 |
+
+Equivalence: True; screening decision: **NO_CLEAR_IMPROVEMENT**.
+All non-CUDA runtime binaries are byte-identical; loaded CUDA dependencies matched V11.
+Energy covers request wall time (including prompt evaluation); no imputation.
+Graph checks and end-to-end hashes are not a full model quality or kernel-dispatch proof.
+Four pairs, ≥3% long mean improvement, all long pairs positive, no >3% mean decode/energy regression, and exact equivalence are screening criteria only.
+No automatic deployment, firmware or hardware changes.

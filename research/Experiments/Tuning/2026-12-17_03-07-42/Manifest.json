@@ -1,0 +1,118 @@
+{
+  "schema": 1,
+  "publishedUtc": "2026-12-17T03:05:29.4526309Z",
+  "files": [
+    {
+      "path": "Analysis.json.txt",
+      "bytes": 6502,
+      "sha256": "A179FA902B3014EFD03F4ED75DFAE04F2EE47E5A5DC61E97789EF1CF56765A33"
+    },
+    {
+      "path": "Analysis.md.txt",
+      "bytes": 402,
+      "sha256": "15016B856C6826AF0B09C3E2E745C311C7BC4A7E8602F1A92E4932CBB0CC5068"
+    },
+    {
+      "path": "Ranking.csv.txt",
+      "bytes": 195,
+      "sha256": "DB652C03DC1D7FA7BC6B0905A571893997287F0B4FB7CD24BF920B1CEA3CBCB0"
+    },
+    {
+      "path": "Results.csv.txt",
+      "bytes": 1443,
+      "sha256": "75E40D8AA8174DBD9A3257CCA3B361DD93420D7C20CFD8A42F7494D5CDA70BFF"
+    },
+    {
+      "path": "text-draft1-chain0-1.json.txt",
+      "bytes": 9254,
+      "sha256": "7707661BC7E2261DF6D84B0AC9E65D80385DB405F3F16A56B672E0BB6FCC5F06"
+    },
+    {
+      "path": "text-draft1-chain0-2.json.txt",
+      "bytes": 9255,
+      "sha256": "1405CFF9217C1E6ACD48AE518FE1239462E95FB4160EF2E6CF02528B8AB5044A"
+    },
+    {
+      "path": "text-draft1-chain0-3.json.txt",
+      "bytes": 9255,
+      "sha256": "0E5C6EC054CE5E0BF52F22B0BDB8AF8848BCE64E57154B175E1B086C101080CE"
+    },
+    {
+      "path": "text-draft1-chain0-config.json.txt",
+      "bytes": 909,
+      "sha256": "B20817CF8CEDA55E828E4DBD6666490F01D5177724457ED7C0E6C05AB7CE9F18"
+    },
+    {
+      "path": "text-draft1-chain0-stderr.log.txt",
+      "bytes": 9270,
+      "sha256": "7FF283F3DA4509D95B93F6DEF99BBD59252DA0AB2F17421AFDFE0E0AAD63681F"
+    },
+    {
+      "path": "text-draft1-chain0-stdout.log.txt",
+      "bytes": 0,
+      "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+      "path": "text-draft2-chain0-1.json.txt",
+      "bytes": 9103,
+      "sha256": "A0B3EBFFCDBCA0A561B99E93AE7397264C2A567FFE48B246B15E5EC423BD4DB9"
+    },
+    {
+      "path": "text-draft2-chain0-2.json.txt",
+      "bytes": 9107,
+      "sha256": "D785FCEBCCE874FD96D913A1561B4AEE085FB1CCF67A5F025E508038D876FF35"
+    },
+    {
+      "path": "text-draft2-chain0-3.json.txt",
+      "bytes": 9106,
+      "sha256": "DD8EB4C2F1A3F3D9153FA0198912ED59B704D051BD2E8A4D3A35BB55A7BD7DC7"
+    },
+    {
+      "path": "text-draft2-chain0-config.json.txt",
+      "bytes": 909,
+      "sha256": "00D1291560E7ACEBD78327E9B288CF7EBAF51F63B4D3EFE911C14888390A3B57"
+    },
+    {
+      "path": "text-draft2-chain0-stderr.log.txt",
+      "bytes": 12855,
+      "sha256": "CBA2E9E78ED425EF6F3A081F548E918288A4A7AF0CB89DB31003252C33AF912F"
+    },
+    {
+      "path": "text-draft2-chain0-stdout.log.txt",
+      "bytes": 0,
+      "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+      "path": "text-draft3-chain0-1.json.txt",
+      "bytes": 9320,
+      "sha256": "C774689493E640608AC49593A67CE53501076198EC5475746460C7816C071385"
+    },
+    {
+      "path": "text-draft3-chain0-2.json.txt",
+      "bytes": 9324,
+      "sha256": "30A8824E1A6F4C179C1732664017C0E8EDA55BF4583CBF201A1135B32215C36D"
+    },
+    {
+      "path": "text-draft3-chain0-3.json.txt",
+      "bytes": 9322,
+      "sha256": "4E0418FF8C0DC61E73C213956752A4D323658C256BF0809870505CF69983FC06"
+    },
+    {
+      "path": "text-draft3-chain0-config.json.txt",
+      "bytes": 909,
+      "sha256": "649529FABE25095B843DA710135A1C41C6F5301413F61337CD70F7C54ED23328"
+    },
+    {
+      "path": "text-draft3-chain0-stderr.log.txt",
+      "bytes": 42508,
+      "sha256": "1A31A429200A50A68DD692E7FB576A13E7326AC7A2D68B25BE7A0EAB58F15D1C"
+    },
+    {
+      "path": "text-draft3-chain0-stdout.log.txt",
+      "bytes": 0,
+      "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    }
+  ],
+  "kind": "Tuning",
+  "session": "2026-12-17_03-07-42"
+}

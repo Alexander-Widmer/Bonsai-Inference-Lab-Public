@@ -1,0 +1,37 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\n  \"build_id\": \"0B17-I05\",\n  \"build_status\": \"FAILED\",\n  \"tests_passed\": 7,\n  \"tests_total\": 8,\n  \"power_limit_w\": 100,\n  \"fastest_run\": \"Run B\",\n  \"fastest_tps\": 59.2,\n  \"highest_vram_run\": \"Run C\",\n  \"highest_vram_mib\": 7901,\n  \"failed_run\": \"Run C\",\n  \"failed_marker_color\": \"red\",\n  \"error_code\": \"CS1002\",\n  \"error_file\": \"Cache.cs\",\n  \"error_line\": 18,\n  \"corrected_line\": \"return _cache[key];\",\n  \"speed_difference_tps\": 44.5,\n  \"compiler_panel_position\": \"right\"\n}",
+        "reasoning_content": "The user wants a JSON object based on the screenshot. Let me carefully extract each field.\n\nbuild_id: top right shows \"0B17-I05\"\nbuild_status: \"FAILED\"\ntests_passed: \"7 / 8\" so passed = 7\ntests_total: 8\npower_limit_w: 100\nfastest_run: highest decode speed is Run B at 59.2 t/s\nfastest_tps: 59.2\nhighest_vram_run: highest peak VRAM is Run C at 7901 MiB\nhighest_vram_mib: 7901\nfailed_run: Run C\nfailed_marker_color: the marker for FAIL is red (pinkish red). The instruction says red, green, blue or yellow. The FAIL marker looks red/pink. So \"red\".\nerror_code: \"CS1002\"\nerror_file: \"Cache.cs\"\nerror_line: 18\ncorrected_line: The visible syntax error is line 18: \"return _cache[key]\" missing semicolon. The compiler says \"expected ;\". So corrected line without leading indentation: \"return _cache[key];\"\nspeed_difference_tps: Run B minus Run C = 59.2 - 14.7 = 44.5\ncompiler_panel_position: The compiler output panel is to the right of the Cache.cs source panel. So \"right\".\n\nLet me double check the marker colors. PASS markers are green, FAIL marker is red/pink. The instruction wants English color name among red, green, blue, yellow. The FAIL marker is red. Good.\n\nNow corrected_line: \"return _cache[key];\" without leading indentation. The image shows \"return _cache[key]\" with indentation. We remove indentation and add semicolon.\n\nNow produce JSON only, no markdown.\n"
+      }
+    }
+  ],
+  "created": 1797503260,
+  "model": "Bonsai-2.5-27B-Vision",
+  "system_fingerprint": "b12303-ba8becbe8",
+  "object": "chat.completion",
+  "usage": {
+    "completion_tokens": 597,
+    "prompt_tokens": 1379,
+    "total_tokens": 1976,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "id": "chatcmpl-A4BvfvQJ2xVVnePH5h93zcb34lPj0cDP",
+  "timings": {
+    "cache_n": 0,
+    "prompt_n": 1379,
+    "prompt_ms": 4681.427,
+    "prompt_per_token_ms": 3.394798404641044,
+    "prompt_per_second": 294.5683015029392,
+    "predicted_n": 597,
+    "predicted_ms": 14633.419,
+    "predicted_per_token_ms": 24.55271644295302,
+    "predicted_per_second": 40.72869095048806
+  }
+}

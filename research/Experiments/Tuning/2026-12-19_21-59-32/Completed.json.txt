@@ -1,0 +1,9 @@
+{
+  "schema": 33,
+  "complete": true,
+  "kind": "cuda-gate3cta12-comparison-v33",
+  "rows": 24,
+  "equivalence_pass": true,
+  "decision": "NO_CLEAR_IMPROVEMENT",
+  "deploy": false
+}

@@ -1,0 +1,15 @@
+{
+  "id": "14-bug-money",
+  "category": "Bugfix",
+  "description": "Fix monetary rounding: price times quantity, discount as fraction 0..1, round final subtotal to 2 decimals away from zero. Reject negative price/quantity or invalid discount.",
+  "signature": "public static decimal Solve(decimal price,int quantity,decimal discount)",
+  "reference": "if(price<0||quantity<0||discount<0||discount>1)throw new ArgumentOutOfRangeException();return Math.Round(price*quantity*(1-discount),2,MidpointRounding.AwayFromZero);",
+  "checks": [
+    "Solution.Solve(1.005m,1,0)==1.01m",
+    "Solution.Solve(9.99m,3,0.1m)==26.97m",
+    "Solution.Solve(10,2,1)==0",
+    "Throws<ArgumentOutOfRangeException>(()=>Solution.Solve(1,-1,0))",
+    "Throws<ArgumentOutOfRangeException>(()=>Solution.Solve(1,1,1.1m))"
+  ],
+  "starter": "return Math.Round(price*quantity-price*discount,2);"
+}

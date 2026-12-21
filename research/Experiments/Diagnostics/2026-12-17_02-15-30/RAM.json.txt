@@ -1,0 +1,30 @@
+[
+  {
+    "Capacity": 17179869184,
+    "Speed": 4000,
+    "ConfiguredClockSpeed": 4000,
+    "Manufacturer": "Corsair",
+    "PartNumber": "CMH32GX4M2K4000C18  "
+  },
+  {
+    "Capacity": 17179869184,
+    "Speed": 4000,
+    "ConfiguredClockSpeed": 4000,
+    "Manufacturer": "Corsair",
+    "PartNumber": "CMH32GX4M2K4000C18  "
+  },
+  {
+    "Capacity": 17179869184,
+    "Speed": 4000,
+    "ConfiguredClockSpeed": 4000,
+    "Manufacturer": "Corsair",
+    "PartNumber": "CMH32GX4M2K4000C18  "
+  },
+  {
+    "Capacity": 17179869184,
+    "Speed": 4000,
+    "ConfiguredClockSpeed": 4000,
+    "Manufacturer": "Corsair",
+    "PartNumber": "CMH32GX4M2K4000C18  "
+  }
+]

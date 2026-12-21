@@ -1,0 +1,37 @@
+{
+  "schema": 9,
+  "mode": "offline-sm86-binary-audit",
+  "v8_session": "2026-12-17_20-31-31",
+  "v7_session": "2026-12-17_20-22-27",
+  "source_trace_sessions": [
+    "2026-12-17_20-08-38",
+    "2026-12-17_20-10-24"
+  ],
+  "v7_summary_sha256": "f20610bf4578a29685e01aa84de6f5291c06192aab94e307e5779c9fdcf503c9",
+  "runtime_version": "version: 0.7.0-dev (build 12303, commit ba8becbe8)\nbuilt with MSVC 19.44.35230.0 for Windows AMD64",
+  "expected_dll": {
+    "bytes": 226528768,
+    "sha256": "bc6b31d699e502f404803c1e8efa5e94745985bbe0524fc5d5ff8cc95c9d2828"
+  },
+  "source": {
+    "repository": "https://github.com/PrismML-Eng/llama.cpp",
+    "commit": "ba8becbe83fc7026ead9775f9f9696b576f64417",
+    "path": "ggml/src/ggml-cuda/mmvq-ptq1_0.cuh",
+    "blob_sha": "577ac774bef1fba836c064c764314bcc477d0d72",
+    "template_parameters": [
+      "ncols",
+      "ROWS",
+      "has_fusion",
+      "has_gate"
+    ],
+    "verification": "reported runtime commit resolved in PrismML fork; not a reproducible-build proof"
+  },
+  "architecture": "sm_86",
+  "parser_revision": "v9.1-multicandidate",
+  "raw_output_sha256": {
+    "cuobjdump-version.txt": "a3b00ec0367f60b1036c5926fa0b21561ba2a2740b82f4959c21d09d07d01086",
+    "sm86-resources.txt": "d0757c51c0c589ef53e001522696489141c60bbe73ecbb0a795b1ba2e19a1a47",
+    "sm86-ptq-sass.txt": "12bb15e828fbb85b67e0fc917eb43ed40f08744e930fad1537d6a599f4d2e1ef"
+  },
+  "cuobjdump_version": "cuobjdump: NVIDIA (R) fat binary listing tool\nCopyright (c) 2005-2026 NVIDIA Corporation\nBuilt on Sun_Oct_12_19:25:36_Pacific_Standard_Time_2026\nCuda compilation tools, release 13.5, V13.5.37\nBuild cuda_13.5.r13.5/compiler.39125733_0"
+}

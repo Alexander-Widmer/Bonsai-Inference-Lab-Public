@@ -1,0 +1,18 @@
+# V14 — reference vs gate4
+
+Candidate: 2026-12-18_13-18-50; reference: 2026-12-17_22-31-12.
+Backend gates: reference 18/18, gate4 18/18.
+Draft=2, p-min=0.25, 100 W.
+
+| Workload | Valid pairs | Reference t/s | gate4 t/s | Paired mean delta | Energy delta | Exact outputs |
+|---|---:|---:|---:|---:|---:|---:|
+| short | 4/4 | 54.95 | 54.73 | -0.34% | +0.62% | 4 |
+| long | 4/4 | 64.89 | 64.61 | -0.39% | -0.44% | 4 |
+| vision | 4/4 | 60.22 | 58.48 | -2.54% | +0.58% | 4 |
+
+Equivalence: True; screening decision: **NO_CLEAR_IMPROVEMENT**.
+All non-CUDA runtime binaries are byte-identical; loaded CUDA dependencies matched V11.
+Energy covers request wall time (including prompt evaluation); no imputation.
+Graph checks and end-to-end hashes are not a full model quality or kernel-dispatch proof.
+Four pairs, ≥3% long mean improvement, all long pairs positive, no >3% mean decode/energy regression, and exact equivalence are screening criteria only.
+No automatic deployment, firmware or hardware changes.

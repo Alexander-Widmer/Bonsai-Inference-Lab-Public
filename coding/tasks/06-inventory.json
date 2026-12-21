@@ -1,0 +1,15 @@
+{
+  "id": "06-inventory",
+  "category": "OOP",
+  "description": "Implement public sealed class Solution with void Add(string key,int quantity), bool Remove(string key,int quantity), int GetQuantity(string key). Ordinal case-sensitive; unknown returns 0. Positive quantity required, otherwise ArgumentOutOfRangeException. Remove insufficient quantity returns false.",
+  "signature": "public sealed class Solution",
+  "reference": "public sealed class Solution { private readonly Dictionary<string,int> _stock=new(StringComparer.Ordinal); public int GetQuantity(string key)=>_stock.GetValueOrDefault(key); public void Add(string key,int quantity){if(quantity<=0)throw new ArgumentOutOfRangeException(nameof(quantity)); _stock[key]=GetQuantity(key)+quantity;} public bool Remove(string key,int quantity){if(quantity<=0)throw new ArgumentOutOfRangeException(nameof(quantity));if(GetQuantity(key)<quantity)return false;_stock[key]=GetQuantity(key)-quantity;return true;} }",
+  "checks": [
+    "new Solution().GetQuantity(\"a\")==0",
+    "Check(()=>{var x=new Solution();x.Add(\"a\",2);x.Add(\"a\",3);return x.GetQuantity(\"a\")==5&&x.GetQuantity(\"A\")==0;})",
+    "Check(()=>{var x=new Solution();x.Add(\"a\",2);return !x.Remove(\"a\",3)&&x.Remove(\"a\",2)&&x.GetQuantity(\"a\")==0;})",
+    "Throws<ArgumentOutOfRangeException>(()=>new Solution().Add(\"a\",0))",
+    "Throws<ArgumentOutOfRangeException>(()=>new Solution().Remove(\"a\",-1))"
+  ],
+  "starter": null
+}

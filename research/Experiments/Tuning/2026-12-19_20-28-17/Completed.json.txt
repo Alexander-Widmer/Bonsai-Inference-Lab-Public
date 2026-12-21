@@ -1,0 +1,9 @@
+{
+  "schema": 32,
+  "complete": true,
+  "kind": "cuda-nongate3cta16-comparison-v32",
+  "rows": 24,
+  "equivalence_pass": true,
+  "decision": "NO_CLEAR_IMPROVEMENT",
+  "deploy": false
+}

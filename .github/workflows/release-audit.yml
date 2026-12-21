@@ -1,0 +1,24 @@
+name: Release secret audit
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  history:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Scan all fetched branches and tags
+        shell: bash
+        run: |
+          set -euo pipefail
+          git branch -r
+          git rev-list --all --count
+          GOBIN="$RUNNER_TEMP" go install github.com/zricethezav/gitleaks/v8@v8.30.1
+          cd "$RUNNER_TEMP"
+          ./gitleaks git --redact=100 --ignore-gitleaks-allow --log-opts="--all --full-history -m" "$GITHUB_WORKSPACE"
+          ./gitleaks dir --redact=100 --ignore-gitleaks-allow "$GITHUB_WORKSPACE"

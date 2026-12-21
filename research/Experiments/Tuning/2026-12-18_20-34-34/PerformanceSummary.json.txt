@@ -1,0 +1,1495 @@
+{
+  "schema": 23,
+  "kind": "gate34-context-headroom-v23",
+  "build_session": "2026-12-18_12-21-36",
+  "prior_session": "2026-12-18_20-07-42",
+  "prior_commit": "3c7dead777bba9be3a5e0168ec76cf55be61575a",
+  "expected_dll": {
+    "bytes": 44006912,
+    "sha256": "a7d3b945f1fcd35ca5be905bba9c9838d2fed833a08535247fa7b4e60350516b"
+  },
+  "driver": "621.24",
+  "power_limit_w": 100,
+  "production_changes": false,
+  "deploy": false,
+  "mode": "vision",
+  "flags": {
+    "ctx16k": {
+      "--n-gpu-layers": "99",
+      "--parallel": "1",
+      "--flash-attn": "on",
+      "--cache-type-k": "q8_0",
+      "--cache-type-v": "q8_0",
+      "--spec-type": "draft-mtp",
+      "--spec-draft-type-k": "q4_0",
+      "--spec-draft-type-v": "q4_0",
+      "--ctx-size": "16384",
+      "--spec-draft-n-max": "2",
+      "--spec-draft-window": "2048",
+      "--spec-draft-p-min": "0.25"
+    },
+    "ctx8k": {
+      "--n-gpu-layers": "99",
+      "--parallel": "1",
+      "--flash-attn": "on",
+      "--cache-type-k": "q8_0",
+      "--cache-type-v": "q8_0",
+      "--spec-type": "draft-mtp",
+      "--spec-draft-type-k": "q4_0",
+      "--spec-draft-type-v": "q4_0",
+      "--ctx-size": "8192",
+      "--spec-draft-n-max": "2",
+      "--spec-draft-window": "2048",
+      "--spec-draft-p-min": "0.25"
+    }
+  },
+  "sampling": {
+    "temperature": 0,
+    "seed": 42,
+    "top_k": 20,
+    "top_p": 0.95,
+    "min_p": 0,
+    "cache_prompt": false
+  },
+  "text_tokens": 512,
+  "vision_max_tokens": 4096,
+  "fixture_sha256": "476855ee8327406b3f31fe58ed8380f8da04ad84e8f6c56fff5e7ba044737d9d",
+  "vision_prompt_sha256": "ad342ab214a60ecfab2dec757c3b68d4df4d05f7d5e8f7d45db994bab61718e5",
+  "prompt_sha256": {
+    "short": "3f75598b43c115e7ff7b12f29cd044854747dce4e8894bf1a04e4d37e43b5fc5",
+    "long": "bf27debad95b9bf29f951b9768d161a900a78e87ea56f5cbbf44207d72107850"
+  },
+  "schedule": [
+    {
+      "block": 1,
+      "round": 1,
+      "profile": "ctx16k",
+      "warmup": [
+        "long"
+      ],
+      "measure": [
+        "short",
+        "long",
+        "vision"
+      ]
+    },
+    {
+      "block": 2,
+      "round": 1,
+      "profile": "ctx8k",
+      "warmup": [
+        "long"
+      ],
+      "measure": [
+        "short",
+        "long",
+        "vision"
+      ]
+    },
+    {
+      "block": 3,
+      "round": 2,
+      "profile": "ctx8k",
+      "warmup": [
+        "long"
+      ],
+      "measure": [
+        "vision",
+        "long",
+        "short"
+      ]
+    },
+    {
+      "block": 4,
+      "round": 2,
+      "profile": "ctx16k",
+      "warmup": [
+        "long"
+      ],
+      "measure": [
+        "vision",
+        "long",
+        "short"
+      ]
+    },
+    {
+      "block": 5,
+      "round": 3,
+      "profile": "ctx16k",
+      "warmup": [
+        "long"
+      ],
+      "measure": [
+        "short",
+        "long",
+        "vision"
+      ]
+    },
+    {
+      "block": 6,
+      "round": 3,
+      "profile": "ctx8k",
+      "warmup": [
+        "long"
+      ],
+      "measure": [
+        "short",
+        "long",
+        "vision"
+      ]
+    },
+    {
+      "block": 7,
+      "round": 4,
+      "profile": "ctx8k",
+      "warmup": [
+        "long"
+      ],
+      "measure": [
+        "vision",
+        "long",
+        "short"
+      ]
+    },
+    {
+      "block": 8,
+      "round": 4,
+      "profile": "ctx16k",
+      "warmup": [
+        "long"
+      ],
+      "measure": [
+        "vision",
+        "long",
+        "short"
+      ]
+    }
+  ],
+  "requests": 24,
+  "warmup_requests": 8,
+  "slow_threshold_tps": 40,
+  "note": "All servers load the projector, even for native text completion. No exclusion of slow runs.",
+  "wddm_scope": "Optional per-owned-server process memory, summed across reported adapters; not measured page faults or physical residency.",
+  "gpu": {
+    "index": "0",
+    "name": "NVIDIA GeForce RTX 3060 Ti",
+    "driver": "621.24",
+    "power_limit_w": 100.0,
+    "vram_mib": 8192.0
+  },
+  "runtime_artifacts": {
+    "ggml-base.dll": {
+      "bytes": 749056,
+      "sha256": "d93b244d1f6e5e518b9ea48ea8c9d724a290bf6e84ce5939c01f6541e8b6ea1a"
+    },
+    "ggml-cpu.dll": {
+      "bytes": 1211392,
+      "sha256": "8eee8f54e90e89da38d33d68458a924a0acb824a1d57e902b5b49775c662c03e"
+    },
+    "ggml-cuda.dll": {
+      "bytes": 44006912,
+      "sha256": "a7d3b945f1fcd35ca5be905bba9c9838d2fed833a08535247fa7b4e60350516b"
+    },
+    "ggml.dll": {
+      "bytes": 62464,
+      "sha256": "ab5d8aa8f3813a24b2ad2681b310998c26c86c48e503ada3f4224227baac47d4"
+    },
+    "llama-common.dll": {
+      "bytes": 9150464,
+      "sha256": "c9803d686ad39d97693241ab9e2df883446a410e34c1666f2379c029c77f195b"
+    },
+    "llama-server-impl.dll": {
+      "bytes": 3768320,
+      "sha256": "d62ba79d4056f94947af035508b9470aa489eec7798aa0e5e788c1d56142b603"
+    },
+    "llama-server.exe": {
+      "bytes": 10240,
+      "sha256": "3a4ce45c30aeedf51f8f022c8e72044c9095c9e2ed30621f992eeb22927cce45"
+    },
+    "llama.dll": {
+      "bytes": 3183616,
+      "sha256": "f80ff1c63e60f149fc4b58c258c049c71c6dc64a6c1d87cb11259100eebb3b03"
+    },
+    "mtmd.dll": {
+      "bytes": 2733056,
+      "sha256": "f69b58726d48944553cfe19146b9d6a40a9c5b9257ec5c8b33515e5883df90ee"
+    },
+    "test-backend-ops.exe": {
+      "bytes": 1546240,
+      "sha256": "133c9e49c80537cc1225f1414580b227132fd2dce0d8ca354005486b7948a847"
+    }
+  },
+  "model_artifacts": {
+    "Ternary-Bonsai-2.5-27B-PTQ1_0-mtp.gguf": {
+      "bytes": 6232818944,
+      "sha256": "e0fc5f3d47b9c926d52677d303b19df356a2376614b3e1cb9973865fc04ca431"
+    },
+    "Ternary-Bonsai-2.5-27B-mmproj-BF16.gguf": {
+      "bytes": 931145856,
+      "sha256": "e287342d92332fa3577ed1d42e921dac9370c08da58ba9337fa450f6cc76cfd7"
+    }
+  },
+  "nvcc_version": "nvcc: NVIDIA (R) Cuda compiler driver\nCopyright (c) 2005-2026 NVIDIA Corporation\nBuilt on Sun_Oct_12_19:25:36_Pacific_Standard_Time_2026\nCuda compilation tools, release 13.5, V13.5.37\nBuild cuda_13.5.r13.5/compiler.39125733_0",
+  "optional_clock_reasons": [
+    "clocks_event_reasons.sw_power_cap",
+    "clocks_event_reasons.sw_thermal_slowdown",
+    "clocks_event_reasons.hw_thermal_slowdown",
+    "clocks_event_reasons.hw_power_brake_slowdown"
+  ],
+  "groups": [
+    {
+      "profile": "ctx16k",
+      "workload": "short",
+      "mean_tps": 50.52766156969044,
+      "median_tps": 51.54351254524224,
+      "min_tps": 40.39509725258004,
+      "max_tps": 58.62852393569724,
+      "slow_runs": 0,
+      "all_at_least_70": false,
+      "tokens_per_j": 0.5123635219188013,
+      "peak_vram_mib": 7791.0,
+      "minimum_headroom_mib": 401.0,
+      "exact_v22": false,
+      "wddm_observed_requests": 3
+    },
+    {
+      "profile": "ctx16k",
+      "workload": "long",
+      "mean_tps": 52.58681116119964,
+      "median_tps": 59.924642650158056,
+      "min_tps": 22.093241694659728,
+      "max_tps": 68.40471764982273,
+      "slow_runs": 1,
+      "all_at_least_70": false,
+      "tokens_per_j": 0.24844440201264228,
+      "peak_vram_mib": 7781.0,
+      "minimum_headroom_mib": 411.0,
+      "exact_v22": true,
+      "wddm_observed_requests": 3
+    },
+    {
+      "profile": "ctx16k",
+      "workload": "vision",
+      "mean_tps": 57.57459007575576,
+      "median_tps": 68.20559996077357,
+      "min_tps": 22.216744245723454,
+      "max_tps": 71.67041613575243,
+      "slow_runs": 1,
+      "all_at_least_70": false,
+      "tokens_per_j": 0.32093672667923623,
+      "peak_vram_mib": 7781.0,
+      "minimum_headroom_mib": 411.0,
+      "exact_v22": false,
+      "wddm_observed_requests": 3
+    },
+    {
+      "profile": "ctx8k",
+      "workload": "short",
+      "mean_tps": 49.3151913754547,
+      "median_tps": 58.63297810629655,
+      "min_tps": 19.455000336750444,
+      "max_tps": 60.53980895247529,
+      "slow_runs": 1,
+      "all_at_least_70": false,
+      "tokens_per_j": 0.4377580886387455,
+      "peak_vram_mib": 7779.0,
+      "minimum_headroom_mib": 413.0,
+      "exact_v22": false,
+      "wddm_observed_requests": 4
+    },
+    {
+      "profile": "ctx8k",
+      "workload": "long",
+      "mean_tps": 57.01371612901602,
+      "median_tps": 67.92684677221402,
+      "min_tps": 22.67243294816523,
+      "max_tps": 69.52873802347078,
+      "slow_runs": 1,
+      "all_at_least_70": false,
+      "tokens_per_j": 0.30898660690913965,
+      "peak_vram_mib": 7786.0,
+      "minimum_headroom_mib": 406.0,
+      "exact_v22": true,
+      "wddm_observed_requests": 4
+    },
+    {
+      "profile": "ctx8k",
+      "workload": "vision",
+      "mean_tps": 65.45623417677174,
+      "median_tps": 68.12630656427308,
+      "min_tps": 56.49224307474768,
+      "max_tps": 69.08008050379316,
+      "slow_runs": 0,
+      "all_at_least_70": false,
+      "tokens_per_j": 0.44013711340092176,
+      "peak_vram_mib": 7787.0,
+      "minimum_headroom_mib": 405.0,
+      "exact_v22": false,
+      "wddm_observed_requests": 4
+    }
+  ],
+  "pairs": [
+    {
+      "workload": "short",
+      "round": 1,
+      "delta_tps_pct": 33.97905180442393,
+      "comparable": false,
+      "baseline_slow": false,
+      "candidate_slow": false
+    },
+    {
+      "workload": "short",
+      "round": 2,
+      "delta_tps_pct": -66.81649301270427,
+      "comparable": false,
+      "baseline_slow": false,
+      "candidate_slow": true
+    },
+    {
+      "workload": "short",
+      "round": 3,
+      "delta_tps_pct": 46.27379107791212,
+      "comparable": false,
+      "baseline_slow": false,
+      "candidate_slow": false
+    },
+    {
+      "workload": "short",
+      "round": 4,
+      "delta_tps_pct": 0.47929533634867294,
+      "comparable": false,
+      "baseline_slow": false,
+      "candidate_slow": false
+    },
+    {
+      "workload": "long",
+      "round": 1,
+      "delta_tps_pct": 32.19685368173717,
+      "comparable": true,
+      "baseline_slow": false,
+      "candidate_slow": false
+    },
+    {
+      "workload": "long",
+      "round": 2,
+      "delta_tps_pct": -66.85545423309851,
+      "comparable": true,
+      "baseline_slow": false,
+      "candidate_slow": true
+    },
+    {
+      "workload": "long",
+      "round": 3,
+      "delta_tps_pct": 207.7863437940636,
+      "comparable": true,
+      "baseline_slow": true,
+      "candidate_slow": false
+    },
+    {
+      "workload": "long",
+      "round": 4,
+      "delta_tps_pct": 0.8910613290006308,
+      "comparable": true,
+      "baseline_slow": false,
+      "candidate_slow": false
+    },
+    {
+      "workload": "vision",
+      "round": 1,
+      "delta_tps_pct": -3.6142327219823467,
+      "comparable": false,
+      "baseline_slow": false,
+      "candidate_slow": false
+    },
+    {
+      "workload": "vision",
+      "round": 2,
+      "delta_tps_pct": -17.857112728849266,
+      "comparable": false,
+      "baseline_slow": false,
+      "candidate_slow": false
+    },
+    {
+      "workload": "vision",
+      "round": 3,
+      "delta_tps_pct": 206.21110596572944,
+      "comparable": false,
+      "baseline_slow": true,
+      "candidate_slow": false
+    },
+    {
+      "workload": "vision",
+      "round": 4,
+      "delta_tps_pct": 0.8640330654647199,
+      "comparable": false,
+      "baseline_slow": false,
+      "candidate_slow": false
+    }
+  ],
+  "telemetry": [
+    {
+      "sequence": 2,
+      "active_samples": 22,
+      "mean_clock_mhz": 1687.5,
+      "mean_memory_clock_mhz": 6801.0,
+      "mean_power_w": 98.68590909090909,
+      "mean_temp_c": 45.02318181818182,
+      "mean_gpu_utilization": 97.5909090909091,
+      "mean_memory_utilization": 43.18181818181818,
+      "active_reason_sample_fraction": {
+        "clocks_event_reasons.sw_power_cap": 1.0,
+        "clocks_event_reasons.sw_thermal_slowdown": 0.0,
+        "clocks_event_reasons.hw_thermal_slowdown": 0.0,
+        "clocks_event_reasons.hw_power_brake_slowdown": 0.0
+      },
+      "wddm": {
+        "samples": 0,
+        "available": false,
+        "dedicated_median_mib": null,
+        "dedicated_peak_mib": null,
+        "shared_median_mib": null,
+        "shared_peak_mib": null,
+        "committed_median_mib": null,
+        "committed_peak_mib": null
+      }
+    },
+    {
+      "sequence": 3,
+      "active_samples": 41,
+      "mean_clock_mhz": 1714.7560975609756,
+      "mean_memory_clock_mhz": 6801.0,
+      "mean_power_w": 95.51951219512195,
+      "mean_temp_c": 48.110243902439024,
+      "mean_gpu_utilization": 98.92682926829268,
+      "mean_memory_utilization": 26.951219512195124,
+      "active_reason_sample_fraction": {
+        "clocks_event_reasons.sw_power_cap": 0.975609756097561,
+        "clocks_event_reasons.sw_thermal_slowdown": 0.0,
+        "clocks_event_reasons.hw_thermal_slowdown": 0.0,
+        "clocks_event_reasons.hw_power_brake_slowdown": 0.0
+      },
+      "wddm": {
+        "samples": 0,
+        "available": false,
+        "dedicated_median_mib": null,
+        "dedicated_peak_mib": null,
+        "shared_median_mib": null,
+        "shared_peak_mib": null,
+        "committed_median_mib": null,
+        "committed_peak_mib": null
+      }
+    },
+    {
+      "sequence": 4,
+      "active_samples": 33,
+      "mean_clock_mhz": 1453.1818181818182,
+      "mean_memory_clock_mhz": 6801.0,
+      "mean_power_w": 86.92424242424242,
+      "mean_temp_c": 49.69030303030303,
+      "mean_gpu_utilization": 98.48484848484848,
+      "mean_memory_utilization": 32.75757575757576,
+      "active_reason_sample_fraction": {
+        "clocks_event_reasons.sw_power_cap": 0.5151515151515151,
+        "clocks_event_reasons.sw_thermal_slowdown": 0.0,
+        "clocks_event_reasons.hw_thermal_slowdown": 0.0,
+        "clocks_event_reasons.hw_power_brake_slowdown": 0.0
+      },
+      "wddm": {
+        "samples": 0,
+        "available": false,
+        "dedicated_median_mib": null,
+        "dedicated_peak_mib": null,
+        "shared_median_mib": null,
+        "shared_peak_mib": null,
+        "committed_median_mib": null,
+        "committed_peak_mib": null
+      }
+    },
+    {
+      "sequence": 6,
+      "active_samples": 15,
+      "mean_clock_mhz": 954.0,
+      "mean_memory_clock_mhz": 6801.0,
+      "mean_power_w": 99.634,
+      "mean_temp_c": 52.34733333333333,
+      "mean_gpu_utilization": 97.26666666666667,
+      "mean_memory_utilization": 58.53333333333333,
+      "active_reason_sample_fraction": {
+        "clocks_event_reasons.sw_power_cap": 1.0,
+        "clocks_event_reasons.sw_thermal_slowdown": 0.0,
+        "clocks_event_reasons.hw_thermal_slowdown": 0.0,
+        "clocks_event_reasons.hw_power_brake_slowdown": 0.0
+      },
+      "wddm": {
+        "samples": 10,
+        "available": true,
+        "dedicated_median_mib": 6891.59375,
+        "dedicated_peak_mib": 6891.59375,
+        "shared_median_mib": 1350.0,
+        "shared_peak_mib": 1350.0,
+        "committed_median_mib": 8241.59375,
+        "committed_peak_mib": 8241.59375
+      }
+    },
+    {
+      "sequence": 7,
+      "active_samples": 22,
+      "mean_clock_mhz": 1047.2727272727273,
+      "mean_memory_clock_mhz": 6801.0,
+      "mean_power_w": 97.81318181818182,
+      "mean_temp_c": 53.22863636363636,
+      "mean_gpu_utilization": 97.5,
+      "mean_memory_utilization": 48.77272727272727,
+      "active_reason_sample_fraction": {
+        "clocks_event_reasons.sw_power_cap": 1.0,
+        "clocks_event_reasons.sw_thermal_slowdown": 0.0,
+        "clocks_event_reasons.hw_thermal_slowdown": 0.0,
+        "clocks_event_reasons.hw_power_brake_slowdown": 0.0
+      },
+      "wddm": {
+        "samples": 14,
+        "available": true,
+        "dedicated_median_mib": 6891.59375,
+        "dedicated_peak_mib": 6891.59375,
+        "shared_median_mib": 1350.0,
+        "shared_peak_mib": 1350.0,
+        "committed_median_mib": 8241.59375,
+        "committed_peak_mib": 8241.59375
+      }
+    },
+    {
+      "sequence": 8,
+      "active_samples": 30,
+      "mean_clock_mhz": 1216.5,
+      "mean_memory_clock_mhz": 6801.0,
+      "mean_power_w": 87.474,
+      "mean_temp_c": 53.13166666666667,
+      "mean_gpu_utilization": 98.03333333333333,
+      "mean_memory_utilization": 37.2,
+      "active_reason_sample_fraction": {
+        "clocks_event_reasons.sw_power_cap": 0.7666666666666667,
+        "clocks_event_reasons.sw_thermal_slowdown": 0.0,
+        "clocks_event_reasons.hw_thermal_slowdown": 0.0,
+        "clocks_event_reasons.hw_power_brake_slowdown": 0.0
+      },
+      "wddm": {
+        "samples": 17,
+        "available": true,
+        "dedicated_median_mib": 6891.75,
+        "dedicated_peak_mib": 6891.75,
+        "shared_median_mib": 1428.0,
+        "shared_peak_mib": 1428.0,
+        "committed_median_mib": 8319.75,
+        "committed_peak_mib": 8319.75
+      }
+    },
+    {
+      "sequence": 10,
+      "active_samples": 32,
+      "mean_clock_mhz": 1308.75,
+      "mean_memory_clock_mhz": 6801.0,
+      "mean_power_w": 87.475,
+      "mean_temp_c": 53.5625,
+      "mean_gpu_utilization": 98.25,
+      "mean_memory_utilization": 34.90625,
+      "active_reason_sample_fraction": {
+        "clocks_event_reasons.sw_power_cap": 0.625,
+        "clocks_event_reasons.sw_thermal_slowdown": 0.0,
+        "clocks_event_reasons.hw_thermal_slowdown": 0.0,
+        "clocks_event_reasons.hw_power_brake_slowdown": 0.0
+      },
+      "wddm": {
+        "samples": 19,
+        "available": true,
+        "dedicated_median_mib": 6891.7109375,
+        "dedicated_peak_mib": 6891.73046875,
+        "shared_median_mib": 1408.0,
+        "shared_peak_mib": 1570.0,
+        "committed_median_mib": 8299.7109375,
+        "committed_peak_mib": 8310.02734375
+      }
+    },
+    {
+      "sequence": 11,
+      "active_samples": 66,
+      "mean_clock_mhz": 1781.8181818181818,
+      "mean_memory_clock_mhz": 6801.0,
+      "mean_power_w": 85.0010606060606,
+      "mean_temp_c": 54.13378787878788,
+      "mean_gpu_utilization": 99.24242424242425,
+      "mean_memory_utilization": 17.515151515151516,
+      "active_reason_sample_fraction": {
+        "clocks_event_reasons.sw_power_cap": 0.19696969696969696,
+        "clocks_event_reasons.sw_thermal_slowdown": 0.0,
+        "clocks_event_reasons.hw_thermal_slowdown": 0.0,
+        "clocks_event_reasons.hw_power_brake_slowdown": 0.0
+      },
+      "wddm": {
+        "samples": 35,
+        "available": true,
+        "dedicated_median_mib": 6740.02734375,
+        "dedicated_peak_mib": 6740.02734375,
+        "shared_median_mib": 1570.0,
+        "shared_peak_mib": 1570.0,
+        "committed_median_mib": 8310.02734375,
+        "committed_peak_mib": 8310.02734375
+      }
+    },
+    {
+      "sequence": 12,
+      "active_samples": 52,
+      "mean_clock_mhz": 1784.423076923077,
+      "mean_memory_clock_mhz": 6801.0,
+      "mean_power_w": 80.76807692307692,
+      "mean_temp_c": 53.629615384615384,
+      "mean_gpu_utilization": 98.90384615384616,
+      "mean_memory_utilization": 19.48076923076923,
+      "active_reason_sample_fraction": {
+        "clocks_event_reasons.sw_power_cap": 0.038461538461538464,
+        "clocks_event_reasons.sw_thermal_slowdown": 0.0,
+        "clocks_event_reasons.hw_thermal_slowdown": 0.0,
+        "clocks_event_reasons.hw_power_brake_slowdown": 0.0
+      },
+      "wddm": {
+        "samples": 28,
+        "available": true,
+        "dedicated_median_mib": 6750.02734375,
+        "dedicated_peak_mib": 6750.02734375,
+        "shared_median_mib": 1570.0,
+        "shared_peak_mib": 1570.0,
+        "committed_median_mib": 8320.02734375,
+        "committed_peak_mib": 8320.02734375
+      }
+    },
+    {
+      "sequence": 14,
+      "active_samples": 28,
+      "mean_clock_mhz": 1158.75,
+      "mean_memory_clock_mhz": 6801.0,
+      "mean_power_w": 91.16428571428571,
+      "mean_temp_c": 53.88785714285714,
+      "mean_gpu_utilization": 98.25,
+      "mean_memory_utilization": 41.42857142857143,
+      "active_reason_sample_fraction": {
+        "clocks_event_reasons.sw_power_cap": 0.8214285714285714,
+        "clocks_event_reasons.sw_thermal_slowdown": 0.0,
+        "clocks_event_reasons.hw_thermal_slowdown": 0.0,
+        "clocks_event_reasons.hw_power_brake_slowdown": 0.0
+      },
+      "wddm": {
+        "samples": 16,
+        "available": true,
+        "dedicated_median_mib": 7016.03515625,
+        "dedicated_peak_mib": 7026.03515625,
+        "shared_median_mib": 1572.0,
+        "shared_peak_mib": 1572.0,
+        "committed_median_mib": 8588.03515625,
+        "committed_peak_mib": 8598.03515625
+      }
+    },
+    {
+      "sequence": 15,
+      "active_samples": 26,
+      "mean_clock_mhz": 1068.4615384615386,
+      "mean_memory_clock_mhz": 6801.0,
+      "mean_power_w": 97.37192307692308,
+      "mean_temp_c": 54.86076923076923,
+      "mean_gpu_utilization": 97.76923076923077,
+      "mean_memory_utilization": 48.15384615384615,
+      "active_reason_sample_fraction": {
+        "clocks_event_reasons.sw_power_cap": 1.0,
+        "clocks_event_reasons.sw_thermal_slowdown": 0.0,
+        "clocks_event_reasons.hw_thermal_slowdown": 0.0,
+        "clocks_event_reasons.hw_power_brake_slowdown": 0.0
+      },
+      "wddm": {
+        "samples": 15,
+        "available": true,
+        "dedicated_median_mib": 7026.03515625,
+        "dedicated_peak_mib": 7026.03515625,
+        "shared_median_mib": 1572.0,
+        "shared_peak_mib": 1572.0,
+        "committed_median_mib": 8598.03515625,
+        "committed_peak_mib": 8598.03515625
+      }
+    },
+    {
+      "sequence": 16,
+      "active_samples": 16,
+      "mean_clock_mhz": 966.5625,
+      "mean_memory_clock_mhz": 6801.0,
+      "mean_power_w": 98.785,
+      "mean_temp_c": 55.08,
+      "mean_gpu_utilization": 97.25,
+      "mean_memory_utilization": 57.0625,
+      "active_reason_sample_fraction": {
+        "clocks_event_reasons.sw_power_cap": 1.0,
+        "clocks_event_reasons.sw_thermal_slowdown": 0.0,
+        "clocks_event_reasons.hw_thermal_slowdown": 0.0,
+        "clocks_event_reasons.hw_power_brake_slowdown": 0.0
+      },
+      "wddm": {
+        "samples": 10,
+        "available": true,
+        "dedicated_median_mib": 7036.03515625,
+        "dedicated_peak_mib": 7036.03515625,
+        "shared_median_mib": 1572.0,
+        "shared_peak_mib": 1572.0,
+        "committed_median_mib": 8608.03515625,
+        "committed_peak_mib": 8608.03515625
+      }
+    },
+    {
+      "sequence": 18,
+      "active_samples": 24,
+      "mean_clock_mhz": 1308.75,
+      "mean_memory_clock_mhz": 6801.0,
+      "mean_power_w": 91.0275,
+      "mean_temp_c": 54.72208333333333,
+      "mean_gpu_utilization": 97.41666666666667,
+      "mean_memory_utilization": 41.375,
+      "active_reason_sample_fraction": {
+        "clocks_event_reasons.sw_power_cap": 0.625,
+        "clocks_event_reasons.sw_thermal_slowdown": 0.0,
+        "clocks_event_reasons.hw_thermal_slowdown": 0.0,
+        "clocks_event_reasons.hw_power_brake_slowdown": 0.0
+      },
+      "wddm": {
+        "samples": 14,
+        "available": true,
+        "dedicated_median_mib": 6977.97265625,
+        "dedicated_peak_mib": 6987.97265625,
+        "shared_median_mib": 1542.0,
+        "shared_peak_mib": 1736.0,
+        "committed_median_mib": 8529.97265625,
+        "committed_peak_mib": 8530.3515625
+      }
+    },
+    {
+      "sequence": 19,
+      "active_samples": 81,
+      "mean_clock_mhz": 1785.0,
+      "mean_memory_clock_mhz": 6801.0,
+      "mean_power_w": 79.87296296296296,
+      "mean_temp_c": 53.96925925925926,
+      "mean_gpu_utilization": 99.50617283950618,
+      "mean_memory_utilization": 13.864197530864198,
+      "active_reason_sample_fraction": {
+        "clocks_event_reasons.sw_power_cap": 0.0,
+        "clocks_event_reasons.sw_thermal_slowdown": 0.0,
+        "clocks_event_reasons.hw_thermal_slowdown": 0.0,
+        "clocks_event_reasons.hw_power_brake_slowdown": 0.0
+      },
+      "wddm": {
+        "samples": 42,
+        "available": true,
+        "dedicated_median_mib": 6794.3515625,
+        "dedicated_peak_mib": 6794.3515625,
+        "shared_median_mib": 1736.0,
+        "shared_peak_mib": 1736.0,
+        "committed_median_mib": 8530.3515625,
+        "committed_peak_mib": 8530.3515625
+      }
+    },
+    {
+      "sequence": 20,
+      "active_samples": 74,
+      "mean_clock_mhz": 1783.581081081081,
+      "mean_memory_clock_mhz": 6801.0,
+      "mean_power_w": 79.25297297297297,
+      "mean_temp_c": 53.34851351351352,
+      "mean_gpu_utilization": 99.27027027027027,
+      "mean_memory_utilization": 15.486486486486486,
+      "active_reason_sample_fraction": {
+        "clocks_event_reasons.sw_power_cap": 0.013513513513513514,
+        "clocks_event_reasons.sw_thermal_slowdown": 0.0,
+        "clocks_event_reasons.hw_thermal_slowdown": 0.0,
+        "clocks_event_reasons.hw_power_brake_slowdown": 0.0
+      },
+      "wddm": {
+        "samples": 39,
+        "available": true,
+        "dedicated_median_mib": 6872.35546875,
+        "dedicated_peak_mib": 6872.35546875,
+        "shared_median_mib": 1736.0,
+        "shared_peak_mib": 1736.0,
+        "committed_median_mib": 8608.35546875,
+        "committed_peak_mib": 8608.35546875
+      }
+    },
+    {
+      "sequence": 22,
+      "active_samples": 15,
+      "mean_clock_mhz": 923.0,
+      "mean_memory_clock_mhz": 6801.0,
+      "mean_power_w": 99.55733333333333,
+      "mean_temp_c": 54.164,
+      "mean_gpu_utilization": 97.06666666666666,
+      "mean_memory_utilization": 57.13333333333333,
+      "active_reason_sample_fraction": {
+        "clocks_event_reasons.sw_power_cap": 1.0,
+        "clocks_event_reasons.sw_thermal_slowdown": 0.0,
+        "clocks_event_reasons.hw_thermal_slowdown": 0.0,
+        "clocks_event_reasons.hw_power_brake_slowdown": 0.0
+      },
+      "wddm": {
+        "samples": 11,
+        "available": true,
+        "dedicated_median_mib": 6835.703125,
+        "dedicated_peak_mib": 6835.703125,
+        "shared_median_mib": 1406.0,
+        "shared_peak_mib": 1406.0,
+        "committed_median_mib": 8241.703125,
+        "committed_peak_mib": 8241.703125
+      }
+    },
+    {
+      "sequence": 23,
+      "active_samples": 24,
+      "mean_clock_mhz": 1019.375,
+      "mean_memory_clock_mhz": 6801.0,
+      "mean_power_w": 98.71583333333334,
+      "mean_temp_c": 54.78916666666667,
+      "mean_gpu_utilization": 98.25,
+      "mean_memory_utilization": 46.875,
+      "active_reason_sample_fraction": {
+        "clocks_event_reasons.sw_power_cap": 1.0,
+        "clocks_event_reasons.sw_thermal_slowdown": 0.0,
+        "clocks_event_reasons.hw_thermal_slowdown": 0.0,
+        "clocks_event_reasons.hw_power_brake_slowdown": 0.0
+      },
+      "wddm": {
+        "samples": 14,
+        "available": true,
+        "dedicated_median_mib": 6835.703125,
+        "dedicated_peak_mib": 6835.703125,
+        "shared_median_mib": 1406.0,
+        "shared_peak_mib": 1406.0,
+        "committed_median_mib": 8241.703125,
+        "committed_peak_mib": 8241.703125
+      }
+    },
+    {
+      "sequence": 24,
+      "active_samples": 26,
+      "mean_clock_mhz": 1127.3076923076924,
+      "mean_memory_clock_mhz": 6801.0,
+      "mean_power_w": 92.92346153846154,
+      "mean_temp_c": 54.79923076923077,
+      "mean_gpu_utilization": 97.84615384615384,
+      "mean_memory_utilization": 44.61538461538461,
+      "active_reason_sample_fraction": {
+        "clocks_event_reasons.sw_power_cap": 0.8461538461538461,
+        "clocks_event_reasons.sw_thermal_slowdown": 0.0,
+        "clocks_event_reasons.hw_thermal_slowdown": 0.0,
+        "clocks_event_reasons.hw_power_brake_slowdown": 0.0
+      },
+      "wddm": {
+        "samples": 15,
+        "available": true,
+        "dedicated_median_mib": 6913.70703125,
+        "dedicated_peak_mib": 6913.70703125,
+        "shared_median_mib": 1406.0,
+        "shared_peak_mib": 1406.0,
+        "committed_median_mib": 8319.70703125,
+        "committed_peak_mib": 8319.70703125
+      }
+    },
+    {
+      "sequence": 26,
+      "active_samples": 26,
+      "mean_clock_mhz": 1146.3461538461538,
+      "mean_memory_clock_mhz": 6801.0,
+      "mean_power_w": 92.38692307692308,
+      "mean_temp_c": 54.607692307692304,
+      "mean_gpu_utilization": 98.26923076923077,
+      "mean_memory_utilization": 41.42307692307692,
+      "active_reason_sample_fraction": {
+        "clocks_event_reasons.sw_power_cap": 0.8461538461538461,
+        "clocks_event_reasons.sw_thermal_slowdown": 0.0,
+        "clocks_event_reasons.hw_thermal_slowdown": 0.0,
+        "clocks_event_reasons.hw_power_brake_slowdown": 0.0
+      },
+      "wddm": {
+        "samples": 15,
+        "available": true,
+        "dedicated_median_mib": 6937.62109375,
+        "dedicated_peak_mib": 6947.62109375,
+        "shared_median_mib": 1362.0,
+        "shared_peak_mib": 1362.0,
+        "committed_median_mib": 8299.62109375,
+        "committed_peak_mib": 8309.62109375
+      }
+    },
+    {
+      "sequence": 27,
+      "active_samples": 25,
+      "mean_clock_mhz": 1007.4,
+      "mean_memory_clock_mhz": 6801.0,
+      "mean_power_w": 98.4912,
+      "mean_temp_c": 55.4616,
+      "mean_gpu_utilization": 98.04,
+      "mean_memory_utilization": 47.12,
+      "active_reason_sample_fraction": {
+        "clocks_event_reasons.sw_power_cap": 1.0,
+        "clocks_event_reasons.sw_thermal_slowdown": 0.0,
+        "clocks_event_reasons.hw_thermal_slowdown": 0.0,
+        "clocks_event_reasons.hw_power_brake_slowdown": 0.0
+      },
+      "wddm": {
+        "samples": 14,
+        "available": true,
+        "dedicated_median_mib": 6947.62109375,
+        "dedicated_peak_mib": 6947.62109375,
+        "shared_median_mib": 1362.0,
+        "shared_peak_mib": 1362.0,
+        "committed_median_mib": 8309.62109375,
+        "committed_peak_mib": 8309.62109375
+      }
+    },
+    {
+      "sequence": 28,
+      "active_samples": 17,
+      "mean_clock_mhz": 922.9411764705883,
+      "mean_memory_clock_mhz": 6801.0,
+      "mean_power_w": 97.92,
+      "mean_temp_c": 55.59705882352941,
+      "mean_gpu_utilization": 96.47058823529412,
+      "mean_memory_utilization": 56.23529411764706,
+      "active_reason_sample_fraction": {
+        "clocks_event_reasons.sw_power_cap": 1.0,
+        "clocks_event_reasons.sw_thermal_slowdown": 0.0,
+        "clocks_event_reasons.hw_thermal_slowdown": 0.0,
+        "clocks_event_reasons.hw_power_brake_slowdown": 0.0
+      },
+      "wddm": {
+        "samples": 10,
+        "available": true,
+        "dedicated_median_mib": 6957.62109375,
+        "dedicated_peak_mib": 6957.62109375,
+        "shared_median_mib": 1362.0,
+        "shared_peak_mib": 1362.0,
+        "committed_median_mib": 8319.62109375,
+        "committed_peak_mib": 8319.62109375
+      }
+    },
+    {
+      "sequence": 30,
+      "active_samples": 33,
+      "mean_clock_mhz": 1348.1818181818182,
+      "mean_memory_clock_mhz": 6801.0,
+      "mean_power_w": 89.53,
+      "mean_temp_c": 55.07060606060606,
+      "mean_gpu_utilization": 97.93939393939394,
+      "mean_memory_utilization": 33.15151515151515,
+      "active_reason_sample_fraction": {
+        "clocks_event_reasons.sw_power_cap": 0.7272727272727273,
+        "clocks_event_reasons.sw_thermal_slowdown": 0.0,
+        "clocks_event_reasons.hw_thermal_slowdown": 0.0,
+        "clocks_event_reasons.hw_power_brake_slowdown": 0.0
+      },
+      "wddm": {
+        "samples": 19,
+        "available": true,
+        "dedicated_median_mib": 7006.0546875,
+        "dedicated_peak_mib": 7016.0546875,
+        "shared_median_mib": 1582.0,
+        "shared_peak_mib": 1582.0,
+        "committed_median_mib": 8588.0546875,
+        "committed_peak_mib": 8598.0546875
+      }
+    },
+    {
+      "sequence": 31,
+      "active_samples": 33,
+      "mean_clock_mhz": 1413.6363636363637,
+      "mean_memory_clock_mhz": 6801.0,
+      "mean_power_w": 96.54515151515152,
+      "mean_temp_c": 55.947272727272725,
+      "mean_gpu_utilization": 98.33333333333333,
+      "mean_memory_utilization": 33.03030303030303,
+      "active_reason_sample_fraction": {
+        "clocks_event_reasons.sw_power_cap": 1.0,
+        "clocks_event_reasons.sw_thermal_slowdown": 0.0,
+        "clocks_event_reasons.hw_thermal_slowdown": 0.0,
+        "clocks_event_reasons.hw_power_brake_slowdown": 0.0
+      },
+      "wddm": {
+        "samples": 18,
+        "available": true,
+        "dedicated_median_mib": 7016.0546875,
+        "dedicated_peak_mib": 7016.0546875,
+        "shared_median_mib": 1582.0,
+        "shared_peak_mib": 1582.0,
+        "committed_median_mib": 8598.0546875,
+        "committed_peak_mib": 8598.0546875
+      }
+    },
+    {
+      "sequence": 32,
+      "active_samples": 16,
+      "mean_clock_mhz": 947.8125,
+      "mean_memory_clock_mhz": 6801.0,
+      "mean_power_w": 99.615,
+      "mean_temp_c": 55.956875,
+      "mean_gpu_utilization": 97.25,
+      "mean_memory_utilization": 55.625,
+      "active_reason_sample_fraction": {
+        "clocks_event_reasons.sw_power_cap": 1.0,
+        "clocks_event_reasons.sw_thermal_slowdown": 0.0,
+        "clocks_event_reasons.hw_thermal_slowdown": 0.0,
+        "clocks_event_reasons.hw_power_brake_slowdown": 0.0
+      },
+      "wddm": {
+        "samples": 11,
+        "available": true,
+        "dedicated_median_mib": 7026.0546875,
+        "dedicated_peak_mib": 7026.0546875,
+        "shared_median_mib": 1582.0,
+        "shared_peak_mib": 1582.0,
+        "committed_median_mib": 8608.0546875,
+        "committed_peak_mib": 8608.0546875
+      }
+    }
+  ],
+  "exact_v22": false,
+  "slow_baseline": 2,
+  "slow_candidate": 2,
+  "decision": "EQUIVALENCE_FAILED",
+  "warmup_rows": [
+    {
+      "Status": "OK",
+      "Tokens": 512,
+      "PromptTokens": 2797,
+      "ProcessedPromptTokens": 2797,
+      "Generation": 52.7010255351423,
+      "PromptTPS": 250.81294510442635,
+      "DraftTokens": 366,
+      "AcceptedDraftTokens": 327,
+      "OutputSHA256": "e17a3bd210e0da5eb186e52ed8a65fa23cdc6814c1826d088a69a12e18e76f10",
+      "QualityStatus": "NOT_SCORED",
+      "CorrectFields": null,
+      "FinishReason": null,
+      "Profile": "ctx16k",
+      "Run": 1,
+      "Workload": "long",
+      "Sequence": 1,
+      "Seconds": 20.891,
+      "EnergyJ": 1968.661,
+      "TokensPerJ": 0.26008,
+      "Coverage": 0.976,
+      "GpuSamples": 44,
+      "Error": "",
+      "BeforeTempC": 34.72,
+      "AfterTempC": 41.72,
+      "GPUCapVerified": true,
+      "PeakVRAMMiB": 7780.0,
+      "PeakTemperatureC": 43.69
+    },
+    {
+      "Status": "OK",
+      "Tokens": 512,
+      "PromptTokens": 2797,
+      "ProcessedPromptTokens": 2797,
+      "Generation": 70.70213026487009,
+      "PromptTPS": 527.3331853959817,
+      "DraftTokens": 366,
+      "AcceptedDraftTokens": 327,
+      "OutputSHA256": "e17a3bd210e0da5eb186e52ed8a65fa23cdc6814c1826d088a69a12e18e76f10",
+      "QualityStatus": "NOT_SCORED",
+      "CorrectFields": null,
+      "FinishReason": null,
+      "Profile": "ctx8k",
+      "Run": 1,
+      "Workload": "long",
+      "Sequence": 5,
+      "Seconds": 12.563,
+      "EnergyJ": 1211.586,
+      "TokensPerJ": 0.42259,
+      "Coverage": 0.932,
+      "GpuSamples": 28,
+      "Error": "",
+      "BeforeTempC": 47.31,
+      "AfterTempC": 49.97,
+      "GPUCapVerified": true,
+      "PeakVRAMMiB": 7765.0,
+      "PeakTemperatureC": 52.06
+    },
+    {
+      "Status": "OK",
+      "Tokens": 512,
+      "PromptTokens": 2797,
+      "ProcessedPromptTokens": 2797,
+      "Generation": 69.11320187939218,
+      "PromptTPS": 514.8583670098933,
+      "DraftTokens": 366,
+      "AcceptedDraftTokens": 327,
+      "OutputSHA256": "e17a3bd210e0da5eb186e52ed8a65fa23cdc6814c1826d088a69a12e18e76f10",
+      "QualityStatus": "NOT_SCORED",
+      "CorrectFields": null,
+      "FinishReason": null,
+      "Profile": "ctx8k",
+      "Run": 2,
+      "Workload": "long",
+      "Sequence": 9,
+      "Seconds": 12.875,
+      "EnergyJ": 1244.476,
+      "TokensPerJ": 0.41142,
+      "Coverage": 0.951,
+      "GpuSamples": 28,
+      "Error": "",
+      "BeforeTempC": 50.16,
+      "AfterTempC": 52.12,
+      "GPUCapVerified": true,
+      "PeakVRAMMiB": 7765.0,
+      "PeakTemperatureC": 54.22
+    },
+    {
+      "Status": "OK",
+      "Tokens": 512,
+      "PromptTokens": 2797,
+      "ProcessedPromptTokens": 2797,
+      "Generation": 69.09385771830448,
+      "PromptTPS": 500.1223931991937,
+      "DraftTokens": 366,
+      "AcceptedDraftTokens": 327,
+      "OutputSHA256": "e17a3bd210e0da5eb186e52ed8a65fa23cdc6814c1826d088a69a12e18e76f10",
+      "QualityStatus": "NOT_SCORED",
+      "CorrectFields": null,
+      "FinishReason": null,
+      "Profile": "ctx16k",
+      "Run": 2,
+      "Workload": "long",
+      "Sequence": 13,
+      "Seconds": 13.015,
+      "EnergyJ": 1256.664,
+      "TokensPerJ": 0.40743,
+      "Coverage": 0.94,
+      "GpuSamples": 29,
+      "Error": "",
+      "BeforeTempC": 50.34,
+      "AfterTempC": 52.28,
+      "GPUCapVerified": true,
+      "PeakVRAMMiB": 7722.0,
+      "PeakTemperatureC": 54.34
+    },
+    {
+      "Status": "OK",
+      "Tokens": 512,
+      "PromptTokens": 2797,
+      "ProcessedPromptTokens": 2797,
+      "Generation": 68.25810003912484,
+      "PromptTPS": 486.6264711229728,
+      "DraftTokens": 366,
+      "AcceptedDraftTokens": 327,
+      "OutputSHA256": "e17a3bd210e0da5eb186e52ed8a65fa23cdc6814c1826d088a69a12e18e76f10",
+      "QualityStatus": "NOT_SCORED",
+      "CorrectFields": null,
+      "FinishReason": null,
+      "Profile": "ctx16k",
+      "Run": 3,
+      "Workload": "long",
+      "Sequence": 17,
+      "Seconds": 13.281,
+      "EnergyJ": 1276.393,
+      "TokensPerJ": 0.40113,
+      "Coverage": 0.961,
+      "GpuSamples": 29,
+      "Error": "",
+      "BeforeTempC": 51.41,
+      "AfterTempC": 53.12,
+      "GPUCapVerified": true,
+      "PeakVRAMMiB": 7699.0,
+      "PeakTemperatureC": 55.22
+    },
+    {
+      "Status": "OK",
+      "Tokens": 512,
+      "PromptTokens": 2797,
+      "ProcessedPromptTokens": 2797,
+      "Generation": 68.95638758131895,
+      "PromptTPS": 511.08508278408897,
+      "DraftTokens": 366,
+      "AcceptedDraftTokens": 327,
+      "OutputSHA256": "e17a3bd210e0da5eb186e52ed8a65fa23cdc6814c1826d088a69a12e18e76f10",
+      "QualityStatus": "NOT_SCORED",
+      "CorrectFields": null,
+      "FinishReason": null,
+      "Profile": "ctx8k",
+      "Run": 3,
+      "Workload": "long",
+      "Sequence": 21,
+      "Seconds": 12.922,
+      "EnergyJ": 1246.146,
+      "TokensPerJ": 0.41087,
+      "Coverage": 0.946,
+      "GpuSamples": 28,
+      "Error": "",
+      "BeforeTempC": 50.16,
+      "AfterTempC": 52.0,
+      "GPUCapVerified": true,
+      "PeakVRAMMiB": 7657.0,
+      "PeakTemperatureC": 54.09
+    },
+    {
+      "Status": "OK",
+      "Tokens": 512,
+      "PromptTokens": 2797,
+      "ProcessedPromptTokens": 2797,
+      "Generation": 67.11181984928602,
+      "PromptTPS": 499.64790631985824,
+      "DraftTokens": 366,
+      "AcceptedDraftTokens": 327,
+      "OutputSHA256": "e17a3bd210e0da5eb186e52ed8a65fa23cdc6814c1826d088a69a12e18e76f10",
+      "QualityStatus": "NOT_SCORED",
+      "CorrectFields": null,
+      "FinishReason": null,
+      "Profile": "ctx8k",
+      "Run": 4,
+      "Workload": "long",
+      "Sequence": 25,
+      "Seconds": 13.25,
+      "EnergyJ": 1278.03,
+      "TokensPerJ": 0.40062,
+      "Coverage": 0.956,
+      "GpuSamples": 29,
+      "Error": "",
+      "BeforeTempC": 51.44,
+      "AfterTempC": 53.03,
+      "GPUCapVerified": true,
+      "PeakVRAMMiB": 7742.0,
+      "PeakTemperatureC": 55.22
+    },
+    {
+      "Status": "OK",
+      "Tokens": 512,
+      "PromptTokens": 2797,
+      "ProcessedPromptTokens": 2797,
+      "Generation": 55.346438922388586,
+      "PromptTPS": 253.83619823980888,
+      "DraftTokens": 366,
+      "AcceptedDraftTokens": 327,
+      "OutputSHA256": "e17a3bd210e0da5eb186e52ed8a65fa23cdc6814c1826d088a69a12e18e76f10",
+      "QualityStatus": "NOT_SCORED",
+      "CorrectFields": null,
+      "FinishReason": null,
+      "Profile": "ctx16k",
+      "Run": 4,
+      "Workload": "long",
+      "Sequence": 29,
+      "Seconds": 20.297,
+      "EnergyJ": 1907.149,
+      "TokensPerJ": 0.26846,
+      "Coverage": 0.978,
+      "GpuSamples": 43,
+      "Error": "",
+      "BeforeTempC": 51.94,
+      "AfterTempC": 53.78,
+      "GPUCapVerified": true,
+      "PeakVRAMMiB": 7731.0,
+      "PeakTemperatureC": 55.88
+    }
+  ],
+  "module_checks": [
+    {
+      "verified_modules": [
+        "cublas64_13.dll",
+        "cublaslt64_13.dll",
+        "ggml-base.dll",
+        "ggml-cpu.dll",
+        "ggml-cuda.dll",
+        "ggml.dll",
+        "llama-common.dll",
+        "llama-server-impl.dll",
+        "llama-server.exe",
+        "llama.dll",
+        "mtmd.dll"
+      ],
+      "cuda_dependencies": {
+        "cublas64_13.dll": {
+          "bytes": 55212656,
+          "sha256": "db5a1d5a0ed0ef126e005fc7449d3584353aaeb8739a18d716fe74be1254a3da"
+        },
+        "cublaslt64_13.dll": {
+          "bytes": 499102832,
+          "sha256": "ca478e1ea932f883ef4fc284f8f33d910079df4e77f9a2ec38d9b4387795f96f"
+        }
+      }
+    },
+    {
+      "verified_modules": [
+        "cublas64_13.dll",
+        "cublaslt64_13.dll",
+        "ggml-base.dll",
+        "ggml-cpu.dll",
+        "ggml-cuda.dll",
+        "ggml.dll",
+        "llama-common.dll",
+        "llama-server-impl.dll",
+        "llama-server.exe",
+        "llama.dll",
+        "mtmd.dll"
+      ],
+      "cuda_dependencies": {
+        "cublas64_13.dll": {
+          "bytes": 55212656,
+          "sha256": "db5a1d5a0ed0ef126e005fc7449d3584353aaeb8739a18d716fe74be1254a3da"
+        },
+        "cublaslt64_13.dll": {
+          "bytes": 499102832,
+          "sha256": "ca478e1ea932f883ef4fc284f8f33d910079df4e77f9a2ec38d9b4387795f96f"
+        }
+      }
+    },
+    {
+      "verified_modules": [
+        "cublas64_13.dll",
+        "cublaslt64_13.dll",
+        "ggml-base.dll",
+        "ggml-cpu.dll",
+        "ggml-cuda.dll",
+        "ggml.dll",
+        "llama-common.dll",
+        "llama-server-impl.dll",
+        "llama-server.exe",
+        "llama.dll",
+        "mtmd.dll"
+      ],
+      "cuda_dependencies": {
+        "cublas64_13.dll": {
+          "bytes": 55212656,
+          "sha256": "db5a1d5a0ed0ef126e005fc7449d3584353aaeb8739a18d716fe74be1254a3da"
+        },
+        "cublaslt64_13.dll": {
+          "bytes": 499102832,
+          "sha256": "ca478e1ea932f883ef4fc284f8f33d910079df4e77f9a2ec38d9b4387795f96f"
+        }
+      }
+    },
+    {
+      "verified_modules": [
+        "cublas64_13.dll",
+        "cublaslt64_13.dll",
+        "ggml-base.dll",
+        "ggml-cpu.dll",
+        "ggml-cuda.dll",
+        "ggml.dll",
+        "llama-common.dll",
+        "llama-server-impl.dll",
+        "llama-server.exe",
+        "llama.dll",
+        "mtmd.dll"
+      ],
+      "cuda_dependencies": {
+        "cublas64_13.dll": {
+          "bytes": 55212656,
+          "sha256": "db5a1d5a0ed0ef126e005fc7449d3584353aaeb8739a18d716fe74be1254a3da"
+        },
+        "cublaslt64_13.dll": {
+          "bytes": 499102832,
+          "sha256": "ca478e1ea932f883ef4fc284f8f33d910079df4e77f9a2ec38d9b4387795f96f"
+        }
+      }
+    },
+    {
+      "verified_modules": [
+        "cublas64_13.dll",
+        "cublaslt64_13.dll",
+        "ggml-base.dll",
+        "ggml-cpu.dll",
+        "ggml-cuda.dll",
+        "ggml.dll",
+        "llama-common.dll",
+        "llama-server-impl.dll",
+        "llama-server.exe",
+        "llama.dll",
+        "mtmd.dll"
+      ],
+      "cuda_dependencies": {
+        "cublas64_13.dll": {
+          "bytes": 55212656,
+          "sha256": "db5a1d5a0ed0ef126e005fc7449d3584353aaeb8739a18d716fe74be1254a3da"
+        },
+        "cublaslt64_13.dll": {
+          "bytes": 499102832,
+          "sha256": "ca478e1ea932f883ef4fc284f8f33d910079df4e77f9a2ec38d9b4387795f96f"
+        }
+      }
+    },
+    {
+      "verified_modules": [
+        "cublas64_13.dll",
+        "cublaslt64_13.dll",
+        "ggml-base.dll",
+        "ggml-cpu.dll",
+        "ggml-cuda.dll",
+        "ggml.dll",
+        "llama-common.dll",
+        "llama-server-impl.dll",
+        "llama-server.exe",
+        "llama.dll",
+        "mtmd.dll"
+      ],
+      "cuda_dependencies": {
+        "cublas64_13.dll": {
+          "bytes": 55212656,
+          "sha256": "db5a1d5a0ed0ef126e005fc7449d3584353aaeb8739a18d716fe74be1254a3da"
+        },
+        "cublaslt64_13.dll": {
+          "bytes": 499102832,
+          "sha256": "ca478e1ea932f883ef4fc284f8f33d910079df4e77f9a2ec38d9b4387795f96f"
+        }
+      }
+    },
+    {
+      "verified_modules": [
+        "cublas64_13.dll",
+        "cublaslt64_13.dll",
+        "ggml-base.dll",
+        "ggml-cpu.dll",
+        "ggml-cuda.dll",
+        "ggml.dll",
+        "llama-common.dll",
+        "llama-server-impl.dll",
+        "llama-server.exe",
+        "llama.dll",
+        "mtmd.dll"
+      ],
+      "cuda_dependencies": {
+        "cublas64_13.dll": {
+          "bytes": 55212656,
+          "sha256": "db5a1d5a0ed0ef126e005fc7449d3584353aaeb8739a18d716fe74be1254a3da"
+        },
+        "cublaslt64_13.dll": {
+          "bytes": 499102832,
+          "sha256": "ca478e1ea932f883ef4fc284f8f33d910079df4e77f9a2ec38d9b4387795f96f"
+        }
+      }
+    },
+    {
+      "verified_modules": [
+        "cublas64_13.dll",
+        "cublaslt64_13.dll",
+        "ggml-base.dll",
+        "ggml-cpu.dll",
+        "ggml-cuda.dll",
+        "ggml.dll",
+        "llama-common.dll",
+        "llama-server-impl.dll",
+        "llama-server.exe",
+        "llama.dll",
+        "mtmd.dll"
+      ],
+      "cuda_dependencies": {
+        "cublas64_13.dll": {
+          "bytes": 55212656,
+          "sha256": "db5a1d5a0ed0ef126e005fc7449d3584353aaeb8739a18d716fe74be1254a3da"
+        },
+        "cublaslt64_13.dll": {
+          "bytes": 499102832,
+          "sha256": "ca478e1ea932f883ef4fc284f8f33d910079df4e77f9a2ec38d9b4387795f96f"
+        }
+      }
+    }
+  ]
+}

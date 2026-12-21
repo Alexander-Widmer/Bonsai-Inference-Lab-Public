@@ -1,0 +1,21 @@
+{
+  "schema": 8,
+  "mode": "offline-memory-scheduling-audit",
+  "v7_session": "2026-12-17_20-22-27",
+  "fast_session": "2026-12-17_20-08-38",
+  "slow_session": "2026-12-17_20-10-24",
+  "sources": [
+    {
+      "session": "2026-12-17_20-08-38",
+      "sqlite_sha256": "b92b816d7508606b889982a4a449a643eb733296987f20c88cb1c3c50f7c46ea",
+      "nsys_rep_sha256": "ee633c905ef04143a95ef4489f8687d5b51302059b14173c62283252277fe818"
+    },
+    {
+      "session": "2026-12-17_20-10-24",
+      "sqlite_sha256": "236a991040462522cd5e759d742b1d488fa77775c5a684dab4078614a6a71f00",
+      "nsys_rep_sha256": "a672d827635bdccd17c75a47fd9f3470decd5a0878e3048839f28e9941827e3f"
+    }
+  ],
+  "v7_summary_sha256": "f20610bf4578a29685e01aa84de6f5291c06192aab94e307e5779c9fdcf503c9",
+  "scope": "existing read-only full traces; no GPU work; event inventory not proof of residency"
+}

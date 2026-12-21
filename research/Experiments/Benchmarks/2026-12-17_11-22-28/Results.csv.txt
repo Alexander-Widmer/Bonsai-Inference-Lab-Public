@@ -1,0 +1,3 @@
+Model,Run,StartedUtc,EndedUtc,PromptTokens,CompletionTokens,DurationSeconds,EndToEndTokensPerSecond,GenerationTokensPerSecond,PromptTokensPerSecond,FinishReason,CorrectFields,TotalFields,QualityPercent,QualityStatus,GpuSamples,GpuActiveSamples,GpuMode,GpuStatus,GpuMaxGapSeconds,GpuError,Status,Error
+Bonsai-2.5-27B-Vision,1,2026-12-17T10:22:38.021868+00:00,2026-12-17T10:22:57.951594+00:00,1379,597,19.93,29.95,51.60205774460739,166.55142531907762,stop,17,17,100.0,PASS,20,20,STREAM,OK,1.016,,OK,
+Bonsai-2.5-27B-MTP-Vision,1,2026-12-17T10:23:09.887272+00:00,2026-12-17T10:23:21.451658+00:00,1379,597,11.565,51.62,88.7462066952759,290.63848997813574,stop,17,17,100.0,PASS,12,12,STREAM,OK,1.016,,OK,

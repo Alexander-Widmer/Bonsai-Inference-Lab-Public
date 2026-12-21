@@ -1,0 +1,19 @@
+# V9 — static SM_86 PTQ1_0 binary audit
+
+Source V8: 2026-12-17_20-31-31; matched SM_86 DLL SHA-256: bc6b31d699e502f404803c1e8efa5e94745985bbe0524fc5d5ff8cc95c9d2828.
+Source revision identified from reported build; no runtime was started.
+
+| Variant | Trace REG | Resource records / alternatives | SASS records / alternatives | Static slots | Status | Slow/fast |
+|---|---:|---:|---:|---:|---|---:|
+| ptq3-4-false-false | [164] | 2 / 1 | 2 / 1 | 2264 | REPEATED_SAME_OBSERVED_RECORDS | 0.747 |
+| ptq3-4-true-false | [160] | 2 / 1 | 2 / 1 | 2448 | REPEATED_SAME_OBSERVED_RECORDS | 0.759 |
+| ptq3-4-true-true | [168] | 2 / 1 | 2 / 1 | 4304 | REPEATED_SAME_OBSERVED_RECORDS | 2.638 |
+| ptq4-4-false-false | [168] | 2 / 1 | 2 / 1 | 2472 | REPEATED_SAME_OBSERVED_RECORDS | 0.949 |
+| ptq4-4-true-false | [168] | 2 / 1 | 2 / 1 | 2680 | REPEATED_SAME_OBSERVED_RECORDS | 0.975 |
+| ptq4-4-true-true | [168] | 2 / 1 | 2 / 1 | 4984 | REPEATED_SAME_OBSERVED_RECORDS | 9.349 |
+
+Matching uses four encoded template arguments and at least one static register/shared memory resource match per variant. Full parameter ABI was not demangled.
+Repeated identical observed resource records and full normalized disassembly text are counted, not discarded. Distinct candidate bodies/resources, different symbols, or mismatching counts/missing symbol bodies remain ambiguous. No per-cubin or loaded-module identity is inferred.
+The source identifies ncols, ROWS, has_fusion and has_gate. A gate adds a second dot-product path and shared partials. The binary includes static paths even when not taken at runtime.
+Opcode histograms count static slots, including predicated instructions and padding/NOPs. They are not dynamic execution counts, memory traffic, stalls or occupancy measurements.
+Static stack/local resource metadata alone does not prove runtime spilling. Raw SASS and resource tool output remain private. No causal conclusion about fast/slow behavior.

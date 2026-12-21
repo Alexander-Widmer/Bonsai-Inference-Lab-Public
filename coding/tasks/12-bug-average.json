@@ -1,0 +1,14 @@
+{
+  "id": "12-bug-average",
+  "category": "Bugfix",
+  "description": "Fix the starter: return arithmetic mean as double, empty => 0, avoid overflow for int inputs.",
+  "signature": "public static double Solve(int[] values)",
+  "reference": "return values.Length==0?0:values.Average(x=>(double)x);",
+  "checks": [
+    "Solution.Solve(new[]{1,2})==1.5",
+    "Solution.Solve(Array.Empty<int>())==0",
+    "Solution.Solve(new[]{int.MaxValue,int.MaxValue})==int.MaxValue",
+    "Solution.Solve(new[]{-3,1})==-1"
+  ],
+  "starter": "return values.Sum()/values.Length;"
+}

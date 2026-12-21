@@ -1,0 +1,61 @@
+# CUDA profiling V6
+
+Tool: systems; workload: short; draft max: 2.
+
+Scope: cold server startup, native completion and idle until capture expires; not V5 timing. Not a throughput benchmark.
+Target: server. Capture seconds: 90.
+Explicit MTP initialization log marker seen: False; absence is inconclusive, not proof of MTP activation.
+GPU kernel duration sums can overlap; shares are of summed durations, not wall time.
+Nsight Compute replays selected launches; no comparison of instrumented t/s with V5.
+
+CUDA graph granularity: node. Graph-level captures omit underlying graph node activities; node tracing can increase overhead.
+Native completion evidence: {'completion_tokens': 256, 'prompt_tokens': 20, 'prompt_ms': 583.132, 'prompt_tokens_per_second': 34.29755184074961, 'generation_ms': 5887.2, 'generation_tokens_per_second': 43.31430900937628, 'draft_tokens': 234, 'accepted_draft_tokens': 137, 'output_sha256': '3faab2118cff72dfc7b0675ae592f49ba8955f40351fd510a48410e93ac19cde', 'request_wall_seconds': 6.5}
+
+## cuda_gpu_kern_sum
+
+| Name | Calls | Total ms | Share % |
+|---|---:|---:|---:|
+| void mul_mat_vec_ptq1_0_pt<(int)3, (int)4, (bool)1, (bool)1>(const void *, const void *, ggml_cuda_mm_fusion_args_device, float *, int, int, int, int, int, int, uint3, uint3, bool, const char *, int, int) | 7488 | 3244.383 | 54.04 |
+| void mul_mat_vec_ptq1_0_pt<(int)3, (int)4, (bool)1, (bool)0>(const void *, const void *, ggml_cuda_mm_fusion_args_device, float *, int, int, int, int, int, int, uint3, uint3, bool, const char *, int, int) | 14976 | 795.569 | 13.25 |
+| void mul_mat_vec_ptq1_0_pt<(int)3, (int)4, (bool)0, (bool)0>(const void *, const void *, ggml_cuda_mm_fusion_args_device, float *, int, int, int, int, int, int, uint3, uint3, bool, const char *, int, int) | 16965 | 575.187 | 9.58 |
+| void mul_mat_vec_ptq1_0_pt<(int)4, (int)4, (bool)1, (bool)1>(const void *, const void *, ggml_cuda_mm_fusion_args_device, float *, int, int, int, int, int, int, uint3, uint3, bool, const char *, int, int) | 64 | 354.578 | 5.91 |
+| void gated_delta_net_cuda<(int)128, (bool)0, (bool)1, (bool)1, (bool)0>(const float *, const float *, const float *, const float *, const float *, const float *, const float *, const float *, float *, float *, long long, long long, long long, long long, long long, long long, long long, long long, long long, long long, long long, long long, uint3, uint3, float, long long, int, const int *, long long) | 5808 | 198.137 | 3.30 |
+| void mul_mat_vec_ptq1_0_pt<(int)1, (int)1, (bool)0, (bool)0>(const void *, const void *, ggml_cuda_mm_fusion_args_device, float *, int, int, int, int, int, int, uint3, uint3, bool, const char *, int, int) | 381 | 169.254 | 2.82 |
+| void fwht_quantize_q8_1<(int)1024, (int)512, (ggml_cuda_q8_1_layout)2, float, (bool)1>(const T4 *, const float *, void *, long long, long long, unsigned int, uint3, float) | 31074 | 102.214 | 1.70 |
+| void rms_norm_f32<(int)1024, (int)4, (bool)1, (bool)1, (bool)0, (bool)0>(const float *, float *, int, int, int, long long, long long, long long, float, const float *, long long, long long, long long, uint3, uint3, uint3, uint3, const float *, long long, long long, long long, uint3, uint3, uint3, uint3, float) | 16427 | 64.784 | 1.08 |
+| void mul_mat_vec_f<float, float, (int)3, (int)256, (bool)0, (bool)0>(const T1 *, const float *, const int *, ggml_cuda_mm_fusion_args_device, float *, int, uint3, int, int, int, uint3, int, int, int, uint3, int, int, int, int) | 5616 | 53.006 | 0.88 |
+| void mul_mat_q<(ggml_type)143, (int)16, (bool)0, (ggml_prec)30, (bool)0>(const char *, const char *, const int *, const int *, const int *, float *, float *, const float *, ggml_glu_op, float, uint3, int, int, int, int, int, uint3, uint3, int, int, int, uint3, uint3, int, int, int, uint3) | 400 | 48.292 | 0.80 |
+| void flash_attn_ext_f16<(int)256, (int)256, (int)8, (int)8, (bool)0, (bool)0, (bool)0, (ggml_type)8>(const char *, const char *, const char *, const char *, const char *, const int *, float *, float2 *, float, float, float, float, unsigned int, float, int, uint3, int, int, int, int, int, int, int, int, int, int, int, long long, int, int, long long, int, int, int, int, int, long long) | 1904 | 43.392 | 0.72 |
+| void mul_mat_vec_q<(ggml_type)2, (int)4, (bool)0, (bool)0, (bool)0, (bool)0, (bool)0, (bool)0>(const void *, const void *, const int *, ggml_cuda_mm_fusion_args_device, float *, unsigned int, uint3, unsigned int, unsigned int, unsigned int, uint3, unsigned int, unsigned int, unsigned int, uint3, unsigned int, unsigned int, unsigned int, unsigned int) | 456 | 43.264 | 0.72 |
+| void mul_mat_vec_q<(ggml_type)2, (int)1, (bool)1, (bool)1, (bool)0, (bool)0, (bool)0, (bool)0>(const void *, const void *, const int *, ggml_cuda_mm_fusion_args_device, float *, unsigned int, uint3, unsigned int, unsigned int, unsigned int, uint3, unsigned int, unsigned int, unsigned int, uint3, unsigned int, unsigned int, unsigned int, unsigned int) | 118 | 32.951 | 0.55 |
+| void ssm_conv_gdn_fused_f32<(int)4>(const float *, const int *, long long, const float *, long long, long long, const float *, int, float *, ggml_cuda_gdn_conv_snaps, int, float *, float *, int, int, int, float) | 5808 | 27.022 | 0.45 |
+| void mul_mat_vec_q<(ggml_type)2, (int)2, (bool)0, (bool)0, (bool)0, (bool)0, (bool)0, (bool)0>(const void *, const void *, const int *, ggml_cuda_mm_fusion_args_device, float *, unsigned int, uint3, unsigned int, unsigned int, unsigned int, uint3, unsigned int, unsigned int, unsigned int, uint3, unsigned int, unsigned int, unsigned int, unsigned int) | 296 | 22.902 | 0.38 |
+
+## cuda_api_sum
+
+| Name | Calls | Total ms | Share % |
+|---|---:|---:|---:|
+| cudaStreamSynchronize | 7051 | 5871.005 | 73.91 |
+| cudaMemcpyAsync | 5488 | 1529.120 | 19.25 |
+| cudaGraphLaunch | 1375 | 230.602 | 2.90 |
+| cudaLaunchKernel | 11607 | 151.129 | 1.90 |
+| cudaMemGetInfo | 22 | 77.065 | 0.97 |
+| cudaMallocHost | 11 | 30.319 | 0.38 |
+| cuLibraryLoadData | 7 | 16.351 | 0.21 |
+| cudaFreeHost | 7 | 9.589 | 0.12 |
+| cudaMalloc | 16 | 8.936 | 0.11 |
+| cudaGraphInstantiate | 15 | 7.153 | 0.09 |
+| cudaLaunchKernelExC | 96 | 3.004 | 0.04 |
+| cuKernelGetName | 11607 | 1.936 | 0.02 |
+| cuKernelGetFunction | 96 | 1.931 | 0.02 |
+| cudaFree | 3 | 1.365 | 0.02 |
+| cuLaunchKernel | 96 | 0.891 | 0.01 |
+
+## cuda_gpu_mem_time_sum
+
+| Name | Calls | Total ms | Share % |
+|---|---:|---:|---:|
+| [CUDA memcpy Host-to-Device] | 4450 | 1351.174 | 97.71 |
+| [CUDA memcpy Device-to-Host] | 1038 | 26.623 | 1.93 |
+| [CUDA memset] | 5 | 5.012 | 0.36 |
+

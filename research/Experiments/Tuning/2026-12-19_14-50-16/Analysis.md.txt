@@ -1,0 +1,13 @@
+# V27 — Gate34 draft confidence
+
+| Draft profile | Workload | Mean t/s | Median | Min | Slow (<40) | Tokens/J | Headroom MiB | Exact | WDDM requests |
+|---|---|---:|---:|---:|---:|---:|---:|---|---:|
+| pmin025 | short | 59.26 | 58.33 | 57.45 | 0/4 | 0.6060 | 464 | True | 4/4 |
+| pmin025 | long | 68.48 | 67.67 | 67.01 | 0/4 | 0.4055 | 449 | True | 4/4 |
+| pmin035 | short | 56.71 | 56.65 | 55.80 | 0/4 | 0.5800 | 457 | False | 4/4 |
+| pmin035 | long | 67.87 | 67.76 | 67.16 | 0/4 | 0.4049 | 459 | False | 4/4 |
+
+**EQUIVALENCE_FAILED**; slow runs 0/8 vs 0/8.
+No slow-run exclusions. WDDM process memory is optional and not proof of migration or paging.
+Both profiles retain 16K context. Output hash and token counts must match V23; draft counters may differ by design. V22 evidence remains a prerequisite.
+Same Gate34 DLL, MTP and KV formats; no hardware or production changes.

@@ -1,0 +1,14 @@
+# V35 — gate34seed3 isolated build
+
+No GPU execution or deployment. Gate34 with shared integer seeds for three-column dots. Build baseline V11. Native comparison against Gate34.
+
+| Columns | Fusion | Gate | Registers before / after | Stack bytes before / after |
+|---:|---|---|---:|---:|
+| 3 | False | False | 166 / 167 | 0 / 0 |
+| 3 | True | False | 168 / 165 | 0 / 0 |
+| 3 | True | True | 168 / 168 | 72 / 0 |
+| 4 | False | False | 164 / 164 | 0 / 0 |
+| 4 | True | False | 168 / 168 | 0 / 0 |
+| 4 | True | True | 168 / 168 | 608 / 0 |
+
+The exact six template variants were audited. Static counters are not dynamic dispatch or throughput proof.

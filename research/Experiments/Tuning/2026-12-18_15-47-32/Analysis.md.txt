@@ -1,0 +1,21 @@
+# V16 — Gate34 MTP threshold screening
+
+| P-min | Workload | Mean t/s | Min t/s | All ≥70 | GPU tokens/J | Accepted % | Nonaccepted draft/output | Exact vs baseline |
+|---|---|---:|---:|---|---:|---:|---:|---|
+| 0.10 | long | 63.33 | 63.13 | False | 0.3798 | 87.10 | 0.094 | False |
+| 0.25 | long | 64.45 | 63.90 | False | 0.3843 | 89.34 | 0.076 | True |
+| 0.50 | long | 64.19 | 63.72 | False | 0.3816 | 91.27 | 0.061 | False |
+| 0.10 | short | 54.14 | 53.90 | False | 0.5531 | 63.70 | 0.318 | False |
+| 0.25 | short | 55.67 | 55.21 | False | 0.5682 | 67.29 | 0.275 | True |
+| 0.50 | short | 54.82 | 54.75 | False | 0.5593 | 69.75 | 0.236 | False |
+
+| P-min | Workload | Round 1 delta | Round 2 delta | Mean paired delta |
+|---|---|---:|---:|---:|
+| 0.10 | long | -2.45% | -1.01% | -1.73% |
+| 0.50 | long | -1.67% | +0.87% | -0.40% |
+| 0.10 | short | -3.53% | -1.98% | -2.75% |
+| 0.50 | short | -2.23% | -0.84% | -1.53% |
+
+Warm-up excluded; stability flags are diagnostic, not evidence of equilibrium.
+Draft counters measure tokens, not kernel dispatches. Different output hashes are reported, not silently treated as quality-equivalent.
+GPU energy includes prompt and wall time; no profiling replay or automatic deployment.

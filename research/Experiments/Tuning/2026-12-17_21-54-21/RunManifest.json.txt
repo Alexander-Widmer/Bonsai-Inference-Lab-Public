@@ -1,0 +1,197 @@
+{
+  "schema": 10,
+  "v9_session": "2026-12-17_20-56-56",
+  "power_limit_w": 100,
+  "workload": "short",
+  "tokens": 256,
+  "seed": 42,
+  "temperature": 0,
+  "flags": {
+    "--n-gpu-layers": "99",
+    "--parallel": "1",
+    "--flash-attn": "on",
+    "--cache-type-k": "q8_0",
+    "--cache-type-v": "q8_0",
+    "--spec-type": "draft-mtp",
+    "--spec-draft-type-k": "q4_0",
+    "--spec-draft-type-v": "q4_0",
+    "--ctx-size": "16384",
+    "--spec-draft-n-max": "2",
+    "--spec-draft-window": "2048",
+    "--spec-draft-p-min": "0.00"
+  },
+  "prompt_sha256": "3f75598b43c115e7ff7b12f29cd044854747dce4e8894bf1a04e4d37e43b5fc5",
+  "schedule": [
+    {
+      "target": "control4",
+      "run": 1,
+      "binary_symbol_sha256": "e641b97b863c455a8bc212b579a3b7d0dfb52ec86b88a2fe6ee42d9a2774dea1"
+    },
+    {
+      "target": "gate4",
+      "run": 1,
+      "binary_symbol_sha256": "378eb40dffaa2f98b76b84be942a2d4101b753f04774ab60f2e2878cf5d15b5c"
+    },
+    {
+      "target": "control4",
+      "run": 2,
+      "binary_symbol_sha256": "e641b97b863c455a8bc212b579a3b7d0dfb52ec86b88a2fe6ee42d9a2774dea1"
+    },
+    {
+      "target": "gate4",
+      "run": 2,
+      "binary_symbol_sha256": "378eb40dffaa2f98b76b84be942a2d4101b753f04774ab60f2e2878cf5d15b5c"
+    }
+  ],
+  "launch_skip": 0,
+  "launch_count": 1,
+  "max_attempt_seconds": 300,
+  "clock_control": "none",
+  "cache_control": "none",
+  "pipeline_boost_state": "dynamic",
+  "graph_profiling": "node",
+  "replay_mode": "kernel",
+  "required_metrics": [
+    "l1tex__t_sectors_pipe_lsu_mem_local_op_ld.sum",
+    "l1tex__t_sectors_pipe_lsu_mem_local_op_st.sum",
+    "gpu__time_duration.sum"
+  ],
+  "optional_metrics": [
+    "sm__warps_active.avg.pct_of_peak_sustained_active",
+    "sm__throughput.avg.pct_of_peak_sustained_elapsed",
+    "dram__throughput.avg.pct_of_peak_sustained_elapsed",
+    "dram__bytes_read.sum",
+    "dram__bytes_write.sum",
+    "l1tex__t_sector_hit_rate.pct",
+    "lts__t_sector_hit_rate.pct",
+    "smsp__warp_issue_stalled_long_scoreboard_per_warp_active.pct",
+    "smsp__warp_issue_stalled_short_scoreboard_per_warp_active.pct",
+    "smsp__warp_issue_stalled_wait_per_warp_active.pct"
+  ],
+  "scope": "one matching invocation per fresh server; stop after collection; no full completion or decode phase claim",
+  "v9_summary_sha256": "779d886925e1f0d1bd80aba5796dd91e6b3427c15198da5e908a6811538288c2",
+  "source_trace_sessions": [
+    "2026-12-17_20-08-38",
+    "2026-12-17_20-10-24"
+  ],
+  "expected_artifacts": {
+    "llama-server.exe": {
+      "bytes": 10752,
+      "sha256": "821120fd5b265116d1bd09195892c0fe93122210253d16cc5b8ec57b43454c03"
+    },
+    "llama-server-impl.dll": {
+      "bytes": 8279040,
+      "sha256": "6487947aa993bfa2865f2088345b5529b09c62efb8e93e9ccb7335da6ca4040c"
+    },
+    "llama.dll": {
+      "bytes": 3181568,
+      "sha256": "802d5f39560466faef691ad9ec679a80b77a964c48724f2016c29e265646a2a8"
+    },
+    "ggml-cuda.dll": {
+      "bytes": 226528768,
+      "sha256": "bc6b31d699e502f404803c1e8efa5e94745985bbe0524fc5d5ff8cc95c9d2828"
+    },
+    "Ternary-Bonsai-2.5-27B-PTQ1_0-mtp.gguf": {
+      "bytes": 6232818944,
+      "sha256": "e0fc5f3d47b9c926d52677d303b19df356a2376614b3e1cb9973865fc04ca431"
+    }
+  },
+  "expected_shapes": {
+    "gate4": {
+      "shapes": [
+        {
+          "gridX": 1451,
+          "gridY": 1,
+          "gridZ": 1,
+          "blockX": 128,
+          "blockY": 1,
+          "blockZ": 1,
+          "registersPerThread": 168,
+          "staticSharedMemory": 0,
+          "dynamicSharedMemory": 15744
+        }
+      ],
+      "v9_static_resources": {
+        "REG": 168,
+        "STACK": 608,
+        "SHARED": 0,
+        "LOCAL": 0,
+        "CONSTANT[2]": 48,
+        "CONSTANT[0]": 528,
+        "TEXTURE": 0,
+        "SURFACE": 0,
+        "SAMPLER": 0
+      },
+      "v9_slots": 4984,
+      "v9_ldl": 191,
+      "v9_stl": 158
+    },
+    "control4": {
+      "shapes": [
+        {
+          "gridX": 640,
+          "gridY": 1,
+          "gridZ": 1,
+          "blockX": 128,
+          "blockY": 1,
+          "blockZ": 1,
+          "registersPerThread": 168,
+          "staticSharedMemory": 0,
+          "dynamicSharedMemory": 6272
+        },
+        {
+          "gridX": 1280,
+          "gridY": 1,
+          "gridZ": 1,
+          "blockX": 128,
+          "blockY": 1,
+          "blockZ": 1,
+          "registersPerThread": 168,
+          "staticSharedMemory": 0,
+          "dynamicSharedMemory": 8768
+        }
+      ],
+      "v9_static_resources": {
+        "REG": 168,
+        "STACK": 0,
+        "SHARED": 0,
+        "LOCAL": 0,
+        "CONSTANT[0]": 528,
+        "TEXTURE": 0,
+        "SURFACE": 0,
+        "SAMPLER": 0
+      },
+      "v9_slots": 2680,
+      "v9_ldl": 0,
+      "v9_stl": 0
+    }
+  },
+  "source_runtime_version": "version: 0.7.0-dev (build 12303, commit ba8becbe8)\nbuilt with MSVC 19.44.35230.0 for Windows AMD64",
+  "parser_revision": "v10.2-windows-csv",
+  "gpu": {
+    "index": "0",
+    "name": "NVIDIA GeForce RTX 3060 Ti",
+    "driver": "621.24",
+    "power_limit_w": 100.0,
+    "vram_mib": 8192.0
+  },
+  "removed_environment_keys": [],
+  "tool_version": "NVIDIA (R) Nsight Compute Command Line Profiler\nCopyright (c) 2018-2026 NVIDIA Corporation\nVersion 2026.4.0.0 (build 39012641) (public-release)",
+  "metrics_collected": [
+    "l1tex__t_sectors_pipe_lsu_mem_local_op_ld.sum",
+    "l1tex__t_sectors_pipe_lsu_mem_local_op_st.sum",
+    "gpu__time_duration.sum",
+    "sm__warps_active.avg.pct_of_peak_sustained_active",
+    "sm__throughput.avg.pct_of_peak_sustained_elapsed",
+    "dram__throughput.avg.pct_of_peak_sustained_elapsed",
+    "dram__bytes_read.sum",
+    "dram__bytes_write.sum",
+    "l1tex__t_sector_hit_rate.pct",
+    "lts__t_sector_hit_rate.pct",
+    "smsp__warp_issue_stalled_long_scoreboard_per_warp_active.pct",
+    "smsp__warp_issue_stalled_short_scoreboard_per_warp_active.pct",
+    "smsp__warp_issue_stalled_wait_per_warp_active.pct"
+  ],
+  "metrics_not_advertised": [],
+  "runtime_version": "version: 0.7.0-dev (build 12303, commit ba8becbe8)\nbuilt with MSVC 19.44.35230.0 for Windows AMD64"
+}

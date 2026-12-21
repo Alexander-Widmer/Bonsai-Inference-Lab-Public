@@ -1,0 +1,18 @@
+# V11 — isolated SM86 source reference
+
+Build and static audit only. No model loading, profiling or performance measurement.
+
+Source: `ba8becbe83fc7026ead9775f9f9696b576f64417`; elapsed build pipeline: 1566.8 s.
+
+| Variant | REG | Stack bytes | Observations |
+|---|---:|---:|---:|
+| ptq3-4-false-false | 166 | 0 | 2 |
+| ptq3-4-true-false | 168 | 0 | 2 |
+| ptq3-4-true-true | 168 | 72 | 2 |
+| ptq4-4-false-false | 164 | 0 | 2 |
+| ptq4-4-true-false | 168 | 0 | 2 |
+| ptq4-4-true-true | 168 | 608 | 2 |
+
+Different toolchain and build configuration: not a bit-identical reconstruction.
+Static stack allocation is not proof of actual register spill traffic.
+No deployment; runtime correctness and speed are untested.

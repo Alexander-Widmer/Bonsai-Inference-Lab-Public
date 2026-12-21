@@ -1,0 +1,94 @@
+# V10 — bounded PTQ hardware counters
+
+Instrumented single-launch samples; not a throughput or full-completion benchmark.
+The request is intentionally interrupted after collecting one matching invocation.
+Geometry/resource metadata is checked against V7 and the full symbol against V9.
+Kernel replay may perturb timing and cache state; no fast/slow trace classification.
+Local-memory sectors are measured traffic, not proof of register spilling or shared GPU RAM.
+Other launch shapes or live arguments may differ. WDDM scheduling/residency is not measured.
+Optional counters not advertised: none
+
+## control4 / round 1
+
+Launch: {'gridX': 640, 'gridY': 1, 'gridZ': 1, 'blockX': 128, 'blockY': 1, 'blockZ': 1, 'registersPerThread': 168, 'staticSharedMemory': 0, 'dynamicSharedMemory': 6272}
+Request status: INTERRUPTED_BY_PROFILER_OR_TRANSPORT
+
+| Metric | Value | Unit |
+|---|---:|---|
+| l1tex__t_sectors_pipe_lsu_mem_local_op_ld.sum | 0.0 | sector |
+| l1tex__t_sectors_pipe_lsu_mem_local_op_st.sum | 0.0 | sector |
+| gpu__time_duration.sum | 36928.0 | ns |
+| sm__warps_active.avg.pct_of_peak_sustained_active | 20.1 | % |
+| sm__throughput.avg.pct_of_peak_sustained_elapsed | 42.97 | % |
+| dram__throughput.avg.pct_of_peak_sustained_elapsed | 45.05 | % |
+| dram__bytes_read.sum | 7037312.0 | byte |
+| dram__bytes_write.sum | 191872.0 | byte |
+| l1tex__t_sector_hit_rate.pct | 88.84 | % |
+| lts__t_sector_hit_rate.pct | 32.54 | % |
+| smsp__warp_issue_stalled_long_scoreboard_per_warp_active.pct | 14.28 | % |
+| smsp__warp_issue_stalled_short_scoreboard_per_warp_active.pct | 0.23 | % |
+| smsp__warp_issue_stalled_wait_per_warp_active.pct | 15.56 | % |
+
+## gate4 / round 1
+
+Launch: {'gridX': 1451, 'gridY': 1, 'gridZ': 1, 'blockX': 128, 'blockY': 1, 'blockZ': 1, 'registersPerThread': 168, 'staticSharedMemory': 0, 'dynamicSharedMemory': 15744}
+Request status: INTERRUPTED_BY_PROFILER_OR_TRANSPORT
+
+| Metric | Value | Unit |
+|---|---:|---|
+| l1tex__t_sectors_pipe_lsu_mem_local_op_ld.sum | 4200645.0 | sector |
+| l1tex__t_sectors_pipe_lsu_mem_local_op_st.sum | 3482400.0 | sector |
+| gpu__time_duration.sum | 623872.0 | ns |
+| sm__warps_active.avg.pct_of_peak_sustained_active | 24.65 | % |
+| sm__throughput.avg.pct_of_peak_sustained_elapsed | 15.42 | % |
+| dram__throughput.avg.pct_of_peak_sustained_elapsed | 85.1 | % |
+| dram__bytes_read.sum | 121963392.0 | byte |
+| dram__bytes_write.sum | 108877184.0 | byte |
+| l1tex__t_sector_hit_rate.pct | 52.91 | % |
+| lts__t_sector_hit_rate.pct | 63.72 | % |
+| smsp__warp_issue_stalled_long_scoreboard_per_warp_active.pct | 77.9 | % |
+| smsp__warp_issue_stalled_short_scoreboard_per_warp_active.pct | 0.31 | % |
+| smsp__warp_issue_stalled_wait_per_warp_active.pct | 3.9 | % |
+
+## control4 / round 2
+
+Launch: {'gridX': 640, 'gridY': 1, 'gridZ': 1, 'blockX': 128, 'blockY': 1, 'blockZ': 1, 'registersPerThread': 168, 'staticSharedMemory': 0, 'dynamicSharedMemory': 6272}
+Request status: INTERRUPTED_BY_PROFILER_OR_TRANSPORT
+
+| Metric | Value | Unit |
+|---|---:|---|
+| l1tex__t_sectors_pipe_lsu_mem_local_op_ld.sum | 0.0 | sector |
+| l1tex__t_sectors_pipe_lsu_mem_local_op_st.sum | 0.0 | sector |
+| gpu__time_duration.sum | 31520.0 | ns |
+| sm__warps_active.avg.pct_of_peak_sustained_active | 20.16 | % |
+| sm__throughput.avg.pct_of_peak_sustained_elapsed | 39.15 | % |
+| dram__throughput.avg.pct_of_peak_sustained_elapsed | 53.09 | % |
+| dram__bytes_read.sum | 7044224.0 | byte |
+| dram__bytes_write.sum | 227968.0 | byte |
+| l1tex__t_sector_hit_rate.pct | 88.59 | % |
+| lts__t_sector_hit_rate.pct | 34.56 | % |
+| smsp__warp_issue_stalled_long_scoreboard_per_warp_active.pct | 21.16 | % |
+| smsp__warp_issue_stalled_short_scoreboard_per_warp_active.pct | 0.21 | % |
+| smsp__warp_issue_stalled_wait_per_warp_active.pct | 14.19 | % |
+
+## gate4 / round 2
+
+Launch: {'gridX': 1451, 'gridY': 1, 'gridZ': 1, 'blockX': 128, 'blockY': 1, 'blockZ': 1, 'registersPerThread': 168, 'staticSharedMemory': 0, 'dynamicSharedMemory': 15744}
+Request status: INTERRUPTED_BY_PROFILER_OR_TRANSPORT
+
+| Metric | Value | Unit |
+|---|---:|---|
+| l1tex__t_sectors_pipe_lsu_mem_local_op_ld.sum | 4200645.0 | sector |
+| l1tex__t_sectors_pipe_lsu_mem_local_op_st.sum | 3482400.0 | sector |
+| gpu__time_duration.sum | 578304.0 | ns |
+| sm__warps_active.avg.pct_of_peak_sustained_active | 24.63 | % |
+| sm__throughput.avg.pct_of_peak_sustained_elapsed | 15.79 | % |
+| dram__throughput.avg.pct_of_peak_sustained_elapsed | 90.11 | % |
+| dram__bytes_read.sum | 117645056.0 | byte |
+| dram__bytes_write.sum | 108940416.0 | byte |
+| l1tex__t_sector_hit_rate.pct | 52.62 | % |
+| lts__t_sector_hit_rate.pct | 62.51 | % |
+| smsp__warp_issue_stalled_long_scoreboard_per_warp_active.pct | 78.88 | % |
+| smsp__warp_issue_stalled_short_scoreboard_per_warp_active.pct | 0.34 | % |
+| smsp__warp_issue_stalled_wait_per_warp_active.pct | 3.86 | % |
+

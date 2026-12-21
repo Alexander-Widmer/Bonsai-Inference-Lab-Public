@@ -1,0 +1,943 @@
+{
+  "kind": "cuda-offline-v8",
+  "data": {
+    "fast": {
+      "kernel_timeline": {
+        "first_relative_ns": 0,
+        "last_relative_ns": 5114689960,
+        "span_ns": 5114689960,
+        "union_ns": 4282164495,
+        "gap_ns": 832525465,
+        "merged_intervals": 90689
+      },
+      "targets": {
+        "ptq4-4-true-true": {
+          "first_relative_ns": 541401697,
+          "last_relative_ns": 599791707,
+          "span_ns": 58390010,
+          "union_ns": 37924935,
+          "gap_ns": 20465075,
+          "merged_intervals": 64
+        },
+        "ptq3-4-true-true": {
+          "first_relative_ns": 624699137,
+          "last_relative_ns": 5060610305,
+          "span_ns": 4435911168,
+          "union_ns": 1229918753,
+          "gap_ns": 3205992415,
+          "merged_intervals": 7488
+        }
+      },
+      "inventory": {
+        "CUDA_GPU_MEMORY_USAGE_EVENTS": {
+          "status": "NOT_RECORDED_OR_EXPORTED",
+          "rows": null
+        },
+        "CUDA_UM_CPU_PAGE_FAULT_EVENTS": {
+          "status": "NOT_RECORDED_OR_EXPORTED",
+          "rows": null
+        },
+        "CUDA_UM_GPU_PAGE_FAULT_EVENTS": {
+          "status": "NOT_RECORDED_OR_EXPORTED",
+          "rows": null
+        },
+        "CUPTI_ACTIVITY_KIND_DRIVER": {
+          "status": "NOT_RECORDED_OR_EXPORTED",
+          "rows": null
+        },
+        "CUPTI_ACTIVITY_KIND_MEMCPY": {
+          "status": "RECORDED_ROWS",
+          "rows": 5488,
+          "columns": [
+            "bytes",
+            "contextId",
+            "copyCount",
+            "copyKind",
+            "correlationId",
+            "deprecatedSrcId",
+            "deviceId",
+            "dstContextId",
+            "dstDeviceId",
+            "dstKind",
+            "end",
+            "globalPid",
+            "graphId",
+            "graphNodeId",
+            "greenContextId",
+            "migrationCause",
+            "sourceGraphId",
+            "sourceGraphNodeId",
+            "srcContextId",
+            "srcDeviceId",
+            "srcKind",
+            "start",
+            "streamId",
+            "virtualAddress"
+          ]
+        },
+        "CUPTI_ACTIVITY_KIND_MEMSET": {
+          "status": "RECORDED_ROWS",
+          "rows": 5,
+          "columns": [
+            "bytes",
+            "contextId",
+            "correlationId",
+            "deviceId",
+            "end",
+            "globalPid",
+            "graphId",
+            "graphNodeId",
+            "greenContextId",
+            "memKind",
+            "sourceGraphId",
+            "sourceGraphNodeId",
+            "start",
+            "streamId",
+            "value"
+          ]
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "status": "RECORDED_ROWS",
+          "rows": 38633,
+          "columns": [
+            "callchainId",
+            "correlationId",
+            "end",
+            "eventClass",
+            "globalTid",
+            "nameId",
+            "returnValue",
+            "start"
+          ]
+        },
+        "CUPTI_ACTIVITY_KIND_SYNCHRONIZATION": {
+          "status": "RECORDED_ROWS",
+          "rows": 7051,
+          "columns": [
+            "contextId",
+            "correlationId",
+            "deprecatedSyncType",
+            "deviceId",
+            "end",
+            "eventId",
+            "eventSyncId",
+            "globalPid",
+            "greenContextId",
+            "start",
+            "streamId",
+            "syncType"
+          ]
+        },
+        "WDDM_DMA_PACKET_START_EVENTS": {
+          "status": "NOT_RECORDED_OR_EXPORTED",
+          "rows": null
+        },
+        "WDDM_DMA_PACKET_STOP_EVENTS": {
+          "status": "NOT_RECORDED_OR_EXPORTED",
+          "rows": null
+        },
+        "WDDM_HW_QUEUE_EVENTS": {
+          "status": "NOT_RECORDED_OR_EXPORTED",
+          "rows": null
+        }
+      },
+      "memcpy": {
+        "status": "RECORDED_ROWS",
+        "groups": [
+          {
+            "category": 1,
+            "timing": {
+              "calls": 4450,
+              "total_ns": 1336312781,
+              "min_ns": 416,
+              "median_ns": 2368.0,
+              "p95_ns": 2712941.20000001,
+              "max_ns": 63098412,
+              "mean_ns": 300295.00696629216
+            },
+            "bytes": 6091907844,
+            "unknown_byte_rows": 0,
+            "migration_cause_codes": {},
+            "overlap": {
+              "ptq4-4-true-true": {
+                "events": 0,
+                "summed_overlap_ns": 0
+              },
+              "ptq3-4-true-true": {
+                "events": 0,
+                "summed_overlap_ns": 0
+              }
+            }
+          },
+          {
+            "category": 2,
+            "timing": {
+              "calls": 1038,
+              "total_ns": 28880318,
+              "min_ns": 1504,
+              "median_ns": 3616.0,
+              "p95_ns": 138297.59999999995,
+              "max_ns": 332831,
+              "mean_ns": 27823.04238921002
+            },
+            "bytes": 520943904,
+            "unknown_byte_rows": 0,
+            "migration_cause_codes": {},
+            "overlap": {
+              "ptq4-4-true-true": {
+                "events": 0,
+                "summed_overlap_ns": 0
+              },
+              "ptq3-4-true-true": {
+                "events": 0,
+                "summed_overlap_ns": 0
+              }
+            }
+          }
+        ],
+        "excluded_api_rows": null
+      },
+      "memset": {
+        "status": "RECORDED_ROWS",
+        "groups": [
+          {
+            "category": null,
+            "timing": {
+              "calls": 5,
+              "total_ns": 5329426,
+              "min_ns": 16672,
+              "median_ns": 1107389,
+              "p95_ns": 1550652.0,
+              "max_ns": 1551612,
+              "mean_ns": 1065885.2
+            },
+            "bytes": 2089582592,
+            "unknown_byte_rows": 0,
+            "migration_cause_codes": null,
+            "overlap": {
+              "ptq4-4-true-true": {
+                "events": 0,
+                "summed_overlap_ns": 0
+              },
+              "ptq3-4-true-true": {
+                "events": 0,
+                "summed_overlap_ns": 0
+              }
+            }
+          }
+        ],
+        "excluded_api_rows": null
+      },
+      "synchronization": {
+        "status": "RECORDED_ROWS",
+        "groups": [
+          {
+            "category": 3,
+            "timing": {
+              "calls": 7051,
+              "total_ns": 4221956692,
+              "min_ns": 245,
+              "median_ns": 573,
+              "p95_ns": 1095413.5,
+              "max_ns": 168252835,
+              "mean_ns": 598774.1727414551
+            },
+            "bytes": null,
+            "unknown_byte_rows": null,
+            "migration_cause_codes": null,
+            "overlap": {
+              "ptq4-4-true-true": {
+                "events": 1,
+                "summed_overlap_ns": 20851181
+              },
+              "ptq3-4-true-true": {
+                "events": 117,
+                "summed_overlap_ns": 1153717443
+              }
+            }
+          }
+        ],
+        "excluded_api_rows": null
+      },
+      "runtime_api": {
+        "status": "RECORDED_ROWS",
+        "groups": [
+          {
+            "category": "cudaFreeHost_v3020",
+            "timing": {
+              "calls": 7,
+              "total_ns": 10211051,
+              "min_ns": 15298,
+              "median_ns": 1664679,
+              "p95_ns": 3111183.099999999,
+              "max_ns": 3410446,
+              "mean_ns": 1458721.5714285714
+            },
+            "bytes": null,
+            "unknown_byte_rows": null,
+            "migration_cause_codes": null,
+            "overlap": {
+              "ptq4-4-true-true": {
+                "events": 0,
+                "summed_overlap_ns": 0
+              },
+              "ptq3-4-true-true": {
+                "events": 0,
+                "summed_overlap_ns": 0
+              }
+            }
+          },
+          {
+            "category": "cudaFree_v3020",
+            "timing": {
+              "calls": 3,
+              "total_ns": 2664606,
+              "min_ns": 2255,
+              "median_ns": 573163,
+              "p95_ns": 1937585.4999999998,
+              "max_ns": 2089188,
+              "mean_ns": 888202
+            },
+            "bytes": null,
+            "unknown_byte_rows": null,
+            "migration_cause_codes": null,
+            "overlap": {
+              "ptq4-4-true-true": {
+                "events": 0,
+                "summed_overlap_ns": 0
+              },
+              "ptq3-4-true-true": {
+                "events": 0,
+                "summed_overlap_ns": 0
+              }
+            }
+          },
+          {
+            "category": "cudaGraphLaunch_v10000",
+            "timing": {
+              "calls": 1375,
+              "total_ns": 215715313,
+              "min_ns": 57078,
+              "median_ns": 156679,
+              "p95_ns": 232161.3,
+              "max_ns": 378485,
+              "mean_ns": 156883.864
+            },
+            "bytes": null,
+            "unknown_byte_rows": null,
+            "migration_cause_codes": null,
+            "overlap": {
+              "ptq4-4-true-true": {
+                "events": 0,
+                "summed_overlap_ns": 0
+              },
+              "ptq3-4-true-true": {
+                "events": 635,
+                "summed_overlap_ns": 52315312
+              }
+            }
+          },
+          {
+            "category": "cudaMallocHost_v3020",
+            "timing": {
+              "calls": 11,
+              "total_ns": 31846416,
+              "min_ns": 13997,
+              "median_ns": 3077583,
+              "p95_ns": 7224775.0,
+              "max_ns": 7261205,
+              "mean_ns": 2895128.727272727
+            },
+            "bytes": null,
+            "unknown_byte_rows": null,
+            "migration_cause_codes": null,
+            "overlap": {
+              "ptq4-4-true-true": {
+                "events": 0,
+                "summed_overlap_ns": 0
+              },
+              "ptq3-4-true-true": {
+                "events": 0,
+                "summed_overlap_ns": 0
+              }
+            }
+          },
+          {
+            "category": "cudaMalloc_v3020",
+            "timing": {
+              "calls": 16,
+              "total_ns": 9677586,
+              "min_ns": 2455,
+              "median_ns": 127961.5,
+              "p95_ns": 2250507.25,
+              "max_ns": 6340576,
+              "mean_ns": 604849.125
+            },
+            "bytes": null,
+            "unknown_byte_rows": null,
+            "migration_cause_codes": null,
+            "overlap": {
+              "ptq4-4-true-true": {
+                "events": 0,
+                "summed_overlap_ns": 0
+              },
+              "ptq3-4-true-true": {
+                "events": 0,
+                "summed_overlap_ns": 0
+              }
+            }
+          },
+          {
+            "category": "cudaMemcpyAsync_v3020",
+            "timing": {
+              "calls": 5488,
+              "total_ns": 1518680022,
+              "min_ns": 3541,
+              "median_ns": 8525.5,
+              "p95_ns": 1898857.2999999851,
+              "max_ns": 63397886,
+              "mean_ns": 276727.40925655974
+            },
+            "bytes": null,
+            "unknown_byte_rows": null,
+            "migration_cause_codes": null,
+            "overlap": {
+              "ptq4-4-true-true": {
+                "events": 0,
+                "summed_overlap_ns": 0
+              },
+              "ptq3-4-true-true": {
+                "events": 101,
+                "summed_overlap_ns": 918413
+              }
+            }
+          },
+          {
+            "category": "cudaMemsetAsync_v3020",
+            "timing": {
+              "calls": 5,
+              "total_ns": 144468,
+              "min_ns": 12470,
+              "median_ns": 22240,
+              "p95_ns": 60599.79999999999,
+              "max_ns": 70130,
+              "mean_ns": 28893.6
+            },
+            "bytes": null,
+            "unknown_byte_rows": null,
+            "migration_cause_codes": null,
+            "overlap": {
+              "ptq4-4-true-true": {
+                "events": 0,
+                "summed_overlap_ns": 0
+              },
+              "ptq3-4-true-true": {
+                "events": 0,
+                "summed_overlap_ns": 0
+              }
+            }
+          },
+          {
+            "category": "cudaStreamSynchronize_v3020",
+            "timing": {
+              "calls": 7051,
+              "total_ns": 4227271590,
+              "min_ns": 414,
+              "median_ns": 913,
+              "p95_ns": 1096263.5,
+              "max_ns": 168255309,
+              "mean_ns": 599527.9520635371
+            },
+            "bytes": null,
+            "unknown_byte_rows": null,
+            "migration_cause_codes": null,
+            "overlap": {
+              "ptq4-4-true-true": {
+                "events": 1,
+                "summed_overlap_ns": 20851181
+              },
+              "ptq3-4-true-true": {
+                "events": 117,
+                "summed_overlap_ns": 1153731713
+              }
+            }
+          }
+        ],
+        "excluded_api_rows": 24677
+      },
+      "driver_api": {
+        "status": "NOT_RECORDED_OR_EXPORTED",
+        "groups": []
+      }
+    },
+    "slow": {
+      "kernel_timeline": {
+        "first_relative_ns": 0,
+        "last_relative_ns": 6778809162,
+        "span_ns": 6778809162,
+        "union_ns": 5996937686,
+        "gap_ns": 781871476,
+        "merged_intervals": 79469
+      },
+      "targets": {
+        "ptq4-4-true-true": {
+          "first_relative_ns": 514138274,
+          "last_relative_ns": 888634333,
+          "span_ns": 374496059,
+          "union_ns": 354577610,
+          "gap_ns": 19918449,
+          "merged_intervals": 64
+        },
+        "ptq3-4-true-true": {
+          "first_relative_ns": 915435361,
+          "last_relative_ns": 6748356972,
+          "span_ns": 5832921611,
+          "union_ns": 3244383330,
+          "gap_ns": 2588538281,
+          "merged_intervals": 7488
+        }
+      },
+      "inventory": {
+        "CUDA_GPU_MEMORY_USAGE_EVENTS": {
+          "status": "NOT_RECORDED_OR_EXPORTED",
+          "rows": null
+        },
+        "CUDA_UM_CPU_PAGE_FAULT_EVENTS": {
+          "status": "NOT_RECORDED_OR_EXPORTED",
+          "rows": null
+        },
+        "CUDA_UM_GPU_PAGE_FAULT_EVENTS": {
+          "status": "NOT_RECORDED_OR_EXPORTED",
+          "rows": null
+        },
+        "CUPTI_ACTIVITY_KIND_DRIVER": {
+          "status": "NOT_RECORDED_OR_EXPORTED",
+          "rows": null
+        },
+        "CUPTI_ACTIVITY_KIND_MEMCPY": {
+          "status": "RECORDED_ROWS",
+          "rows": 5488,
+          "columns": [
+            "bytes",
+            "contextId",
+            "copyCount",
+            "copyKind",
+            "correlationId",
+            "deprecatedSrcId",
+            "deviceId",
+            "dstContextId",
+            "dstDeviceId",
+            "dstKind",
+            "end",
+            "globalPid",
+            "graphId",
+            "graphNodeId",
+            "greenContextId",
+            "migrationCause",
+            "sourceGraphId",
+            "sourceGraphNodeId",
+            "srcContextId",
+            "srcDeviceId",
+            "srcKind",
+            "start",
+            "streamId",
+            "virtualAddress"
+          ]
+        },
+        "CUPTI_ACTIVITY_KIND_MEMSET": {
+          "status": "RECORDED_ROWS",
+          "rows": 5,
+          "columns": [
+            "bytes",
+            "contextId",
+            "correlationId",
+            "deviceId",
+            "end",
+            "globalPid",
+            "graphId",
+            "graphNodeId",
+            "greenContextId",
+            "memKind",
+            "sourceGraphId",
+            "sourceGraphNodeId",
+            "start",
+            "streamId",
+            "value"
+          ]
+        },
+        "CUPTI_ACTIVITY_KIND_RUNTIME": {
+          "status": "RECORDED_ROWS",
+          "rows": 38633,
+          "columns": [
+            "callchainId",
+            "correlationId",
+            "end",
+            "eventClass",
+            "globalTid",
+            "nameId",
+            "returnValue",
+            "start"
+          ]
+        },
+        "CUPTI_ACTIVITY_KIND_SYNCHRONIZATION": {
+          "status": "RECORDED_ROWS",
+          "rows": 7051,
+          "columns": [
+            "contextId",
+            "correlationId",
+            "deprecatedSyncType",
+            "deviceId",
+            "end",
+            "eventId",
+            "eventSyncId",
+            "globalPid",
+            "greenContextId",
+            "start",
+            "streamId",
+            "syncType"
+          ]
+        },
+        "WDDM_DMA_PACKET_START_EVENTS": {
+          "status": "NOT_RECORDED_OR_EXPORTED",
+          "rows": null
+        },
+        "WDDM_DMA_PACKET_STOP_EVENTS": {
+          "status": "NOT_RECORDED_OR_EXPORTED",
+          "rows": null
+        },
+        "WDDM_HW_QUEUE_EVENTS": {
+          "status": "NOT_RECORDED_OR_EXPORTED",
+          "rows": null
+        }
+      },
+      "memcpy": {
+        "status": "RECORDED_ROWS",
+        "groups": [
+          {
+            "category": 1,
+            "timing": {
+              "calls": 4450,
+              "total_ns": 1351174347,
+              "min_ns": 416,
+              "median_ns": 2272.0,
+              "p95_ns": 2763438.8000000003,
+              "max_ns": 63691725,
+              "mean_ns": 303634.6847191011
+            },
+            "bytes": 6091907844,
+            "unknown_byte_rows": 0,
+            "migration_cause_codes": {},
+            "overlap": {
+              "ptq4-4-true-true": {
+                "events": 0,
+                "summed_overlap_ns": 0
+              },
+              "ptq3-4-true-true": {
+                "events": 0,
+                "summed_overlap_ns": 0
+              }
+            }
+          },
+          {
+            "category": 2,
+            "timing": {
+              "calls": 1038,
+              "total_ns": 26623461,
+              "min_ns": 1184,
+              "median_ns": 3136.0,
+              "p95_ns": 140927.99999999994,
+              "max_ns": 206464,
+              "mean_ns": 25648.806358381502
+            },
+            "bytes": 520943904,
+            "unknown_byte_rows": 0,
+            "migration_cause_codes": {},
+            "overlap": {
+              "ptq4-4-true-true": {
+                "events": 0,
+                "summed_overlap_ns": 0
+              },
+              "ptq3-4-true-true": {
+                "events": 0,
+                "summed_overlap_ns": 0
+              }
+            }
+          }
+        ],
+        "excluded_api_rows": null
+      },
+      "memset": {
+        "status": "RECORDED_ROWS",
+        "groups": [
+          {
+            "category": null,
+            "timing": {
+              "calls": 5,
+              "total_ns": 5011604,
+              "min_ns": 17088,
+              "median_ns": 1192733,
+              "p95_ns": 1352073.0,
+              "max_ns": 1354908,
+              "mean_ns": 1002320.8
+            },
+            "bytes": 2089582592,
+            "unknown_byte_rows": 0,
+            "migration_cause_codes": null,
+            "overlap": {
+              "ptq4-4-true-true": {
+                "events": 0,
+                "summed_overlap_ns": 0
+              },
+              "ptq3-4-true-true": {
+                "events": 0,
+                "summed_overlap_ns": 0
+              }
+            }
+          }
+        ],
+        "excluded_api_rows": null
+      },
+      "synchronization": {
+        "status": "RECORDED_ROWS",
+        "groups": [
+          {
+            "category": 3,
+            "timing": {
+              "calls": 7051,
+              "total_ns": 5864800656,
+              "min_ns": 245,
+              "median_ns": 560,
+              "p95_ns": 1031777.5,
+              "max_ns": 301027403,
+              "mean_ns": 831768.6365054603
+            },
+            "bytes": null,
+            "unknown_byte_rows": null,
+            "migration_cause_codes": null,
+            "overlap": {
+              "ptq4-4-true-true": {
+                "events": 1,
+                "summed_overlap_ns": 284086319
+              },
+              "ptq3-4-true-true": {
+                "events": 117,
+                "summed_overlap_ns": 3079206027
+              }
+            }
+          }
+        ],
+        "excluded_api_rows": null
+      },
+      "runtime_api": {
+        "status": "RECORDED_ROWS",
+        "groups": [
+          {
+            "category": "cudaFreeHost_v3020",
+            "timing": {
+              "calls": 7,
+              "total_ns": 9588651,
+              "min_ns": 15075,
+              "median_ns": 1458918,
+              "p95_ns": 2766033.5,
+              "max_ns": 2842826,
+              "mean_ns": 1369807.2857142857
+            },
+            "bytes": null,
+            "unknown_byte_rows": null,
+            "migration_cause_codes": null,
+            "overlap": {
+              "ptq4-4-true-true": {
+                "events": 0,
+                "summed_overlap_ns": 0
+              },
+              "ptq3-4-true-true": {
+                "events": 0,
+                "summed_overlap_ns": 0
+              }
+            }
+          },
+          {
+            "category": "cudaFree_v3020",
+            "timing": {
+              "calls": 3,
+              "total_ns": 1365166,
+              "min_ns": 1889,
+              "median_ns": 636386,
+              "p95_ns": 717840.5,
+              "max_ns": 726891,
+              "mean_ns": 455055.3333333333
+            },
+            "bytes": null,
+            "unknown_byte_rows": null,
+            "migration_cause_codes": null,
+            "overlap": {
+              "ptq4-4-true-true": {
+                "events": 0,
+                "summed_overlap_ns": 0
+              },
+              "ptq3-4-true-true": {
+                "events": 0,
+                "summed_overlap_ns": 0
+              }
+            }
+          },
+          {
+            "category": "cudaGraphLaunch_v10000",
+            "timing": {
+              "calls": 1375,
+              "total_ns": 230601677,
+              "min_ns": 59451,
+              "median_ns": 159856,
+              "p95_ns": 250206.3999999999,
+              "max_ns": 540114,
+              "mean_ns": 167710.31054545456
+            },
+            "bytes": null,
+            "unknown_byte_rows": null,
+            "migration_cause_codes": null,
+            "overlap": {
+              "ptq4-4-true-true": {
+                "events": 0,
+                "summed_overlap_ns": 0
+              },
+              "ptq3-4-true-true": {
+                "events": 875,
+                "summed_overlap_ns": 115002259
+              }
+            }
+          },
+          {
+            "category": "cudaMallocHost_v3020",
+            "timing": {
+              "calls": 11,
+              "total_ns": 30319376,
+              "min_ns": 10588,
+              "median_ns": 3138462,
+              "p95_ns": 6517706.0,
+              "max_ns": 6928022,
+              "mean_ns": 2756306.909090909
+            },
+            "bytes": null,
+            "unknown_byte_rows": null,
+            "migration_cause_codes": null,
+            "overlap": {
+              "ptq4-4-true-true": {
+                "events": 0,
+                "summed_overlap_ns": 0
+              },
+              "ptq3-4-true-true": {
+                "events": 0,
+                "summed_overlap_ns": 0
+              }
+            }
+          },
+          {
+            "category": "cudaMalloc_v3020",
+            "timing": {
+              "calls": 16,
+              "total_ns": 8936237,
+              "min_ns": 2278,
+              "median_ns": 120065.0,
+              "p95_ns": 2038346.75,
+              "max_ns": 6038855,
+              "mean_ns": 558514.8125
+            },
+            "bytes": null,
+            "unknown_byte_rows": null,
+            "migration_cause_codes": null,
+            "overlap": {
+              "ptq4-4-true-true": {
+                "events": 0,
+                "summed_overlap_ns": 0
+              },
+              "ptq3-4-true-true": {
+                "events": 0,
+                "summed_overlap_ns": 0
+              }
+            }
+          },
+          {
+            "category": "cudaMemcpyAsync_v3020",
+            "timing": {
+              "calls": 5488,
+              "total_ns": 1529120269,
+              "min_ns": 3797,
+              "median_ns": 8525.0,
+              "p95_ns": 1826039.0999999992,
+              "max_ns": 63999742,
+              "mean_ns": 278629.78662536445
+            },
+            "bytes": null,
+            "unknown_byte_rows": null,
+            "migration_cause_codes": null,
+            "overlap": {
+              "ptq4-4-true-true": {
+                "events": 2,
+                "summed_overlap_ns": 63468
+              },
+              "ptq3-4-true-true": {
+                "events": 138,
+                "summed_overlap_ns": 1467279
+              }
+            }
+          },
+          {
+            "category": "cudaMemsetAsync_v3020",
+            "timing": {
+              "calls": 5,
+              "total_ns": 177350,
+              "min_ns": 9282,
+              "median_ns": 21424,
+              "p95_ns": 67604.6,
+              "max_ns": 69208,
+              "mean_ns": 35470
+            },
+            "bytes": null,
+            "unknown_byte_rows": null,
+            "migration_cause_codes": null,
+            "overlap": {
+              "ptq4-4-true-true": {
+                "events": 0,
+                "summed_overlap_ns": 0
+              },
+              "ptq3-4-true-true": {
+                "events": 0,
+                "summed_overlap_ns": 0
+              }
+            }
+          },
+          {
+            "category": "cudaStreamSynchronize_v3020",
+            "timing": {
+              "calls": 7051,
+              "total_ns": 5871005386,
+              "min_ns": 420,
+              "median_ns": 901,
+              "p95_ns": 1032724.0,
+              "max_ns": 301041145,
+              "mean_ns": 832648.615231882
+            },
+            "bytes": null,
+            "unknown_byte_rows": null,
+            "migration_cause_codes": null,
+            "overlap": {
+              "ptq4-4-true-true": {
+                "events": 1,
+                "summed_overlap_ns": 284087791
+              },
+              "ptq3-4-true-true": {
+                "events": 117,
+                "summed_overlap_ns": 3079226802
+              }
+            }
+          }
+        ],
+        "excluded_api_rows": 24677
+      },
+      "driver_api": {
+        "status": "NOT_RECORDED_OR_EXPORTED",
+        "groups": []
+      }
+    }
+  }
+}

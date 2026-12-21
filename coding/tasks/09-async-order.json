@@ -1,0 +1,14 @@
+{
+  "id": "09-async-order",
+  "category": "Async",
+  "description": "Invoke all supplied async factories with the given cancellation token before awaiting completion. Return results in input order, propagate failures and cancellation.",
+  "signature": "public static async Task<int[]> Solve(Func<CancellationToken,Task<int>>[] factories,CancellationToken token)",
+  "reference": "return await Task.WhenAll(factories.Select(f=>f(token)));",
+  "checks": [
+    "Seq(Solution.Solve(new Func<CancellationToken,Task<int>>[]{async ct=>{await Task.Delay(20,ct);return 1;},ct=>Task.FromResult(2)},CancellationToken.None).GetAwaiter().GetResult(),new[]{1,2})",
+    "Check(()=>{var gate=new TaskCompletionSource<int>();var task=Solution.Solve(new Func<CancellationToken,Task<int>>[]{ct=>gate.Task,ct=>{gate.SetResult(1);return Task.FromResult(2);}},CancellationToken.None);return Seq(task.WaitAsync(TimeSpan.FromSeconds(2)).GetAwaiter().GetResult(),new[]{1,2});})",
+    "Throws<InvalidOperationException>(()=>Solution.Solve(new Func<CancellationToken,Task<int>>[]{ct=>Task.FromException<int>(new InvalidOperationException())},CancellationToken.None).GetAwaiter().GetResult())",
+    "Solution.Solve(Array.Empty<Func<CancellationToken,Task<int>>>(),CancellationToken.None).GetAwaiter().GetResult().Length==0"
+  ],
+  "starter": null
+}

@@ -1,0 +1,1767 @@
+{
+  "schema": 14,
+  "kind": "cuda-hybrid-comparison-v14",
+  "build_session": "2026-12-17_22-31-12",
+  "build_commit": "b0cb2babb3b6a34b669198df832234cdf02db27a",
+  "revision": "ba8becbe83fc7026ead9775f9f9696b576f64417",
+  "power_limit_w": 100,
+  "flags": {
+    "--n-gpu-layers": "99",
+    "--parallel": "1",
+    "--flash-attn": "on",
+    "--cache-type-k": "q8_0",
+    "--cache-type-v": "q8_0",
+    "--spec-type": "draft-mtp",
+    "--spec-draft-type-k": "q4_0",
+    "--spec-draft-type-v": "q4_0",
+    "--ctx-size": "16384",
+    "--spec-draft-n-max": "2",
+    "--spec-draft-window": "2048",
+    "--spec-draft-p-min": "0.25"
+  },
+  "runs": 4,
+  "text_tokens": 512,
+  "vision_max_tokens": 4096,
+  "backend_only": false,
+  "backend_args": [
+    "test",
+    "-b",
+    "CUDA0",
+    "-o",
+    "MUL_MAT,MUL_MAT_VEC_FUSION",
+    "-p",
+    "^type_a=ptq1_0,type_b=f32,m=67,n=[34],k=(1024|5120|17408),bs=\\[1,1\\],nr=\\[1,1\\],|^type=ptq1_0,glu_op=2,m=[34],n=(100|17408|5120),k=(512|5120|17408),use_id=0,n_mats=1,n_used=1,b=0,with_bias=0,with_gate=1,with_lane_scale=0,batch_dims=\\[1,1\\],skip=0$",
+    "-j",
+    "1"
+  ],
+  "required_backend_shapes": 12,
+  "fixture_sha256": "476855ee8327406b3f31fe58ed8380f8da04ad84e8f6c56fff5e7ba044737d9d",
+  "vision_prompt_sha256": "ad342ab214a60ecfab2dec757c3b68d4df4d05f7d5e8f7d45db994bab61718e5",
+  "text_prompt_sha256": {
+    "short": "3f75598b43c115e7ff7b12f29cd044854747dce4e8894bf1a04e4d37e43b5fc5",
+    "long": "bf27debad95b9bf29f951b9768d161a900a78e87ea56f5cbbf44207d72107850"
+  },
+  "vision_fields": 17,
+  "schedule": [
+    {
+      "sequence": 1,
+      "round": 1,
+      "runtime": "reference",
+      "mode": "text",
+      "workloads": [
+        "short",
+        "long"
+      ]
+    },
+    {
+      "sequence": 2,
+      "round": 1,
+      "runtime": "gate4",
+      "mode": "text",
+      "workloads": [
+        "short",
+        "long"
+      ]
+    },
+    {
+      "sequence": 3,
+      "round": 1,
+      "runtime": "reference",
+      "mode": "vision",
+      "workloads": [
+        "vision"
+      ]
+    },
+    {
+      "sequence": 4,
+      "round": 1,
+      "runtime": "gate4",
+      "mode": "vision",
+      "workloads": [
+        "vision"
+      ]
+    },
+    {
+      "sequence": 5,
+      "round": 2,
+      "runtime": "gate4",
+      "mode": "vision",
+      "workloads": [
+        "vision"
+      ]
+    },
+    {
+      "sequence": 6,
+      "round": 2,
+      "runtime": "reference",
+      "mode": "vision",
+      "workloads": [
+        "vision"
+      ]
+    },
+    {
+      "sequence": 7,
+      "round": 2,
+      "runtime": "gate4",
+      "mode": "text",
+      "workloads": [
+        "short",
+        "long"
+      ]
+    },
+    {
+      "sequence": 8,
+      "round": 2,
+      "runtime": "reference",
+      "mode": "text",
+      "workloads": [
+        "short",
+        "long"
+      ]
+    },
+    {
+      "sequence": 9,
+      "round": 3,
+      "runtime": "reference",
+      "mode": "text",
+      "workloads": [
+        "short",
+        "long"
+      ]
+    },
+    {
+      "sequence": 10,
+      "round": 3,
+      "runtime": "gate4",
+      "mode": "text",
+      "workloads": [
+        "short",
+        "long"
+      ]
+    },
+    {
+      "sequence": 11,
+      "round": 3,
+      "runtime": "reference",
+      "mode": "vision",
+      "workloads": [
+        "vision"
+      ]
+    },
+    {
+      "sequence": 12,
+      "round": 3,
+      "runtime": "gate4",
+      "mode": "vision",
+      "workloads": [
+        "vision"
+      ]
+    },
+    {
+      "sequence": 13,
+      "round": 4,
+      "runtime": "gate4",
+      "mode": "vision",
+      "workloads": [
+        "vision"
+      ]
+    },
+    {
+      "sequence": 14,
+      "round": 4,
+      "runtime": "reference",
+      "mode": "vision",
+      "workloads": [
+        "vision"
+      ]
+    },
+    {
+      "sequence": 15,
+      "round": 4,
+      "runtime": "gate4",
+      "mode": "text",
+      "workloads": [
+        "short",
+        "long"
+      ]
+    },
+    {
+      "sequence": 16,
+      "round": 4,
+      "runtime": "reference",
+      "mode": "text",
+      "workloads": [
+        "short",
+        "long"
+      ]
+    }
+  ],
+  "requests": 24,
+  "sampling": {
+    "temperature": 0,
+    "seed": 42,
+    "top_k": 20,
+    "top_p": 0.95,
+    "min_p": 0,
+    "cache_prompt": false
+  },
+  "production_changes": false,
+  "deploy": false,
+  "reference_session": "2026-12-17_22-31-12",
+  "evidence_session": "2026-12-18_11-55-39",
+  "evidence_commit": "bd5e3a010a509fbfb19cc672ce6703dabfcbcd36",
+  "patch": {
+    "variant": "gate4",
+    "gate_columns": [
+      4
+    ],
+    "original_blobs": {
+      "ggml/src/ggml-cuda/mmvq-ptq1_0.cuh": "577ac774bef1fba836c064c764314bcc477d0d72",
+      "ggml/src/ggml-cuda/mmvq.cu": "c38d961fcf8a0a426b5888e69aaa517a9ea8493f"
+    },
+    "patched_blobs": {
+      "ggml/src/ggml-cuda/mmvq-ptq1_0.cuh": "033ba7e3ebc64f7f4df0f1f32392be28bd08c837",
+      "ggml/src/ggml-cuda/mmvq.cu": "06b933b257bcab7b9854f6a88d877e32838220d1"
+    },
+    "expected_templates": [
+      [
+        3,
+        4,
+        0,
+        0
+      ],
+      [
+        3,
+        4,
+        1,
+        0
+      ],
+      [
+        3,
+        4,
+        1,
+        1
+      ],
+      [
+        4,
+        2,
+        1,
+        1
+      ],
+      [
+        4,
+        4,
+        0,
+        0
+      ],
+      [
+        4,
+        4,
+        1,
+        0
+      ]
+    ]
+  },
+  "candidate_session": "2026-12-18_13-18-50",
+  "runtime_change": "ggml-cuda.dll",
+  "variant": "gate4",
+  "expected_driver": "621.24",
+  "candidate_runtime": "gate4",
+  "gpu": {
+    "index": "0",
+    "name": "NVIDIA GeForce RTX 3060 Ti",
+    "driver": "621.24",
+    "power_limit_w": 100.0,
+    "vram_mib": 8192.0
+  },
+  "model_artifacts": {
+    "Ternary-Bonsai-2.5-27B-PTQ1_0-mtp.gguf": {
+      "bytes": 6232818944,
+      "sha256": "e0fc5f3d47b9c926d52677d303b19df356a2376614b3e1cb9973865fc04ca431"
+    },
+    "Ternary-Bonsai-2.5-27B-mmproj-BF16.gguf": {
+      "bytes": 931145856,
+      "sha256": "e287342d92332fa3577ed1d42e921dac9370c08da58ba9337fa450f6cc76cfd7"
+    }
+  },
+  "runtime_artifacts": {
+    "reference": {
+      "ggml-base.dll": {
+        "bytes": 749056,
+        "sha256": "d93b244d1f6e5e518b9ea48ea8c9d724a290bf6e84ce5939c01f6541e8b6ea1a"
+      },
+      "ggml-cpu.dll": {
+        "bytes": 1211392,
+        "sha256": "8eee8f54e90e89da38d33d68458a924a0acb824a1d57e902b5b49775c662c03e"
+      },
+      "ggml-cuda.dll": {
+        "bytes": 44040704,
+        "sha256": "cb9d1c44eb2cf526ececaeba135dfc5fce4105896ba94bbe1680c051a716c851"
+      },
+      "ggml.dll": {
+        "bytes": 62464,
+        "sha256": "ab5d8aa8f3813a24b2ad2681b310998c26c86c48e503ada3f4224227baac47d4"
+      },
+      "llama-common.dll": {
+        "bytes": 9150464,
+        "sha256": "c9803d686ad39d97693241ab9e2df883446a410e34c1666f2379c029c77f195b"
+      },
+      "llama-server-impl.dll": {
+        "bytes": 3768320,
+        "sha256": "d62ba79d4056f94947af035508b9470aa489eec7798aa0e5e788c1d56142b603"
+      },
+      "llama-server.exe": {
+        "bytes": 10240,
+        "sha256": "3a4ce45c30aeedf51f8f022c8e72044c9095c9e2ed30621f992eeb22927cce45"
+      },
+      "llama.dll": {
+        "bytes": 3183616,
+        "sha256": "f80ff1c63e60f149fc4b58c258c049c71c6dc64a6c1d87cb11259100eebb3b03"
+      },
+      "mtmd.dll": {
+        "bytes": 2733056,
+        "sha256": "f69b58726d48944553cfe19146b9d6a40a9c5b9257ec5c8b33515e5883df90ee"
+      },
+      "test-backend-ops.exe": {
+        "bytes": 1546240,
+        "sha256": "133c9e49c80537cc1225f1414580b227132fd2dce0d8ca354005486b7948a847"
+      }
+    },
+    "gate4": {
+      "ggml-base.dll": {
+        "bytes": 749056,
+        "sha256": "d93b244d1f6e5e518b9ea48ea8c9d724a290bf6e84ce5939c01f6541e8b6ea1a"
+      },
+      "ggml-cpu.dll": {
+        "bytes": 1211392,
+        "sha256": "8eee8f54e90e89da38d33d68458a924a0acb824a1d57e902b5b49775c662c03e"
+      },
+      "ggml-cuda.dll": {
+        "bytes": 44019712,
+        "sha256": "fe2a6df75773ea5f938d22f650c1be96f4c57446f25391f4589f4109c2106532"
+      },
+      "ggml.dll": {
+        "bytes": 62464,
+        "sha256": "ab5d8aa8f3813a24b2ad2681b310998c26c86c48e503ada3f4224227baac47d4"
+      },
+      "llama-common.dll": {
+        "bytes": 9150464,
+        "sha256": "c9803d686ad39d97693241ab9e2df883446a410e34c1666f2379c029c77f195b"
+      },
+      "llama-server-impl.dll": {
+        "bytes": 3768320,
+        "sha256": "d62ba79d4056f94947af035508b9470aa489eec7798aa0e5e788c1d56142b603"
+      },
+      "llama-server.exe": {
+        "bytes": 10240,
+        "sha256": "3a4ce45c30aeedf51f8f022c8e72044c9095c9e2ed30621f992eeb22927cce45"
+      },
+      "llama.dll": {
+        "bytes": 3183616,
+        "sha256": "f80ff1c63e60f149fc4b58c258c049c71c6dc64a6c1d87cb11259100eebb3b03"
+      },
+      "mtmd.dll": {
+        "bytes": 2733056,
+        "sha256": "f69b58726d48944553cfe19146b9d6a40a9c5b9257ec5c8b33515e5883df90ee"
+      },
+      "test-backend-ops.exe": {
+        "bytes": 1546240,
+        "sha256": "133c9e49c80537cc1225f1414580b227132fd2dce0d8ca354005486b7948a847"
+      }
+    }
+  },
+  "nvcc_version": "nvcc: NVIDIA (R) Cuda compiler driver\nCopyright (c) 2005-2026 NVIDIA Corporation\nBuilt on Sun_Oct_12_19:25:36_Pacific_Standard_Time_2026\nCuda compilation tools, release 13.5, V13.5.37\nBuild cuda_13.5.r13.5/compiler.39125733_0",
+  "candidate_build_sha256": "fe2a6df75773ea5f938d22f650c1be96f4c57446f25391f4589f4109c2106532",
+  "expected_cuda_dependencies": {
+    "cublas64_13.dll": {
+      "bytes": 55212656,
+      "sha256": "db5a1d5a0ed0ef126e005fc7449d3584353aaeb8739a18d716fe74be1254a3da"
+    },
+    "cublaslt64_13.dll": {
+      "bytes": 499102832,
+      "sha256": "ca478e1ea932f883ef4fc284f8f33d910079df4e77f9a2ec38d9b4387795f96f"
+    }
+  },
+  "removed_environment_keys": [
+    "CUDA_PATH",
+    "CUDA_PATH_V13_5"
+  ],
+  "comparisons": [
+    {
+      "workload": "short",
+      "paired_runs": 4,
+      "expected": 4,
+      "reference": {
+        "mean_tps": 54.94627406701791,
+        "min_tps": 53.388503543230954,
+        "max_tps": 59.2671151482339,
+        "mean_wall_seconds": 9.55075,
+        "mean_prompt_tps": 119.28972436720792,
+        "completion_tokens": [
+          512,
+          512,
+          512,
+          512
+        ],
+        "draft_acceptance_pct": 64.17233560090703,
+        "tokens_per_j": 0.5536862037511159,
+        "peak_vram_mib": 7701.0
+      },
+      "gate4": {
+        "mean_tps": 54.73154706901695,
+        "min_tps": 53.41546422637787,
+        "max_tps": 57.841554663268774,
+        "mean_wall_seconds": 9.55075,
+        "mean_prompt_tps": 145.50641418712252,
+        "completion_tokens": [
+          512,
+          512,
+          512,
+          512
+        ],
+        "draft_acceptance_pct": 64.17233560090703,
+        "tokens_per_j": 0.5571461061254515,
+        "peak_vram_mib": 7713.0
+      },
+      "paired_mean_delta_pct": -0.336870398137315,
+      "exact_output_matches": 4,
+      "quality": {
+        "reference": [
+          {
+            "round": 1,
+            "status": "NOT_SCORED",
+            "fields": null
+          },
+          {
+            "round": 2,
+            "status": "NOT_SCORED",
+            "fields": null
+          },
+          {
+            "round": 3,
+            "status": "NOT_SCORED",
+            "fields": null
+          },
+          {
+            "round": 4,
+            "status": "NOT_SCORED",
+            "fields": null
+          }
+        ],
+        "gate4": [
+          {
+            "round": 1,
+            "status": "NOT_SCORED",
+            "fields": null
+          },
+          {
+            "round": 2,
+            "status": "NOT_SCORED",
+            "fields": null
+          },
+          {
+            "round": 3,
+            "status": "NOT_SCORED",
+            "fields": null
+          },
+          {
+            "round": 4,
+            "status": "NOT_SCORED",
+            "fields": null
+          }
+        ]
+      },
+      "energy_delta_pct": 0.6248850614112067
+    },
+    {
+      "workload": "long",
+      "paired_runs": 4,
+      "expected": 4,
+      "reference": {
+        "mean_tps": 64.89221062062977,
+        "min_tps": 63.42757396480551,
+        "max_tps": 69.18527233746707,
+        "mean_wall_seconds": 13.70325,
+        "mean_prompt_tps": 488.43387391001994,
+        "completion_tokens": [
+          512,
+          512,
+          512,
+          512
+        ],
+        "draft_acceptance_pct": 89.34426229508196,
+        "tokens_per_j": 0.3932410919275937,
+        "peak_vram_mib": 7713.0
+      },
+      "gate4": {
+        "mean_tps": 64.6137729797609,
+        "min_tps": 63.381668781042755,
+        "max_tps": 67.76606834930743,
+        "mean_wall_seconds": 13.76925,
+        "mean_prompt_tps": 485.63479918236857,
+        "completion_tokens": [
+          512,
+          512,
+          512,
+          512
+        ],
+        "draft_acceptance_pct": 89.34426229508196,
+        "tokens_per_j": 0.39150061344017023,
+        "peak_vram_mib": 7725.0
+      },
+      "paired_mean_delta_pct": -0.39243230579189825,
+      "exact_output_matches": 4,
+      "quality": {
+        "reference": [
+          {
+            "round": 1,
+            "status": "NOT_SCORED",
+            "fields": null
+          },
+          {
+            "round": 2,
+            "status": "NOT_SCORED",
+            "fields": null
+          },
+          {
+            "round": 3,
+            "status": "NOT_SCORED",
+            "fields": null
+          },
+          {
+            "round": 4,
+            "status": "NOT_SCORED",
+            "fields": null
+          }
+        ],
+        "gate4": [
+          {
+            "round": 1,
+            "status": "NOT_SCORED",
+            "fields": null
+          },
+          {
+            "round": 2,
+            "status": "NOT_SCORED",
+            "fields": null
+          },
+          {
+            "round": 3,
+            "status": "NOT_SCORED",
+            "fields": null
+          },
+          {
+            "round": 4,
+            "status": "NOT_SCORED",
+            "fields": null
+          }
+        ]
+      },
+      "energy_delta_pct": -0.442598325340815
+    },
+    {
+      "workload": "vision",
+      "paired_runs": 4,
+      "expected": 4,
+      "reference": {
+        "mean_tps": 60.219575214382836,
+        "min_tps": 57.744669542079926,
+        "max_tps": 66.34433265226498,
+        "mean_wall_seconds": 15.4925,
+        "mean_prompt_tps": 252.58357995977144,
+        "completion_tokens": [
+          597,
+          597,
+          597,
+          597
+        ],
+        "draft_acceptance_pct": 87.70301624129931,
+        "tokens_per_j": 0.4169553459681745,
+        "peak_vram_mib": 7953.0
+      },
+      "gate4": {
+        "mean_tps": 58.475021604602986,
+        "min_tps": 57.834155513133055,
+        "max_tps": 59.67813658422974,
+        "mean_wall_seconds": 15.2265,
+        "mean_prompt_tps": 278.3900871813942,
+        "completion_tokens": [
+          597,
+          597,
+          597,
+          597
+        ],
+        "draft_acceptance_pct": 87.70301624129931,
+        "tokens_per_j": 0.4193576031570533,
+        "peak_vram_mib": 7974.0
+      },
+      "paired_mean_delta_pct": -2.5416038150150255,
+      "exact_output_matches": 4,
+      "quality": {
+        "reference": [
+          {
+            "round": 1,
+            "status": "PASS",
+            "fields": 17
+          },
+          {
+            "round": 2,
+            "status": "PASS",
+            "fields": 17
+          },
+          {
+            "round": 3,
+            "status": "PASS",
+            "fields": 17
+          },
+          {
+            "round": 4,
+            "status": "PASS",
+            "fields": 17
+          }
+        ],
+        "gate4": [
+          {
+            "round": 1,
+            "status": "PASS",
+            "fields": 17
+          },
+          {
+            "round": 2,
+            "status": "PASS",
+            "fields": 17
+          },
+          {
+            "round": 3,
+            "status": "PASS",
+            "fields": 17
+          },
+          {
+            "round": 4,
+            "status": "PASS",
+            "fields": 17
+          }
+        ]
+      },
+      "energy_delta_pct": 0.5761425562971656
+    }
+  ],
+  "pair_details": [
+    {
+      "workload": "short",
+      "round": 1,
+      "comparable": true,
+      "exact_output": true,
+      "token_and_draft_counts_match": true,
+      "delta_pct": -2.4053144503484503,
+      "wall_delta_pct": 2.1221356812281433,
+      "reference_drafts": [
+        283,
+        441
+      ],
+      "candidate_drafts": [
+        283,
+        441
+      ],
+      "reference_output_sha256": "ead41cb885b780d0071d2bbfbe6698a54b6c4b71beeb829e8db2194bdd2e6a69",
+      "candidate_output_sha256": "ead41cb885b780d0071d2bbfbe6698a54b6c4b71beeb829e8db2194bdd2e6a69"
+    },
+    {
+      "workload": "short",
+      "round": 2,
+      "comparable": true,
+      "exact_output": true,
+      "token_and_draft_counts_match": true,
+      "delta_pct": 0.570556983103665,
+      "wall_delta_pct": -0.9641025641025536,
+      "reference_drafts": [
+        283,
+        441
+      ],
+      "candidate_drafts": [
+        283,
+        441
+      ],
+      "reference_output_sha256": "ead41cb885b780d0071d2bbfbe6698a54b6c4b71beeb829e8db2194bdd2e6a69",
+      "candidate_output_sha256": "ead41cb885b780d0071d2bbfbe6698a54b6c4b71beeb829e8db2194bdd2e6a69"
+    },
+    {
+      "workload": "short",
+      "round": 3,
+      "comparable": true,
+      "exact_output": true,
+      "token_and_draft_counts_match": true,
+      "delta_pct": 0.05049904259835092,
+      "wall_delta_pct": -0.47895648629370235,
+      "reference_drafts": [
+        283,
+        441
+      ],
+      "candidate_drafts": [
+        283,
+        441
+      ],
+      "reference_output_sha256": "ead41cb885b780d0071d2bbfbe6698a54b6c4b71beeb829e8db2194bdd2e6a69",
+      "candidate_output_sha256": "ead41cb885b780d0071d2bbfbe6698a54b6c4b71beeb829e8db2194bdd2e6a69"
+    },
+    {
+      "workload": "short",
+      "round": 4,
+      "comparable": true,
+      "exact_output": true,
+      "token_and_draft_counts_match": true,
+      "delta_pct": 0.43677683209717433,
+      "wall_delta_pct": -0.4805234638585065,
+      "reference_drafts": [
+        283,
+        441
+      ],
+      "candidate_drafts": [
+        283,
+        441
+      ],
+      "reference_output_sha256": "ead41cb885b780d0071d2bbfbe6698a54b6c4b71beeb829e8db2194bdd2e6a69",
+      "candidate_output_sha256": "ead41cb885b780d0071d2bbfbe6698a54b6c4b71beeb829e8db2194bdd2e6a69"
+    },
+    {
+      "workload": "long",
+      "round": 1,
+      "comparable": true,
+      "exact_output": true,
+      "token_and_draft_counts_match": true,
+      "delta_pct": -2.0513093902950086,
+      "wall_delta_pct": 1.8218623481781382,
+      "reference_drafts": [
+        327,
+        366
+      ],
+      "candidate_drafts": [
+        327,
+        366
+      ],
+      "reference_output_sha256": "e17a3bd210e0da5eb186e52ed8a65fa23cdc6814c1826d088a69a12e18e76f10",
+      "candidate_output_sha256": "e17a3bd210e0da5eb186e52ed8a65fa23cdc6814c1826d088a69a12e18e76f10"
+    },
+    {
+      "workload": "long",
+      "round": 2,
+      "comparable": true,
+      "exact_output": true,
+      "token_and_draft_counts_match": true,
+      "delta_pct": 0.4084670098766674,
+      "wall_delta_pct": -0.33571428571429474,
+      "reference_drafts": [
+        327,
+        366
+      ],
+      "candidate_drafts": [
+        327,
+        366
+      ],
+      "reference_output_sha256": "e17a3bd210e0da5eb186e52ed8a65fa23cdc6814c1826d088a69a12e18e76f10",
+      "candidate_output_sha256": "e17a3bd210e0da5eb186e52ed8a65fa23cdc6814c1826d088a69a12e18e76f10"
+    },
+    {
+      "workload": "long",
+      "round": 3,
+      "comparable": true,
+      "exact_output": true,
+      "token_and_draft_counts_match": true,
+      "delta_pct": -0.1664916125338256,
+      "wall_delta_pct": 0.22142857142857242,
+      "reference_drafts": [
+        327,
+        366
+      ],
+      "candidate_drafts": [
+        327,
+        366
+      ],
+      "reference_output_sha256": "e17a3bd210e0da5eb186e52ed8a65fa23cdc6814c1826d088a69a12e18e76f10",
+      "candidate_output_sha256": "e17a3bd210e0da5eb186e52ed8a65fa23cdc6814c1826d088a69a12e18e76f10"
+    },
+    {
+      "workload": "long",
+      "round": 4,
+      "comparable": true,
+      "exact_output": true,
+      "token_and_draft_counts_match": true,
+      "delta_pct": 0.2396047697845738,
+      "wall_delta_pct": 0.3293005941728211,
+      "reference_drafts": [
+        327,
+        366
+      ],
+      "candidate_drafts": [
+        327,
+        366
+      ],
+      "reference_output_sha256": "e17a3bd210e0da5eb186e52ed8a65fa23cdc6814c1826d088a69a12e18e76f10",
+      "candidate_output_sha256": "e17a3bd210e0da5eb186e52ed8a65fa23cdc6814c1826d088a69a12e18e76f10"
+    },
+    {
+      "workload": "vision",
+      "round": 1,
+      "comparable": true,
+      "exact_output": true,
+      "token_and_draft_counts_match": true,
+      "delta_pct": -12.827285766422413,
+      "wall_delta_pct": 9.474885844748847,
+      "reference_drafts": [
+        378,
+        431
+      ],
+      "candidate_drafts": [
+        378,
+        431
+      ],
+      "reference_output_sha256": "cc8a6590b7cf4d9aa9931a439b40036e32d536e92112cd7f5eaedf4641b51c77",
+      "candidate_output_sha256": "cc8a6590b7cf4d9aa9931a439b40036e32d536e92112cd7f5eaedf4641b51c77"
+    },
+    {
+      "workload": "vision",
+      "round": 2,
+      "comparable": true,
+      "exact_output": true,
+      "token_and_draft_counts_match": true,
+      "delta_pct": -0.2157717185637842,
+      "wall_delta_pct": -4.408541549251666,
+      "reference_drafts": [
+        378,
+        431
+      ],
+      "candidate_drafts": [
+        378,
+        431
+      ],
+      "reference_output_sha256": "cc8a6590b7cf4d9aa9931a439b40036e32d536e92112cd7f5eaedf4641b51c77",
+      "candidate_output_sha256": "cc8a6590b7cf4d9aa9931a439b40036e32d536e92112cd7f5eaedf4641b51c77"
+    },
+    {
+      "workload": "vision",
+      "round": 3,
+      "comparable": true,
+      "exact_output": true,
+      "token_and_draft_counts_match": true,
+      "delta_pct": -0.47166170941514984,
+      "wall_delta_pct": -4.203941194870186,
+      "reference_drafts": [
+        378,
+        431
+      ],
+      "candidate_drafts": [
+        378,
+        431
+      ],
+      "reference_output_sha256": "cc8a6590b7cf4d9aa9931a439b40036e32d536e92112cd7f5eaedf4641b51c77",
+      "candidate_output_sha256": "cc8a6590b7cf4d9aa9931a439b40036e32d536e92112cd7f5eaedf4641b51c77"
+    },
+    {
+      "workload": "vision",
+      "round": 4,
+      "comparable": true,
+      "exact_output": true,
+      "token_and_draft_counts_match": true,
+      "delta_pct": 3.3483039343412457,
+      "wall_delta_pct": -6.35,
+      "reference_drafts": [
+        378,
+        431
+      ],
+      "candidate_drafts": [
+        378,
+        431
+      ],
+      "reference_output_sha256": "cc8a6590b7cf4d9aa9931a439b40036e32d536e92112cd7f5eaedf4641b51c77",
+      "candidate_output_sha256": "cc8a6590b7cf4d9aa9931a439b40036e32d536e92112cd7f5eaedf4641b51c77"
+    }
+  ],
+  "all_pairs_valid": true,
+  "all_exact_outputs": true,
+  "token_and_draft_counts_match": true,
+  "vision_all_pass": true,
+  "equivalence_pass": true,
+  "decision": "NO_CLEAR_IMPROVEMENT",
+  "backend": {
+    "reference": {
+      "status": "PASS",
+      "executed": 18,
+      "required_shapes": 12,
+      "cases": [
+        {
+          "op": "MUL_MAT",
+          "shape": [
+            67,
+            3,
+            1024
+          ],
+          "parameters": "type_a=ptq1_0,type_b=f32,m=67,n=3,k=1024,bs=[1,1],nr=[1,1],per=[0,1,2,3],k_v=0,o=1,src_overlap=0,m_v=0,pad=0"
+        },
+        {
+          "op": "MUL_MAT",
+          "shape": [
+            67,
+            3,
+            5120
+          ],
+          "parameters": "type_a=ptq1_0,type_b=f32,m=67,n=3,k=5120,bs=[1,1],nr=[1,1],per=[0,1,2,3],k_v=0,o=1,src_overlap=0,m_v=0,pad=0"
+        },
+        {
+          "op": "MUL_MAT",
+          "shape": [
+            67,
+            3,
+            17408
+          ],
+          "parameters": "type_a=ptq1_0,type_b=f32,m=67,n=3,k=17408,bs=[1,1],nr=[1,1],per=[0,1,2,3],k_v=0,o=1,src_overlap=0,m_v=0,pad=0"
+        },
+        {
+          "op": "MUL_MAT",
+          "shape": [
+            67,
+            4,
+            1024
+          ],
+          "parameters": "type_a=ptq1_0,type_b=f32,m=67,n=4,k=1024,bs=[1,1],nr=[1,1],per=[0,1,2,3],k_v=0,o=1,src_overlap=0,m_v=0,pad=0"
+        },
+        {
+          "op": "MUL_MAT",
+          "shape": [
+            67,
+            4,
+            5120
+          ],
+          "parameters": "type_a=ptq1_0,type_b=f32,m=67,n=4,k=5120,bs=[1,1],nr=[1,1],per=[0,1,2,3],k_v=0,o=1,src_overlap=0,m_v=0,pad=0"
+        },
+        {
+          "op": "MUL_MAT",
+          "shape": [
+            67,
+            4,
+            17408
+          ],
+          "parameters": "type_a=ptq1_0,type_b=f32,m=67,n=4,k=17408,bs=[1,1],nr=[1,1],per=[0,1,2,3],k_v=0,o=1,src_overlap=0,m_v=0,pad=0"
+        },
+        {
+          "op": "MUL_MAT",
+          "shape": [
+            67,
+            3,
+            1024
+          ],
+          "parameters": "type_a=ptq1_0,type_b=f32,m=67,n=3,k=1024,bs=[1,1],nr=[1,1],per=[0,1,2,3],k_v=0,o=1,src_overlap=0,m_v=0,pad=0"
+        },
+        {
+          "op": "MUL_MAT",
+          "shape": [
+            67,
+            4,
+            1024
+          ],
+          "parameters": "type_a=ptq1_0,type_b=f32,m=67,n=4,k=1024,bs=[1,1],nr=[1,1],per=[0,1,2,3],k_v=0,o=1,src_overlap=0,m_v=0,pad=0"
+        },
+        {
+          "op": "MUL_MAT",
+          "shape": [
+            67,
+            3,
+            5120
+          ],
+          "parameters": "type_a=ptq1_0,type_b=f32,m=67,n=3,k=5120,bs=[1,1],nr=[1,1],per=[0,1,2,3],k_v=0,o=1,src_overlap=0,m_v=0,pad=0"
+        },
+        {
+          "op": "MUL_MAT",
+          "shape": [
+            67,
+            4,
+            5120
+          ],
+          "parameters": "type_a=ptq1_0,type_b=f32,m=67,n=4,k=5120,bs=[1,1],nr=[1,1],per=[0,1,2,3],k_v=0,o=1,src_overlap=0,m_v=0,pad=0"
+        },
+        {
+          "op": "MUL_MAT",
+          "shape": [
+            67,
+            3,
+            17408
+          ],
+          "parameters": "type_a=ptq1_0,type_b=f32,m=67,n=3,k=17408,bs=[1,1],nr=[1,1],per=[0,1,2,3],k_v=0,o=1,src_overlap=0,m_v=0,pad=0"
+        },
+        {
+          "op": "MUL_MAT",
+          "shape": [
+            67,
+            4,
+            17408
+          ],
+          "parameters": "type_a=ptq1_0,type_b=f32,m=67,n=4,k=17408,bs=[1,1],nr=[1,1],per=[0,1,2,3],k_v=0,o=1,src_overlap=0,m_v=0,pad=0"
+        },
+        {
+          "op": "MUL_MAT_VEC_FUSION",
+          "shape": [
+            3,
+            100,
+            512
+          ],
+          "parameters": "type=ptq1_0,glu_op=2,m=3,n=100,k=512,use_id=0,n_mats=1,n_used=1,b=0,with_bias=0,with_gate=1,with_lane_scale=0,batch_dims=[1,1],skip=0"
+        },
+        {
+          "op": "MUL_MAT_VEC_FUSION",
+          "shape": [
+            3,
+            100,
+            5120
+          ],
+          "parameters": "type=ptq1_0,glu_op=2,m=3,n=100,k=5120,use_id=0,n_mats=1,n_used=1,b=0,with_bias=0,with_gate=1,with_lane_scale=0,batch_dims=[1,1],skip=0"
+        },
+        {
+          "op": "MUL_MAT_VEC_FUSION",
+          "shape": [
+            4,
+            100,
+            512
+          ],
+          "parameters": "type=ptq1_0,glu_op=2,m=4,n=100,k=512,use_id=0,n_mats=1,n_used=1,b=0,with_bias=0,with_gate=1,with_lane_scale=0,batch_dims=[1,1],skip=0"
+        },
+        {
+          "op": "MUL_MAT_VEC_FUSION",
+          "shape": [
+            4,
+            100,
+            5120
+          ],
+          "parameters": "type=ptq1_0,glu_op=2,m=4,n=100,k=5120,use_id=0,n_mats=1,n_used=1,b=0,with_bias=0,with_gate=1,with_lane_scale=0,batch_dims=[1,1],skip=0"
+        },
+        {
+          "op": "MUL_MAT_VEC_FUSION",
+          "shape": [
+            3,
+            17408,
+            5120
+          ],
+          "parameters": "type=ptq1_0,glu_op=2,m=3,n=17408,k=5120,use_id=0,n_mats=1,n_used=1,b=0,with_bias=0,with_gate=1,with_lane_scale=0,batch_dims=[1,1],skip=0"
+        },
+        {
+          "op": "MUL_MAT_VEC_FUSION",
+          "shape": [
+            3,
+            5120,
+            17408
+          ],
+          "parameters": "type=ptq1_0,glu_op=2,m=3,n=5120,k=17408,use_id=0,n_mats=1,n_used=1,b=0,with_bias=0,with_gate=1,with_lane_scale=0,batch_dims=[1,1],skip=0"
+        }
+      ],
+      "scope": "CPU-reference graph comparison; specific kernel dispatch is not independently proven"
+    },
+    "gate4": {
+      "status": "PASS",
+      "executed": 18,
+      "required_shapes": 12,
+      "cases": [
+        {
+          "op": "MUL_MAT",
+          "shape": [
+            67,
+            3,
+            1024
+          ],
+          "parameters": "type_a=ptq1_0,type_b=f32,m=67,n=3,k=1024,bs=[1,1],nr=[1,1],per=[0,1,2,3],k_v=0,o=1,src_overlap=0,m_v=0,pad=0"
+        },
+        {
+          "op": "MUL_MAT",
+          "shape": [
+            67,
+            3,
+            5120
+          ],
+          "parameters": "type_a=ptq1_0,type_b=f32,m=67,n=3,k=5120,bs=[1,1],nr=[1,1],per=[0,1,2,3],k_v=0,o=1,src_overlap=0,m_v=0,pad=0"
+        },
+        {
+          "op": "MUL_MAT",
+          "shape": [
+            67,
+            3,
+            17408
+          ],
+          "parameters": "type_a=ptq1_0,type_b=f32,m=67,n=3,k=17408,bs=[1,1],nr=[1,1],per=[0,1,2,3],k_v=0,o=1,src_overlap=0,m_v=0,pad=0"
+        },
+        {
+          "op": "MUL_MAT",
+          "shape": [
+            67,
+            4,
+            1024
+          ],
+          "parameters": "type_a=ptq1_0,type_b=f32,m=67,n=4,k=1024,bs=[1,1],nr=[1,1],per=[0,1,2,3],k_v=0,o=1,src_overlap=0,m_v=0,pad=0"
+        },
+        {
+          "op": "MUL_MAT",
+          "shape": [
+            67,
+            4,
+            5120
+          ],
+          "parameters": "type_a=ptq1_0,type_b=f32,m=67,n=4,k=5120,bs=[1,1],nr=[1,1],per=[0,1,2,3],k_v=0,o=1,src_overlap=0,m_v=0,pad=0"
+        },
+        {
+          "op": "MUL_MAT",
+          "shape": [
+            67,
+            4,
+            17408
+          ],
+          "parameters": "type_a=ptq1_0,type_b=f32,m=67,n=4,k=17408,bs=[1,1],nr=[1,1],per=[0,1,2,3],k_v=0,o=1,src_overlap=0,m_v=0,pad=0"
+        },
+        {
+          "op": "MUL_MAT",
+          "shape": [
+            67,
+            3,
+            1024
+          ],
+          "parameters": "type_a=ptq1_0,type_b=f32,m=67,n=3,k=1024,bs=[1,1],nr=[1,1],per=[0,1,2,3],k_v=0,o=1,src_overlap=0,m_v=0,pad=0"
+        },
+        {
+          "op": "MUL_MAT",
+          "shape": [
+            67,
+            4,
+            1024
+          ],
+          "parameters": "type_a=ptq1_0,type_b=f32,m=67,n=4,k=1024,bs=[1,1],nr=[1,1],per=[0,1,2,3],k_v=0,o=1,src_overlap=0,m_v=0,pad=0"
+        },
+        {
+          "op": "MUL_MAT",
+          "shape": [
+            67,
+            3,
+            5120
+          ],
+          "parameters": "type_a=ptq1_0,type_b=f32,m=67,n=3,k=5120,bs=[1,1],nr=[1,1],per=[0,1,2,3],k_v=0,o=1,src_overlap=0,m_v=0,pad=0"
+        },
+        {
+          "op": "MUL_MAT",
+          "shape": [
+            67,
+            4,
+            5120
+          ],
+          "parameters": "type_a=ptq1_0,type_b=f32,m=67,n=4,k=5120,bs=[1,1],nr=[1,1],per=[0,1,2,3],k_v=0,o=1,src_overlap=0,m_v=0,pad=0"
+        },
+        {
+          "op": "MUL_MAT",
+          "shape": [
+            67,
+            3,
+            17408
+          ],
+          "parameters": "type_a=ptq1_0,type_b=f32,m=67,n=3,k=17408,bs=[1,1],nr=[1,1],per=[0,1,2,3],k_v=0,o=1,src_overlap=0,m_v=0,pad=0"
+        },
+        {
+          "op": "MUL_MAT",
+          "shape": [
+            67,
+            4,
+            17408
+          ],
+          "parameters": "type_a=ptq1_0,type_b=f32,m=67,n=4,k=17408,bs=[1,1],nr=[1,1],per=[0,1,2,3],k_v=0,o=1,src_overlap=0,m_v=0,pad=0"
+        },
+        {
+          "op": "MUL_MAT_VEC_FUSION",
+          "shape": [
+            3,
+            100,
+            512
+          ],
+          "parameters": "type=ptq1_0,glu_op=2,m=3,n=100,k=512,use_id=0,n_mats=1,n_used=1,b=0,with_bias=0,with_gate=1,with_lane_scale=0,batch_dims=[1,1],skip=0"
+        },
+        {
+          "op": "MUL_MAT_VEC_FUSION",
+          "shape": [
+            3,
+            100,
+            5120
+          ],
+          "parameters": "type=ptq1_0,glu_op=2,m=3,n=100,k=5120,use_id=0,n_mats=1,n_used=1,b=0,with_bias=0,with_gate=1,with_lane_scale=0,batch_dims=[1,1],skip=0"
+        },
+        {
+          "op": "MUL_MAT_VEC_FUSION",
+          "shape": [
+            4,
+            100,
+            512
+          ],
+          "parameters": "type=ptq1_0,glu_op=2,m=4,n=100,k=512,use_id=0,n_mats=1,n_used=1,b=0,with_bias=0,with_gate=1,with_lane_scale=0,batch_dims=[1,1],skip=0"
+        },
+        {
+          "op": "MUL_MAT_VEC_FUSION",
+          "shape": [
+            4,
+            100,
+            5120
+          ],
+          "parameters": "type=ptq1_0,glu_op=2,m=4,n=100,k=5120,use_id=0,n_mats=1,n_used=1,b=0,with_bias=0,with_gate=1,with_lane_scale=0,batch_dims=[1,1],skip=0"
+        },
+        {
+          "op": "MUL_MAT_VEC_FUSION",
+          "shape": [
+            3,
+            17408,
+            5120
+          ],
+          "parameters": "type=ptq1_0,glu_op=2,m=3,n=17408,k=5120,use_id=0,n_mats=1,n_used=1,b=0,with_bias=0,with_gate=1,with_lane_scale=0,batch_dims=[1,1],skip=0"
+        },
+        {
+          "op": "MUL_MAT_VEC_FUSION",
+          "shape": [
+            3,
+            5120,
+            17408
+          ],
+          "parameters": "type=ptq1_0,glu_op=2,m=3,n=5120,k=17408,use_id=0,n_mats=1,n_used=1,b=0,with_bias=0,with_gate=1,with_lane_scale=0,batch_dims=[1,1],skip=0"
+        }
+      ],
+      "scope": "CPU-reference graph comparison; specific kernel dispatch is not independently proven"
+    }
+  },
+  "module_checks": [
+    {
+      "sequence": 1,
+      "runtime": "reference",
+      "verified_modules": [
+        "cublas64_13.dll",
+        "cublaslt64_13.dll",
+        "ggml-base.dll",
+        "ggml-cpu.dll",
+        "ggml-cuda.dll",
+        "ggml.dll",
+        "llama-common.dll",
+        "llama-server-impl.dll",
+        "llama-server.exe",
+        "llama.dll",
+        "mtmd.dll"
+      ],
+      "cuda_dependencies": {
+        "cublas64_13.dll": {
+          "bytes": 55212656,
+          "sha256": "db5a1d5a0ed0ef126e005fc7449d3584353aaeb8739a18d716fe74be1254a3da"
+        },
+        "cublaslt64_13.dll": {
+          "bytes": 499102832,
+          "sha256": "ca478e1ea932f883ef4fc284f8f33d910079df4e77f9a2ec38d9b4387795f96f"
+        }
+      }
+    },
+    {
+      "sequence": 2,
+      "runtime": "gate4",
+      "verified_modules": [
+        "cublas64_13.dll",
+        "cublaslt64_13.dll",
+        "ggml-base.dll",
+        "ggml-cpu.dll",
+        "ggml-cuda.dll",
+        "ggml.dll",
+        "llama-common.dll",
+        "llama-server-impl.dll",
+        "llama-server.exe",
+        "llama.dll",
+        "mtmd.dll"
+      ],
+      "cuda_dependencies": {
+        "cublas64_13.dll": {
+          "bytes": 55212656,
+          "sha256": "db5a1d5a0ed0ef126e005fc7449d3584353aaeb8739a18d716fe74be1254a3da"
+        },
+        "cublaslt64_13.dll": {
+          "bytes": 499102832,
+          "sha256": "ca478e1ea932f883ef4fc284f8f33d910079df4e77f9a2ec38d9b4387795f96f"
+        }
+      }
+    },
+    {
+      "sequence": 3,
+      "runtime": "reference",
+      "verified_modules": [
+        "cublas64_13.dll",
+        "cublaslt64_13.dll",
+        "ggml-base.dll",
+        "ggml-cpu.dll",
+        "ggml-cuda.dll",
+        "ggml.dll",
+        "llama-common.dll",
+        "llama-server-impl.dll",
+        "llama-server.exe",
+        "llama.dll",
+        "mtmd.dll"
+      ],
+      "cuda_dependencies": {
+        "cublas64_13.dll": {
+          "bytes": 55212656,
+          "sha256": "db5a1d5a0ed0ef126e005fc7449d3584353aaeb8739a18d716fe74be1254a3da"
+        },
+        "cublaslt64_13.dll": {
+          "bytes": 499102832,
+          "sha256": "ca478e1ea932f883ef4fc284f8f33d910079df4e77f9a2ec38d9b4387795f96f"
+        }
+      }
+    },
+    {
+      "sequence": 4,
+      "runtime": "gate4",
+      "verified_modules": [
+        "cublas64_13.dll",
+        "cublaslt64_13.dll",
+        "ggml-base.dll",
+        "ggml-cpu.dll",
+        "ggml-cuda.dll",
+        "ggml.dll",
+        "llama-common.dll",
+        "llama-server-impl.dll",
+        "llama-server.exe",
+        "llama.dll",
+        "mtmd.dll"
+      ],
+      "cuda_dependencies": {
+        "cublas64_13.dll": {
+          "bytes": 55212656,
+          "sha256": "db5a1d5a0ed0ef126e005fc7449d3584353aaeb8739a18d716fe74be1254a3da"
+        },
+        "cublaslt64_13.dll": {
+          "bytes": 499102832,
+          "sha256": "ca478e1ea932f883ef4fc284f8f33d910079df4e77f9a2ec38d9b4387795f96f"
+        }
+      }
+    },
+    {
+      "sequence": 5,
+      "runtime": "gate4",
+      "verified_modules": [
+        "cublas64_13.dll",
+        "cublaslt64_13.dll",
+        "ggml-base.dll",
+        "ggml-cpu.dll",
+        "ggml-cuda.dll",
+        "ggml.dll",
+        "llama-common.dll",
+        "llama-server-impl.dll",
+        "llama-server.exe",
+        "llama.dll",
+        "mtmd.dll"
+      ],
+      "cuda_dependencies": {
+        "cublas64_13.dll": {
+          "bytes": 55212656,
+          "sha256": "db5a1d5a0ed0ef126e005fc7449d3584353aaeb8739a18d716fe74be1254a3da"
+        },
+        "cublaslt64_13.dll": {
+          "bytes": 499102832,
+          "sha256": "ca478e1ea932f883ef4fc284f8f33d910079df4e77f9a2ec38d9b4387795f96f"
+        }
+      }
+    },
+    {
+      "sequence": 6,
+      "runtime": "reference",
+      "verified_modules": [
+        "cublas64_13.dll",
+        "cublaslt64_13.dll",
+        "ggml-base.dll",
+        "ggml-cpu.dll",
+        "ggml-cuda.dll",
+        "ggml.dll",
+        "llama-common.dll",
+        "llama-server-impl.dll",
+        "llama-server.exe",
+        "llama.dll",
+        "mtmd.dll"
+      ],
+      "cuda_dependencies": {
+        "cublas64_13.dll": {
+          "bytes": 55212656,
+          "sha256": "db5a1d5a0ed0ef126e005fc7449d3584353aaeb8739a18d716fe74be1254a3da"
+        },
+        "cublaslt64_13.dll": {
+          "bytes": 499102832,
+          "sha256": "ca478e1ea932f883ef4fc284f8f33d910079df4e77f9a2ec38d9b4387795f96f"
+        }
+      }
+    },
+    {
+      "sequence": 7,
+      "runtime": "gate4",
+      "verified_modules": [
+        "cublas64_13.dll",
+        "cublaslt64_13.dll",
+        "ggml-base.dll",
+        "ggml-cpu.dll",
+        "ggml-cuda.dll",
+        "ggml.dll",
+        "llama-common.dll",
+        "llama-server-impl.dll",
+        "llama-server.exe",
+        "llama.dll",
+        "mtmd.dll"
+      ],
+      "cuda_dependencies": {
+        "cublas64_13.dll": {
+          "bytes": 55212656,
+          "sha256": "db5a1d5a0ed0ef126e005fc7449d3584353aaeb8739a18d716fe74be1254a3da"
+        },
+        "cublaslt64_13.dll": {
+          "bytes": 499102832,
+          "sha256": "ca478e1ea932f883ef4fc284f8f33d910079df4e77f9a2ec38d9b4387795f96f"
+        }
+      }
+    },
+    {
+      "sequence": 8,
+      "runtime": "reference",
+      "verified_modules": [
+        "cublas64_13.dll",
+        "cublaslt64_13.dll",
+        "ggml-base.dll",
+        "ggml-cpu.dll",
+        "ggml-cuda.dll",
+        "ggml.dll",
+        "llama-common.dll",
+        "llama-server-impl.dll",
+        "llama-server.exe",
+        "llama.dll",
+        "mtmd.dll"
+      ],
+      "cuda_dependencies": {
+        "cublas64_13.dll": {
+          "bytes": 55212656,
+          "sha256": "db5a1d5a0ed0ef126e005fc7449d3584353aaeb8739a18d716fe74be1254a3da"
+        },
+        "cublaslt64_13.dll": {
+          "bytes": 499102832,
+          "sha256": "ca478e1ea932f883ef4fc284f8f33d910079df4e77f9a2ec38d9b4387795f96f"
+        }
+      }
+    },
+    {
+      "sequence": 9,
+      "runtime": "reference",
+      "verified_modules": [
+        "cublas64_13.dll",
+        "cublaslt64_13.dll",
+        "ggml-base.dll",
+        "ggml-cpu.dll",
+        "ggml-cuda.dll",
+        "ggml.dll",
+        "llama-common.dll",
+        "llama-server-impl.dll",
+        "llama-server.exe",
+        "llama.dll",
+        "mtmd.dll"
+      ],
+      "cuda_dependencies": {
+        "cublas64_13.dll": {
+          "bytes": 55212656,
+          "sha256": "db5a1d5a0ed0ef126e005fc7449d3584353aaeb8739a18d716fe74be1254a3da"
+        },
+        "cublaslt64_13.dll": {
+          "bytes": 499102832,
+          "sha256": "ca478e1ea932f883ef4fc284f8f33d910079df4e77f9a2ec38d9b4387795f96f"
+        }
+      }
+    },
+    {
+      "sequence": 10,
+      "runtime": "gate4",
+      "verified_modules": [
+        "cublas64_13.dll",
+        "cublaslt64_13.dll",
+        "ggml-base.dll",
+        "ggml-cpu.dll",
+        "ggml-cuda.dll",
+        "ggml.dll",
+        "llama-common.dll",
+        "llama-server-impl.dll",
+        "llama-server.exe",
+        "llama.dll",
+        "mtmd.dll"
+      ],
+      "cuda_dependencies": {
+        "cublas64_13.dll": {
+          "bytes": 55212656,
+          "sha256": "db5a1d5a0ed0ef126e005fc7449d3584353aaeb8739a18d716fe74be1254a3da"
+        },
+        "cublaslt64_13.dll": {
+          "bytes": 499102832,
+          "sha256": "ca478e1ea932f883ef4fc284f8f33d910079df4e77f9a2ec38d9b4387795f96f"
+        }
+      }
+    },
+    {
+      "sequence": 11,
+      "runtime": "reference",
+      "verified_modules": [
+        "cublas64_13.dll",
+        "cublaslt64_13.dll",
+        "ggml-base.dll",
+        "ggml-cpu.dll",
+        "ggml-cuda.dll",
+        "ggml.dll",
+        "llama-common.dll",
+        "llama-server-impl.dll",
+        "llama-server.exe",
+        "llama.dll",
+        "mtmd.dll"
+      ],
+      "cuda_dependencies": {
+        "cublas64_13.dll": {
+          "bytes": 55212656,
+          "sha256": "db5a1d5a0ed0ef126e005fc7449d3584353aaeb8739a18d716fe74be1254a3da"
+        },
+        "cublaslt64_13.dll": {
+          "bytes": 499102832,
+          "sha256": "ca478e1ea932f883ef4fc284f8f33d910079df4e77f9a2ec38d9b4387795f96f"
+        }
+      }
+    },
+    {
+      "sequence": 12,
+      "runtime": "gate4",
+      "verified_modules": [
+        "cublas64_13.dll",
+        "cublaslt64_13.dll",
+        "ggml-base.dll",
+        "ggml-cpu.dll",
+        "ggml-cuda.dll",
+        "ggml.dll",
+        "llama-common.dll",
+        "llama-server-impl.dll",
+        "llama-server.exe",
+        "llama.dll",
+        "mtmd.dll"
+      ],
+      "cuda_dependencies": {
+        "cublas64_13.dll": {
+          "bytes": 55212656,
+          "sha256": "db5a1d5a0ed0ef126e005fc7449d3584353aaeb8739a18d716fe74be1254a3da"
+        },
+        "cublaslt64_13.dll": {
+          "bytes": 499102832,
+          "sha256": "ca478e1ea932f883ef4fc284f8f33d910079df4e77f9a2ec38d9b4387795f96f"
+        }
+      }
+    },
+    {
+      "sequence": 13,
+      "runtime": "gate4",
+      "verified_modules": [
+        "cublas64_13.dll",
+        "cublaslt64_13.dll",
+        "ggml-base.dll",
+        "ggml-cpu.dll",
+        "ggml-cuda.dll",
+        "ggml.dll",
+        "llama-common.dll",
+        "llama-server-impl.dll",
+        "llama-server.exe",
+        "llama.dll",
+        "mtmd.dll"
+      ],
+      "cuda_dependencies": {
+        "cublas64_13.dll": {
+          "bytes": 55212656,
+          "sha256": "db5a1d5a0ed0ef126e005fc7449d3584353aaeb8739a18d716fe74be1254a3da"
+        },
+        "cublaslt64_13.dll": {
+          "bytes": 499102832,
+          "sha256": "ca478e1ea932f883ef4fc284f8f33d910079df4e77f9a2ec38d9b4387795f96f"
+        }
+      }
+    },
+    {
+      "sequence": 14,
+      "runtime": "reference",
+      "verified_modules": [
+        "cublas64_13.dll",
+        "cublaslt64_13.dll",
+        "ggml-base.dll",
+        "ggml-cpu.dll",
+        "ggml-cuda.dll",
+        "ggml.dll",
+        "llama-common.dll",
+        "llama-server-impl.dll",
+        "llama-server.exe",
+        "llama.dll",
+        "mtmd.dll"
+      ],
+      "cuda_dependencies": {
+        "cublas64_13.dll": {
+          "bytes": 55212656,
+          "sha256": "db5a1d5a0ed0ef126e005fc7449d3584353aaeb8739a18d716fe74be1254a3da"
+        },
+        "cublaslt64_13.dll": {
+          "bytes": 499102832,
+          "sha256": "ca478e1ea932f883ef4fc284f8f33d910079df4e77f9a2ec38d9b4387795f96f"
+        }
+      }
+    },
+    {
+      "sequence": 15,
+      "runtime": "gate4",
+      "verified_modules": [
+        "cublas64_13.dll",
+        "cublaslt64_13.dll",
+        "ggml-base.dll",
+        "ggml-cpu.dll",
+        "ggml-cuda.dll",
+        "ggml.dll",
+        "llama-common.dll",
+        "llama-server-impl.dll",
+        "llama-server.exe",
+        "llama.dll",
+        "mtmd.dll"
+      ],
+      "cuda_dependencies": {
+        "cublas64_13.dll": {
+          "bytes": 55212656,
+          "sha256": "db5a1d5a0ed0ef126e005fc7449d3584353aaeb8739a18d716fe74be1254a3da"
+        },
+        "cublaslt64_13.dll": {
+          "bytes": 499102832,
+          "sha256": "ca478e1ea932f883ef4fc284f8f33d910079df4e77f9a2ec38d9b4387795f96f"
+        }
+      }
+    },
+    {
+      "sequence": 16,
+      "runtime": "reference",
+      "verified_modules": [
+        "cublas64_13.dll",
+        "cublaslt64_13.dll",
+        "ggml-base.dll",
+        "ggml-cpu.dll",
+        "ggml-cuda.dll",
+        "ggml.dll",
+        "llama-common.dll",
+        "llama-server-impl.dll",
+        "llama-server.exe",
+        "llama.dll",
+        "mtmd.dll"
+      ],
+      "cuda_dependencies": {
+        "cublas64_13.dll": {
+          "bytes": 55212656,
+          "sha256": "db5a1d5a0ed0ef126e005fc7449d3584353aaeb8739a18d716fe74be1254a3da"
+        },
+        "cublaslt64_13.dll": {
+          "bytes": 499102832,
+          "sha256": "ca478e1ea932f883ef4fc284f8f33d910079df4e77f9a2ec38d9b4387795f96f"
+        }
+      }
+    }
+  ],
+  "runtime_artifacts_unchanged": true,
+  "models_unchanged": true,
+  "static_resource_delta": [
+    {
+      "columns": 3,
+      "fusion": false,
+      "gate": false,
+      "reference": {
+        "REG": 166,
+        "STACK": 0,
+        "SHARED": 0,
+        "LOCAL": 0
+      },
+      "candidate": {
+        "REG": 166,
+        "STACK": 0,
+        "SHARED": 0,
+        "LOCAL": 0
+      }
+    },
+    {
+      "columns": 3,
+      "fusion": true,
+      "gate": false,
+      "reference": {
+        "REG": 168,
+        "STACK": 0,
+        "SHARED": 0,
+        "LOCAL": 0
+      },
+      "candidate": {
+        "REG": 168,
+        "STACK": 0,
+        "SHARED": 0,
+        "LOCAL": 0
+      }
+    },
+    {
+      "columns": 3,
+      "fusion": true,
+      "gate": true,
+      "reference": {
+        "REG": 168,
+        "STACK": 72,
+        "SHARED": 0,
+        "LOCAL": 0
+      },
+      "candidate": {
+        "REG": 168,
+        "STACK": 72,
+        "SHARED": 0,
+        "LOCAL": 0
+      }
+    },
+    {
+      "columns": 4,
+      "fusion": false,
+      "gate": false,
+      "reference": {
+        "REG": 164,
+        "STACK": 0,
+        "SHARED": 0,
+        "LOCAL": 0
+      },
+      "candidate": {
+        "REG": 164,
+        "STACK": 0,
+        "SHARED": 0,
+        "LOCAL": 0
+      }
+    },
+    {
+      "columns": 4,
+      "fusion": true,
+      "gate": false,
+      "reference": {
+        "REG": 168,
+        "STACK": 0,
+        "SHARED": 0,
+        "LOCAL": 0
+      },
+      "candidate": {
+        "REG": 168,
+        "STACK": 0,
+        "SHARED": 0,
+        "LOCAL": 0
+      }
+    },
+    {
+      "columns": 4,
+      "fusion": true,
+      "gate": true,
+      "reference": {
+        "REG": 168,
+        "STACK": 608,
+        "SHARED": 0,
+        "LOCAL": 0
+      },
+      "candidate": {
+        "REG": 168,
+        "STACK": 0,
+        "SHARED": 0,
+        "LOCAL": 0
+      }
+    }
+  ]
+}

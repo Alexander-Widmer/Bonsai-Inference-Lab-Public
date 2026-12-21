@@ -1,0 +1,79 @@
+{
+  "schema": 6,
+  "tool": "systems",
+  "workload": "short",
+  "tokens": 256,
+  "power_limit_w": 100,
+  "flags": {
+    "--n-gpu-layers": "99",
+    "--parallel": "1",
+    "--flash-attn": "on",
+    "--cache-type-k": "q8_0",
+    "--cache-type-v": "q8_0",
+    "--spec-type": "draft-mtp",
+    "--spec-draft-type-k": "q4_0",
+    "--spec-draft-type-v": "q4_0",
+    "--ctx-size": "16384",
+    "--spec-draft-n-max": "1",
+    "--spec-draft-window": "2048",
+    "--spec-draft-p-min": "0.00"
+  },
+  "kernel_regex": null,
+  "launch_skip": 0,
+  "launch_count": 1,
+  "seed": 42,
+  "temperature": 0,
+  "cli_mode_policy": "prefer single-turn; otherwise advertised raw mode",
+  "prompt_sha256": "3f75598b43c115e7ff7b12f29cd044854747dce4e8894bf1a04e4d37e43b5fc5",
+  "target": "server",
+  "capture_seconds": 90,
+  "cuda_graph_trace": "node",
+  "scope": "cold server startup, native completion and idle until capture expires; not V5 timing",
+  "clock_control": "unchanged",
+  "cache_control": "unchanged",
+  "tool_version": "NVIDIA Nsight Systems version 2026.6.1.251-266139333969v0",
+  "runtime_version": "version: 0.7.0-dev (build 12303, commit ba8becbe8)\nbuilt with MSVC 19.44.35230.0 for Windows AMD64",
+  "removed_environment_keys": [],
+  "gpu": {
+    "index": "0",
+    "name": "NVIDIA GeForce RTX 3060 Ti",
+    "driver": "621.24",
+    "power_limit_w": 100.0,
+    "vram_mib": 8192.0
+  },
+  "artifacts": {
+    "llama-server.exe": {
+      "bytes": 10752,
+      "sha256": "821120fd5b265116d1bd09195892c0fe93122210253d16cc5b8ec57b43454c03"
+    },
+    "llama-server-impl.dll": {
+      "bytes": 8279040,
+      "sha256": "6487947aa993bfa2865f2088345b5529b09c62efb8e93e9ccb7335da6ca4040c"
+    },
+    "llama.dll": {
+      "bytes": 3181568,
+      "sha256": "802d5f39560466faef691ad9ec679a80b77a964c48724f2016c29e265646a2a8"
+    },
+    "ggml-cuda.dll": {
+      "bytes": 226528768,
+      "sha256": "bc6b31d699e502f404803c1e8efa5e94745985bbe0524fc5d5ff8cc95c9d2828"
+    },
+    "Ternary-Bonsai-2.5-27B-PTQ1_0-mtp.gguf": {
+      "bytes": 6232818944,
+      "sha256": "e0fc5f3d47b9c926d52677d303b19df356a2376614b3e1cb9973865fc04ca431"
+    }
+  },
+  "completion_evidence": {
+    "completion_tokens": 256,
+    "prompt_tokens": 20,
+    "prompt_ms": 306.804,
+    "prompt_tokens_per_second": 65.1881983285746,
+    "generation_ms": 4497.728,
+    "generation_tokens_per_second": 56.69529148939198,
+    "draft_tokens": 152,
+    "accepted_draft_tokens": 102,
+    "output_sha256": "48eacffb92cc0ddfb4fd0b762f3620d4940f351b2ba9892ffced5acbdfb032c9",
+    "request_wall_seconds": 4.844
+  },
+  "mtp_log_evidence": false
+}

@@ -1,0 +1,582 @@
+{
+  "schema": 5,
+  "mode": "text",
+  "runs": 3,
+  "tokens": 512,
+  "order_seed": 42,
+  "sampling_seed": 42,
+  "power_limit_w": 100,
+  "profiles": [
+    "draft2-p000",
+    "draft2-p010",
+    "draft2-p025",
+    "draft2-p050",
+    "draft2-p075",
+    "draft2-p090"
+  ],
+  "warmup_tokens_per_server": 128,
+  "workloads": [
+    "short",
+    "long"
+  ],
+  "prompt_sha256": {
+    "short": "3f75598b43c115e7ff7b12f29cd044854747dce4e8894bf1a04e4d37e43b5fc5",
+    "long": "bf27debad95b9bf29f951b9768d161a900a78e87ea56f5cbbf44207d72107850"
+  },
+  "schedule": [
+    {
+      "profile": "baseline-before",
+      "run": 1,
+      "sequence": 1,
+      "workloads": [
+        "long",
+        "short"
+      ],
+      "flags": {
+        "--n-gpu-layers": "99",
+        "--parallel": "1",
+        "--flash-attn": "on",
+        "--cache-type-k": "q8_0",
+        "--cache-type-v": "q8_0",
+        "--spec-type": "draft-mtp",
+        "--spec-draft-type-k": "q4_0",
+        "--spec-draft-type-v": "q4_0",
+        "--ctx-size": "16384",
+        "--spec-draft-n-max": "1",
+        "--spec-draft-window": "2048",
+        "--spec-draft-p-min": "0.00"
+      }
+    },
+    {
+      "profile": "draft2-p050",
+      "run": 1,
+      "sequence": 2,
+      "workloads": [
+        "long",
+        "short"
+      ],
+      "flags": {
+        "--n-gpu-layers": "99",
+        "--parallel": "1",
+        "--flash-attn": "on",
+        "--cache-type-k": "q8_0",
+        "--cache-type-v": "q8_0",
+        "--spec-type": "draft-mtp",
+        "--spec-draft-type-k": "q4_0",
+        "--spec-draft-type-v": "q4_0",
+        "--ctx-size": "16384",
+        "--spec-draft-n-max": "2",
+        "--spec-draft-window": "2048",
+        "--spec-draft-p-min": "0.50"
+      }
+    },
+    {
+      "profile": "draft2-p010",
+      "run": 1,
+      "sequence": 3,
+      "workloads": [
+        "long",
+        "short"
+      ],
+      "flags": {
+        "--n-gpu-layers": "99",
+        "--parallel": "1",
+        "--flash-attn": "on",
+        "--cache-type-k": "q8_0",
+        "--cache-type-v": "q8_0",
+        "--spec-type": "draft-mtp",
+        "--spec-draft-type-k": "q4_0",
+        "--spec-draft-type-v": "q4_0",
+        "--ctx-size": "16384",
+        "--spec-draft-n-max": "2",
+        "--spec-draft-window": "2048",
+        "--spec-draft-p-min": "0.10"
+      }
+    },
+    {
+      "profile": "draft2-p025",
+      "run": 1,
+      "sequence": 4,
+      "workloads": [
+        "long",
+        "short"
+      ],
+      "flags": {
+        "--n-gpu-layers": "99",
+        "--parallel": "1",
+        "--flash-attn": "on",
+        "--cache-type-k": "q8_0",
+        "--cache-type-v": "q8_0",
+        "--spec-type": "draft-mtp",
+        "--spec-draft-type-k": "q4_0",
+        "--spec-draft-type-v": "q4_0",
+        "--ctx-size": "16384",
+        "--spec-draft-n-max": "2",
+        "--spec-draft-window": "2048",
+        "--spec-draft-p-min": "0.25"
+      }
+    },
+    {
+      "profile": "draft2-p075",
+      "run": 1,
+      "sequence": 5,
+      "workloads": [
+        "long",
+        "short"
+      ],
+      "flags": {
+        "--n-gpu-layers": "99",
+        "--parallel": "1",
+        "--flash-attn": "on",
+        "--cache-type-k": "q8_0",
+        "--cache-type-v": "q8_0",
+        "--spec-type": "draft-mtp",
+        "--spec-draft-type-k": "q4_0",
+        "--spec-draft-type-v": "q4_0",
+        "--ctx-size": "16384",
+        "--spec-draft-n-max": "2",
+        "--spec-draft-window": "2048",
+        "--spec-draft-p-min": "0.75"
+      }
+    },
+    {
+      "profile": "draft2-p000",
+      "run": 1,
+      "sequence": 6,
+      "workloads": [
+        "short",
+        "long"
+      ],
+      "flags": {
+        "--n-gpu-layers": "99",
+        "--parallel": "1",
+        "--flash-attn": "on",
+        "--cache-type-k": "q8_0",
+        "--cache-type-v": "q8_0",
+        "--spec-type": "draft-mtp",
+        "--spec-draft-type-k": "q4_0",
+        "--spec-draft-type-v": "q4_0",
+        "--ctx-size": "16384",
+        "--spec-draft-n-max": "2",
+        "--spec-draft-window": "2048",
+        "--spec-draft-p-min": "0.00"
+      }
+    },
+    {
+      "profile": "draft2-p090",
+      "run": 1,
+      "sequence": 7,
+      "workloads": [
+        "long",
+        "short"
+      ],
+      "flags": {
+        "--n-gpu-layers": "99",
+        "--parallel": "1",
+        "--flash-attn": "on",
+        "--cache-type-k": "q8_0",
+        "--cache-type-v": "q8_0",
+        "--spec-type": "draft-mtp",
+        "--spec-draft-type-k": "q4_0",
+        "--spec-draft-type-v": "q4_0",
+        "--ctx-size": "16384",
+        "--spec-draft-n-max": "2",
+        "--spec-draft-window": "2048",
+        "--spec-draft-p-min": "0.90"
+      }
+    },
+    {
+      "profile": "baseline-after",
+      "run": 1,
+      "sequence": 8,
+      "workloads": [
+        "long",
+        "short"
+      ],
+      "flags": {
+        "--n-gpu-layers": "99",
+        "--parallel": "1",
+        "--flash-attn": "on",
+        "--cache-type-k": "q8_0",
+        "--cache-type-v": "q8_0",
+        "--spec-type": "draft-mtp",
+        "--spec-draft-type-k": "q4_0",
+        "--spec-draft-type-v": "q4_0",
+        "--ctx-size": "16384",
+        "--spec-draft-n-max": "1",
+        "--spec-draft-window": "2048",
+        "--spec-draft-p-min": "0.00"
+      }
+    },
+    {
+      "profile": "baseline-before",
+      "run": 2,
+      "sequence": 9,
+      "workloads": [
+        "long",
+        "short"
+      ],
+      "flags": {
+        "--n-gpu-layers": "99",
+        "--parallel": "1",
+        "--flash-attn": "on",
+        "--cache-type-k": "q8_0",
+        "--cache-type-v": "q8_0",
+        "--spec-type": "draft-mtp",
+        "--spec-draft-type-k": "q4_0",
+        "--spec-draft-type-v": "q4_0",
+        "--ctx-size": "16384",
+        "--spec-draft-n-max": "1",
+        "--spec-draft-window": "2048",
+        "--spec-draft-p-min": "0.00"
+      }
+    },
+    {
+      "profile": "draft2-p050",
+      "run": 2,
+      "sequence": 10,
+      "workloads": [
+        "short",
+        "long"
+      ],
+      "flags": {
+        "--n-gpu-layers": "99",
+        "--parallel": "1",
+        "--flash-attn": "on",
+        "--cache-type-k": "q8_0",
+        "--cache-type-v": "q8_0",
+        "--spec-type": "draft-mtp",
+        "--spec-draft-type-k": "q4_0",
+        "--spec-draft-type-v": "q4_0",
+        "--ctx-size": "16384",
+        "--spec-draft-n-max": "2",
+        "--spec-draft-window": "2048",
+        "--spec-draft-p-min": "0.50"
+      }
+    },
+    {
+      "profile": "draft2-p090",
+      "run": 2,
+      "sequence": 11,
+      "workloads": [
+        "long",
+        "short"
+      ],
+      "flags": {
+        "--n-gpu-layers": "99",
+        "--parallel": "1",
+        "--flash-attn": "on",
+        "--cache-type-k": "q8_0",
+        "--cache-type-v": "q8_0",
+        "--spec-type": "draft-mtp",
+        "--spec-draft-type-k": "q4_0",
+        "--spec-draft-type-v": "q4_0",
+        "--ctx-size": "16384",
+        "--spec-draft-n-max": "2",
+        "--spec-draft-window": "2048",
+        "--spec-draft-p-min": "0.90"
+      }
+    },
+    {
+      "profile": "draft2-p025",
+      "run": 2,
+      "sequence": 12,
+      "workloads": [
+        "short",
+        "long"
+      ],
+      "flags": {
+        "--n-gpu-layers": "99",
+        "--parallel": "1",
+        "--flash-attn": "on",
+        "--cache-type-k": "q8_0",
+        "--cache-type-v": "q8_0",
+        "--spec-type": "draft-mtp",
+        "--spec-draft-type-k": "q4_0",
+        "--spec-draft-type-v": "q4_0",
+        "--ctx-size": "16384",
+        "--spec-draft-n-max": "2",
+        "--spec-draft-window": "2048",
+        "--spec-draft-p-min": "0.25"
+      }
+    },
+    {
+      "profile": "draft2-p075",
+      "run": 2,
+      "sequence": 13,
+      "workloads": [
+        "short",
+        "long"
+      ],
+      "flags": {
+        "--n-gpu-layers": "99",
+        "--parallel": "1",
+        "--flash-attn": "on",
+        "--cache-type-k": "q8_0",
+        "--cache-type-v": "q8_0",
+        "--spec-type": "draft-mtp",
+        "--spec-draft-type-k": "q4_0",
+        "--spec-draft-type-v": "q4_0",
+        "--ctx-size": "16384",
+        "--spec-draft-n-max": "2",
+        "--spec-draft-window": "2048",
+        "--spec-draft-p-min": "0.75"
+      }
+    },
+    {
+      "profile": "draft2-p010",
+      "run": 2,
+      "sequence": 14,
+      "workloads": [
+        "long",
+        "short"
+      ],
+      "flags": {
+        "--n-gpu-layers": "99",
+        "--parallel": "1",
+        "--flash-attn": "on",
+        "--cache-type-k": "q8_0",
+        "--cache-type-v": "q8_0",
+        "--spec-type": "draft-mtp",
+        "--spec-draft-type-k": "q4_0",
+        "--spec-draft-type-v": "q4_0",
+        "--ctx-size": "16384",
+        "--spec-draft-n-max": "2",
+        "--spec-draft-window": "2048",
+        "--spec-draft-p-min": "0.10"
+      }
+    },
+    {
+      "profile": "draft2-p000",
+      "run": 2,
+      "sequence": 15,
+      "workloads": [
+        "long",
+        "short"
+      ],
+      "flags": {
+        "--n-gpu-layers": "99",
+        "--parallel": "1",
+        "--flash-attn": "on",
+        "--cache-type-k": "q8_0",
+        "--cache-type-v": "q8_0",
+        "--spec-type": "draft-mtp",
+        "--spec-draft-type-k": "q4_0",
+        "--spec-draft-type-v": "q4_0",
+        "--ctx-size": "16384",
+        "--spec-draft-n-max": "2",
+        "--spec-draft-window": "2048",
+        "--spec-draft-p-min": "0.00"
+      }
+    },
+    {
+      "profile": "baseline-after",
+      "run": 2,
+      "sequence": 16,
+      "workloads": [
+        "short",
+        "long"
+      ],
+      "flags": {
+        "--n-gpu-layers": "99",
+        "--parallel": "1",
+        "--flash-attn": "on",
+        "--cache-type-k": "q8_0",
+        "--cache-type-v": "q8_0",
+        "--spec-type": "draft-mtp",
+        "--spec-draft-type-k": "q4_0",
+        "--spec-draft-type-v": "q4_0",
+        "--ctx-size": "16384",
+        "--spec-draft-n-max": "1",
+        "--spec-draft-window": "2048",
+        "--spec-draft-p-min": "0.00"
+      }
+    },
+    {
+      "profile": "baseline-before",
+      "run": 3,
+      "sequence": 17,
+      "workloads": [
+        "long",
+        "short"
+      ],
+      "flags": {
+        "--n-gpu-layers": "99",
+        "--parallel": "1",
+        "--flash-attn": "on",
+        "--cache-type-k": "q8_0",
+        "--cache-type-v": "q8_0",
+        "--spec-type": "draft-mtp",
+        "--spec-draft-type-k": "q4_0",
+        "--spec-draft-type-v": "q4_0",
+        "--ctx-size": "16384",
+        "--spec-draft-n-max": "1",
+        "--spec-draft-window": "2048",
+        "--spec-draft-p-min": "0.00"
+      }
+    },
+    {
+      "profile": "draft2-p075",
+      "run": 3,
+      "sequence": 18,
+      "workloads": [
+        "long",
+        "short"
+      ],
+      "flags": {
+        "--n-gpu-layers": "99",
+        "--parallel": "1",
+        "--flash-attn": "on",
+        "--cache-type-k": "q8_0",
+        "--cache-type-v": "q8_0",
+        "--spec-type": "draft-mtp",
+        "--spec-draft-type-k": "q4_0",
+        "--spec-draft-type-v": "q4_0",
+        "--ctx-size": "16384",
+        "--spec-draft-n-max": "2",
+        "--spec-draft-window": "2048",
+        "--spec-draft-p-min": "0.75"
+      }
+    },
+    {
+      "profile": "draft2-p050",
+      "run": 3,
+      "sequence": 19,
+      "workloads": [
+        "short",
+        "long"
+      ],
+      "flags": {
+        "--n-gpu-layers": "99",
+        "--parallel": "1",
+        "--flash-attn": "on",
+        "--cache-type-k": "q8_0",
+        "--cache-type-v": "q8_0",
+        "--spec-type": "draft-mtp",
+        "--spec-draft-type-k": "q4_0",
+        "--spec-draft-type-v": "q4_0",
+        "--ctx-size": "16384",
+        "--spec-draft-n-max": "2",
+        "--spec-draft-window": "2048",
+        "--spec-draft-p-min": "0.50"
+      }
+    },
+    {
+      "profile": "draft2-p000",
+      "run": 3,
+      "sequence": 20,
+      "workloads": [
+        "long",
+        "short"
+      ],
+      "flags": {
+        "--n-gpu-layers": "99",
+        "--parallel": "1",
+        "--flash-attn": "on",
+        "--cache-type-k": "q8_0",
+        "--cache-type-v": "q8_0",
+        "--spec-type": "draft-mtp",
+        "--spec-draft-type-k": "q4_0",
+        "--spec-draft-type-v": "q4_0",
+        "--ctx-size": "16384",
+        "--spec-draft-n-max": "2",
+        "--spec-draft-window": "2048",
+        "--spec-draft-p-min": "0.00"
+      }
+    },
+    {
+      "profile": "draft2-p010",
+      "run": 3,
+      "sequence": 21,
+      "workloads": [
+        "short",
+        "long"
+      ],
+      "flags": {
+        "--n-gpu-layers": "99",
+        "--parallel": "1",
+        "--flash-attn": "on",
+        "--cache-type-k": "q8_0",
+        "--cache-type-v": "q8_0",
+        "--spec-type": "draft-mtp",
+        "--spec-draft-type-k": "q4_0",
+        "--spec-draft-type-v": "q4_0",
+        "--ctx-size": "16384",
+        "--spec-draft-n-max": "2",
+        "--spec-draft-window": "2048",
+        "--spec-draft-p-min": "0.10"
+      }
+    },
+    {
+      "profile": "draft2-p090",
+      "run": 3,
+      "sequence": 22,
+      "workloads": [
+        "short",
+        "long"
+      ],
+      "flags": {
+        "--n-gpu-layers": "99",
+        "--parallel": "1",
+        "--flash-attn": "on",
+        "--cache-type-k": "q8_0",
+        "--cache-type-v": "q8_0",
+        "--spec-type": "draft-mtp",
+        "--spec-draft-type-k": "q4_0",
+        "--spec-draft-type-v": "q4_0",
+        "--ctx-size": "16384",
+        "--spec-draft-n-max": "2",
+        "--spec-draft-window": "2048",
+        "--spec-draft-p-min": "0.90"
+      }
+    },
+    {
+      "profile": "draft2-p025",
+      "run": 3,
+      "sequence": 23,
+      "workloads": [
+        "short",
+        "long"
+      ],
+      "flags": {
+        "--n-gpu-layers": "99",
+        "--parallel": "1",
+        "--flash-attn": "on",
+        "--cache-type-k": "q8_0",
+        "--cache-type-v": "q8_0",
+        "--spec-type": "draft-mtp",
+        "--spec-draft-type-k": "q4_0",
+        "--spec-draft-type-v": "q4_0",
+        "--ctx-size": "16384",
+        "--spec-draft-n-max": "2",
+        "--spec-draft-window": "2048",
+        "--spec-draft-p-min": "0.25"
+      }
+    },
+    {
+      "profile": "baseline-after",
+      "run": 3,
+      "sequence": 24,
+      "workloads": [
+        "long",
+        "short"
+      ],
+      "flags": {
+        "--n-gpu-layers": "99",
+        "--parallel": "1",
+        "--flash-attn": "on",
+        "--cache-type-k": "q8_0",
+        "--cache-type-v": "q8_0",
+        "--spec-type": "draft-mtp",
+        "--spec-draft-type-k": "q4_0",
+        "--spec-draft-type-v": "q4_0",
+        "--ctx-size": "16384",
+        "--spec-draft-n-max": "1",
+        "--spec-draft-window": "2048",
+        "--spec-draft-p-min": "0.00"
+      }
+    }
+  ],
+  "requests": 48,
+  "removed_environment_keys": []
+}

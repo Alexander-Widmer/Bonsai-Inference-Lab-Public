@@ -1,0 +1,11 @@
+{
+  "task_runs": 20,
+  "first_pass": 20,
+  "final_pass": 20,
+  "first_compile": 20,
+  "final_compile": 20,
+  "repaired": 0,
+  "final_checks_passed": 90,
+  "final_checks_total": 90,
+  "mean_generation_tps": null
+}

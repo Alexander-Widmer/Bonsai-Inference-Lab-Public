@@ -1,0 +1,114 @@
+{
+  "status": "PASS",
+  "finish_reason": "stop",
+  "json_valid": true,
+  "parse_error": "",
+  "extra_fields": [],
+  "correct": 17,
+  "total": 17,
+  "percent": 100.0,
+  "fields": {
+    "build_id": {
+      "expected": "0B17-I05",
+      "actual": "0B17-I05",
+      "present": true,
+      "correct": true
+    },
+    "build_status": {
+      "expected": "FAILED",
+      "actual": "FAILED",
+      "present": true,
+      "correct": true
+    },
+    "tests_passed": {
+      "expected": 7,
+      "actual": 7,
+      "present": true,
+      "correct": true
+    },
+    "tests_total": {
+      "expected": 8,
+      "actual": 8,
+      "present": true,
+      "correct": true
+    },
+    "power_limit_w": {
+      "expected": 100,
+      "actual": 100,
+      "present": true,
+      "correct": true
+    },
+    "fastest_run": {
+      "expected": "Run B",
+      "actual": "Run B",
+      "present": true,
+      "correct": true
+    },
+    "fastest_tps": {
+      "expected": 59.2,
+      "actual": 59.2,
+      "present": true,
+      "correct": true
+    },
+    "highest_vram_run": {
+      "expected": "Run C",
+      "actual": "Run C",
+      "present": true,
+      "correct": true
+    },
+    "highest_vram_mib": {
+      "expected": 7901,
+      "actual": 7901,
+      "present": true,
+      "correct": true
+    },
+    "failed_run": {
+      "expected": "Run C",
+      "actual": "Run C",
+      "present": true,
+      "correct": true
+    },
+    "failed_marker_color": {
+      "expected": "red",
+      "actual": "red",
+      "present": true,
+      "correct": true
+    },
+    "error_code": {
+      "expected": "CS1002",
+      "actual": "CS1002",
+      "present": true,
+      "correct": true
+    },
+    "error_file": {
+      "expected": "Cache.cs",
+      "actual": "Cache.cs",
+      "present": true,
+      "correct": true
+    },
+    "error_line": {
+      "expected": 18,
+      "actual": 18,
+      "present": true,
+      "correct": true
+    },
+    "corrected_line": {
+      "expected": "return _cache[key];",
+      "actual": "return _cache[key];",
+      "present": true,
+      "correct": true
+    },
+    "speed_difference_tps": {
+      "expected": 44.5,
+      "actual": 44.5,
+      "present": true,
+      "correct": true
+    },
+    "compiler_panel_position": {
+      "expected": "right",
+      "actual": "right",
+      "present": true,
+      "correct": true
+    }
+  }
+}

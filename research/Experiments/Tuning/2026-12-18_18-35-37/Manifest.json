@@ -1,0 +1,43 @@
+{
+  "kind": "Tuning",
+  "schema": 1,
+  "files": [
+    {
+      "path": "Analysis.json.txt",
+      "bytes": 2859,
+      "sha256": "E654F59834FE593BEC0B9E7E7B73F8CE9F9D9EDB0A684B107416D203F071185A"
+    },
+    {
+      "path": "Analysis.md.txt",
+      "bytes": 232,
+      "sha256": "5722A6EDCDDEF43D055CA276F7727D903C0B09E29A99140084762397E967F31B"
+    },
+    {
+      "path": "Completed.json.txt",
+      "bytes": 177,
+      "sha256": "3508777E2E5C3BF5EDCF951D4EB36A1BB88CFD918530A86C675D70F0511199E8"
+    },
+    {
+      "path": "PerformanceSummary.json.txt",
+      "bytes": 2861,
+      "sha256": "4BD28A6F85E41A543F5E7D716ECB68B889EBF8480F0F48B87944FADB449DA787"
+    },
+    {
+      "path": "PerformanceSummary.md.txt",
+      "bytes": 232,
+      "sha256": "5722A6EDCDDEF43D055CA276F7727D903C0B09E29A99140084762397E967F31B"
+    },
+    {
+      "path": "reference-control3-r1-gpu.csv.txt",
+      "bytes": 3560,
+      "sha256": "188CD72399F8E9B0388AB6F4ACB13C7128A0E0E1E9A96BA58E6E065CD084B1D4"
+    },
+    {
+      "path": "RunManifest.json.txt",
+      "bytes": 7840,
+      "sha256": "D13C81AFD614B5A7080A5DDD3643F17B1CB080F194128724808790523C9BF802"
+    }
+  ],
+  "session": "2026-12-18_18-35-37",
+  "publishedUtc": "2026-12-18T17:36:14.2913165Z"
+}

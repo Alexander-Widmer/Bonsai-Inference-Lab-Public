@@ -1,0 +1,8 @@
+{
+  "schema": 37,
+  "complete": true,
+  "kind": "gate34-ubatch-headroom-v37",
+  "rows": 24,
+  "decision": "EQUIVALENCE_FAILED",
+  "deploy": false
+}

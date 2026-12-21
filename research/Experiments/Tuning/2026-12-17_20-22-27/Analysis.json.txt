@@ -1,0 +1,2132 @@
+{
+  "kind": "cuda-offline-v7",
+  "data": {
+    "totals": [
+      {
+        "calls": 157141,
+        "total_ns": 4285852002,
+        "optional_columns": [
+          "registersPerThread",
+          "staticSharedMemory",
+          "dynamicSharedMemory",
+          "localMemoryPerThread",
+          "localMemoryTotal",
+          "sharedMemoryExecuted",
+          "launchType",
+          "cacheConfig",
+          "deviceId",
+          "contextId",
+          "streamId",
+          "graphNodeId"
+        ],
+        "ptq_calls": 40674,
+        "ptq_total_ns": 3300476536,
+        "ordered_signature_sha256": "018c1415d1e48b5bbb0d985ff86a5e1fa77d4ea58eb610ea5839ac24565c13b8"
+      },
+      {
+        "calls": 157141,
+        "total_ns": 6003733830,
+        "optional_columns": [
+          "registersPerThread",
+          "staticSharedMemory",
+          "dynamicSharedMemory",
+          "localMemoryPerThread",
+          "localMemoryTotal",
+          "sharedMemoryExecuted",
+          "launchType",
+          "cacheConfig",
+          "deviceId",
+          "contextId",
+          "streamId",
+          "graphNodeId"
+        ],
+        "ptq_calls": 40674,
+        "ptq_total_ns": 5178221075,
+        "ordered_signature_sha256": "018c1415d1e48b5bbb0d985ff86a5e1fa77d4ea58eb610ea5839ac24565c13b8"
+      }
+    ],
+    "same_optional_columns": true,
+    "required_resource_metadata_complete": true,
+    "same_geometry_counts": true,
+    "same_signature_counts": true,
+    "same_ordered_signature_hash": true,
+    "kernels": [
+      {
+        "name": "void mul_mat_vec_ptq1_0_pt<(int)3, (int)4, (bool)1, (bool)1>(const void *, const void *, ggml_cuda_mm_fusion_args_device, float *, int, int, int, int, int, int, uint3, uint3, bool, const char *, int, int)",
+        "fast": {
+          "calls": 7488,
+          "total_ns": 1229918753,
+          "min_ns": 123200,
+          "median_ns": 160990.0,
+          "p95_ns": 182016.0,
+          "max_ns": 815454,
+          "mean_ns": 164251.9702190171
+        },
+        "slow": {
+          "calls": 7488,
+          "total_ns": 3244383330,
+          "min_ns": 395263,
+          "median_ns": 413247.0,
+          "p95_ns": 451118.9999999999,
+          "max_ns": 1520957,
+          "mean_ns": 433277.68830128206
+        },
+        "slow_fast_total_ratio": 2.6378842684415917,
+        "delta_ns": 2014464577
+      },
+      {
+        "name": "void mul_mat_vec_ptq1_0_pt<(int)4, (int)4, (bool)1, (bool)1>(const void *, const void *, ggml_cuda_mm_fusion_args_device, float *, int, int, int, int, int, int, uint3, uint3, bool, const char *, int, int)",
+        "fast": {
+          "calls": 64,
+          "total_ns": 37924935,
+          "min_ns": 563519,
+          "median_ns": 586398.5,
+          "p95_ns": 647012.5499999999,
+          "max_ns": 675103,
+          "mean_ns": 592577.109375
+        },
+        "slow": {
+          "calls": 64,
+          "total_ns": 354577610,
+          "min_ns": 5393396,
+          "median_ns": 5457524.0,
+          "p95_ns": 5953993.3999999985,
+          "max_ns": 6917105,
+          "mean_ns": 5540275.15625
+        },
+        "slow_fast_total_ratio": 9.349458608169005,
+        "delta_ns": 316652675
+      },
+      {
+        "name": "void mul_mat_vec_ptq1_0_pt<(int)2, (int)4, (bool)0, (bool)0>(const void *, const void *, ggml_cuda_mm_fusion_args_device, float *, int, int, int, int, int, int, uint3, uint3, bool, const char *, int, int)",
+        "fast": {
+          "calls": 145,
+          "total_ns": 3720123,
+          "min_ns": 6688,
+          "median_ns": 26367,
+          "p95_ns": 38451.0,
+          "max_ns": 39328,
+          "mean_ns": 25656.02068965517
+        },
+        "slow": {
+          "calls": 145,
+          "total_ns": 3731033,
+          "min_ns": 6688,
+          "median_ns": 26656,
+          "p95_ns": 38240.0,
+          "max_ns": 39776,
+          "mean_ns": 25731.262068965516
+        },
+        "slow_fast_total_ratio": 1.0029326987306602,
+        "delta_ns": 10910
+      },
+      {
+        "name": "void mul_mat_vec_ptq1_0_pt<(int)2, (int)4, (bool)1, (bool)1>(const void *, const void *, ggml_cuda_mm_fusion_args_device, float *, int, int, int, int, int, int, uint3, uint3, bool, const char *, int, int)",
+        "fast": {
+          "calls": 63,
+          "total_ns": 6285679,
+          "min_ns": 98336,
+          "median_ns": 99200,
+          "p95_ns": 105443.09999999999,
+          "max_ns": 106399,
+          "mean_ns": 99772.68253968254
+        },
+        "slow": {
+          "calls": 63,
+          "total_ns": 6282321,
+          "min_ns": 98400,
+          "median_ns": 99136,
+          "p95_ns": 101955.2,
+          "max_ns": 106272,
+          "mean_ns": 99719.38095238095
+        },
+        "slow_fast_total_ratio": 0.9994657697282983,
+        "delta_ns": -3358
+      },
+      {
+        "name": "void mul_mat_vec_ptq1_0_pt<(int)2, (int)4, (bool)1, (bool)0>(const void *, const void *, ggml_cuda_mm_fusion_args_device, float *, int, int, int, int, int, int, uint3, uint3, bool, const char *, int, int)",
+        "fast": {
+          "calls": 126,
+          "total_ns": 5150073,
+          "min_ns": 23008,
+          "median_ns": 40720.0,
+          "p95_ns": 58528.0,
+          "max_ns": 61024,
+          "mean_ns": 40873.59523809524
+        },
+        "slow": {
+          "calls": 126,
+          "total_ns": 5126451,
+          "min_ns": 23264,
+          "median_ns": 40672.0,
+          "p95_ns": 57871.25,
+          "max_ns": 60352,
+          "mean_ns": 40686.119047619046
+        },
+        "slow_fast_total_ratio": 0.9954132688992953,
+        "delta_ns": -23622
+      },
+      {
+        "name": "void mul_mat_vec_ptq1_0_pt<(int)4, (int)4, (bool)1, (bool)0>(const void *, const void *, ggml_cuda_mm_fusion_args_device, float *, int, int, int, int, int, int, uint3, uint3, bool, const char *, int, int)",
+        "fast": {
+          "calls": 128,
+          "total_ns": 8766287,
+          "min_ns": 28128,
+          "median_ns": 66112.0,
+          "p95_ns": 114152.0,
+          "max_ns": 116512,
+          "mean_ns": 68486.6171875
+        },
+        "slow": {
+          "calls": 128,
+          "total_ns": 8544590,
+          "min_ns": 27008,
+          "median_ns": 64928.0,
+          "p95_ns": 108284.8,
+          "max_ns": 109120,
+          "mean_ns": 66754.609375
+        },
+        "slow_fast_total_ratio": 0.9747102735742054,
+        "delta_ns": -221697
+      },
+      {
+        "name": "void mul_mat_vec_ptq1_0_pt<(int)4, (int)4, (bool)0, (bool)0>(const void *, const void *, ggml_cuda_mm_fusion_args_device, float *, int, int, int, int, int, int, uint3, uint3, bool, const char *, int, int)",
+        "fast": {
+          "calls": 144,
+          "total_ns": 4430168,
+          "min_ns": 8032,
+          "median_ns": 30912.0,
+          "p95_ns": 48542.39999999998,
+          "max_ns": 49600,
+          "mean_ns": 30765.055555555555
+        },
+        "slow": {
+          "calls": 144,
+          "total_ns": 4203251,
+          "min_ns": 7744,
+          "median_ns": 29520.0,
+          "p95_ns": 45423.85,
+          "max_ns": 46272,
+          "mean_ns": 29189.243055555555
+        },
+        "slow_fast_total_ratio": 0.9487791433643149,
+        "delta_ns": -226917
+      },
+      {
+        "name": "void mul_mat_vec_ptq1_0_pt<(int)1, (int)1, (bool)1, (bool)1>(const void *, const void *, ggml_cuda_mm_fusion_args_device, float *, int, int, int, int, int, int, uint3, uint3, bool, const char *, int, int)",
+        "fast": {
+          "calls": 65,
+          "total_ns": 6660469,
+          "min_ns": 98272,
+          "median_ns": 101984,
+          "p95_ns": 106950.4,
+          "max_ns": 108064,
+          "mean_ns": 102468.75384615385
+        },
+        "slow": {
+          "calls": 65,
+          "total_ns": 6426894,
+          "min_ns": 97248,
+          "median_ns": 98176,
+          "p95_ns": 104460.8,
+          "max_ns": 105312,
+          "mean_ns": 98875.2923076923
+        },
+        "slow_fast_total_ratio": 0.9649311482419631,
+        "delta_ns": -233575
+      },
+      {
+        "name": "void mul_mat_vec_ptq1_0_pt<(int)1, (int)1, (bool)1, (bool)0>(const void *, const void *, ggml_cuda_mm_fusion_args_device, float *, int, int, int, int, int, int, uint3, uint3, bool, const char *, int, int)",
+        "fast": {
+          "calls": 129,
+          "total_ns": 5299665,
+          "min_ns": 23008,
+          "median_ns": 56000,
+          "p95_ns": 58918.4,
+          "max_ns": 60672,
+          "mean_ns": 41082.67441860465
+        },
+        "slow": {
+          "calls": 129,
+          "total_ns": 4935833,
+          "min_ns": 20960,
+          "median_ns": 53280,
+          "p95_ns": 56614.4,
+          "max_ns": 57344,
+          "mean_ns": 38262.27131782946
+        },
+        "slow_fast_total_ratio": 0.9313481135128352,
+        "delta_ns": -363832
+      },
+      {
+        "name": "void mul_mat_vec_ptq1_0_pt<(int)1, (int)1, (bool)0, (bool)0>(const void *, const void *, ggml_cuda_mm_fusion_args_device, float *, int, int, int, int, int, int, uint3, uint3, bool, const char *, int, int)",
+        "fast": {
+          "calls": 381,
+          "total_ns": 175045250,
+          "min_ns": 7904,
+          "median_ns": 688414,
+          "p95_ns": 785789.0,
+          "max_ns": 1480252,
+          "mean_ns": 459436.3517060368
+        },
+        "slow": {
+          "calls": 381,
+          "total_ns": 169254165,
+          "min_ns": 5984,
+          "median_ns": 664286,
+          "p95_ns": 684734.0,
+          "max_ns": 2040923,
+          "mean_ns": 444236.6535433071
+        },
+        "slow_fast_total_ratio": 0.9669166401259103,
+        "delta_ns": -5791085
+      },
+      {
+        "name": "void mul_mat_vec_ptq1_0_pt<(int)3, (int)4, (bool)0, (bool)0>(const void *, const void *, ggml_cuda_mm_fusion_args_device, float *, int, int, int, int, int, int, uint3, uint3, bool, const char *, int, int)",
+        "fast": {
+          "calls": 16965,
+          "total_ns": 769536059,
+          "min_ns": 7552,
+          "median_ns": 37248,
+          "p95_ns": 60192.0,
+          "max_ns": 2243163,
+          "mean_ns": 45360.21567933982
+        },
+        "slow": {
+          "calls": 16965,
+          "total_ns": 575186661,
+          "min_ns": 7232,
+          "median_ns": 27680,
+          "p95_ns": 42336.0,
+          "max_ns": 1491932,
+          "mean_ns": 33904.312466843505
+        },
+        "slow_fast_total_ratio": 0.7474460153919831,
+        "delta_ns": -194349398
+      },
+      {
+        "name": "void mul_mat_vec_ptq1_0_pt<(int)3, (int)4, (bool)1, (bool)0>(const void *, const void *, ggml_cuda_mm_fusion_args_device, float *, int, int, int, int, int, int, uint3, uint3, bool, const char *, int, int)",
+        "fast": {
+          "calls": 14976,
+          "total_ns": 1047739075,
+          "min_ns": 26624,
+          "median_ns": 72896.0,
+          "p95_ns": 111072.0,
+          "max_ns": 830462,
+          "mean_ns": 69961.20960202992
+        },
+        "slow": {
+          "calls": 14976,
+          "total_ns": 795568936,
+          "min_ns": 25632,
+          "median_ns": 68960.0,
+          "p95_ns": 77120.0,
+          "max_ns": 901054,
+          "mean_ns": 53122.92574786325
+        },
+        "slow_fast_total_ratio": 0.7593197151685881,
+        "delta_ns": -252170139
+      }
+    ],
+    "launch_groups": [
+      {
+        "name": "void mul_mat_vec_ptq1_0_pt<(int)1, (int)1, (bool)0, (bool)0>(const void *, const void *, ggml_cuda_mm_fusion_args_device, float *, int, int, int, int, int, int, uint3, uint3, bool, const char *, int, int)",
+        "launch": {
+          "gridX": 15520,
+          "gridY": 1,
+          "gridZ": 1,
+          "blockX": 128,
+          "blockY": 1,
+          "blockZ": 1,
+          "registersPerThread": 74,
+          "staticSharedMemory": 0,
+          "dynamicSharedMemory": 2624,
+          "localMemoryPerThread": 0,
+          "localMemoryTotal": 32374784,
+          "sharedMemoryExecuted": 65536,
+          "launchType": 0,
+          "cacheConfig": 0
+        },
+        "fast": {
+          "timing": {
+            "calls": 237,
+            "total_ns": 171307182,
+            "min_ns": 665375,
+            "median_ns": 708862,
+            "p95_ns": 788490.7999999999,
+            "max_ns": 1480252,
+            "mean_ns": 722815.1139240506
+          },
+          "first_relative_ns": 100534392,
+          "last_relative_ns": 5112793836,
+          "distinct_ids": {
+            "deviceId": 1,
+            "contextId": 1,
+            "streamId": 2,
+            "graphNodeId": 5
+          }
+        },
+        "slow": {
+          "timing": {
+            "calls": 237,
+            "total_ns": 165860956,
+            "min_ns": 663838,
+            "median_ns": 664991,
+            "p95_ns": 699140.4,
+            "max_ns": 2040923,
+            "mean_ns": 699835.2573839662
+          },
+          "first_relative_ns": 95572522,
+          "last_relative_ns": 6777512653,
+          "distinct_ids": {
+            "deviceId": 1,
+            "contextId": 1,
+            "streamId": 2,
+            "graphNodeId": 5
+          }
+        },
+        "slow_fast_total_ratio": 0.9682078361431454
+      },
+      {
+        "name": "void mul_mat_vec_ptq1_0_pt<(int)1, (int)1, (bool)0, (bool)0>(const void *, const void *, ggml_cuda_mm_fusion_args_device, float *, int, int, int, int, int, int, uint3, uint3, bool, const char *, int, int)",
+        "launch": {
+          "gridX": 384,
+          "gridY": 1,
+          "gridZ": 1,
+          "blockX": 128,
+          "blockY": 1,
+          "blockZ": 1,
+          "registersPerThread": 74,
+          "staticSharedMemory": 0,
+          "dynamicSharedMemory": 2624,
+          "localMemoryPerThread": 0,
+          "localMemoryTotal": 32374784,
+          "sharedMemoryExecuted": 65536,
+          "launchType": 0,
+          "cacheConfig": 0
+        },
+        "fast": {
+          "timing": {
+            "calls": 48,
+            "total_ns": 1217115,
+            "min_ns": 24543,
+            "median_ns": 25328.0,
+            "p95_ns": 25938.2,
+            "max_ns": 26720,
+            "mean_ns": 25356.5625
+          },
+          "first_relative_ns": 5066469013,
+          "last_relative_ns": 5111093168,
+          "distinct_ids": {
+            "deviceId": 1,
+            "contextId": 1,
+            "streamId": 1,
+            "graphNodeId": null
+          }
+        },
+        "slow": {
+          "timing": {
+            "calls": 48,
+            "total_ns": 1125053,
+            "min_ns": 22912,
+            "median_ns": 23424.0,
+            "p95_ns": 23712.0,
+            "max_ns": 24096,
+            "mean_ns": 23438.604166666668
+          },
+          "first_relative_ns": 6752824930,
+          "last_relative_ns": 6776205744,
+          "distinct_ids": {
+            "deviceId": 1,
+            "contextId": 1,
+            "streamId": 1,
+            "graphNodeId": null
+          }
+        },
+        "slow_fast_total_ratio": 0.9243604753864672
+      },
+      {
+        "name": "void mul_mat_vec_ptq1_0_pt<(int)1, (int)1, (bool)0, (bool)0>(const void *, const void *, ggml_cuda_mm_fusion_args_device, float *, int, int, int, int, int, int, uint3, uint3, bool, const char *, int, int)",
+        "launch": {
+          "gridX": 64,
+          "gridY": 1,
+          "gridZ": 1,
+          "blockX": 128,
+          "blockY": 1,
+          "blockZ": 1,
+          "registersPerThread": 74,
+          "staticSharedMemory": 0,
+          "dynamicSharedMemory": 2624,
+          "localMemoryPerThread": 0,
+          "localMemoryTotal": 32374784,
+          "sharedMemoryExecuted": 65536,
+          "launchType": 0,
+          "cacheConfig": 0
+        },
+        "fast": {
+          "timing": {
+            "calls": 32,
+            "total_ns": 258239,
+            "min_ns": 7904,
+            "median_ns": 8064.0,
+            "p95_ns": 8206.4,
+            "max_ns": 8224,
+            "mean_ns": 8069.96875
+          },
+          "first_relative_ns": 5068042833,
+          "last_relative_ns": 5111595567,
+          "distinct_ids": {
+            "deviceId": 1,
+            "contextId": 1,
+            "streamId": 1,
+            "graphNodeId": null
+          }
+        },
+        "slow": {
+          "timing": {
+            "calls": 32,
+            "total_ns": 197120,
+            "min_ns": 5984,
+            "median_ns": 6176.0,
+            "p95_ns": 6254.4,
+            "max_ns": 6304,
+            "mean_ns": 6160
+          },
+          "first_relative_ns": 6754236223,
+          "last_relative_ns": 6776501231,
+          "distinct_ids": {
+            "deviceId": 1,
+            "contextId": 1,
+            "streamId": 1,
+            "graphNodeId": null
+          }
+        },
+        "slow_fast_total_ratio": 0.7633238976297151
+      },
+      {
+        "name": "void mul_mat_vec_ptq1_0_pt<(int)1, (int)1, (bool)0, (bool)0>(const void *, const void *, ggml_cuda_mm_fusion_args_device, float *, int, int, int, int, int, int, uint3, uint3, bool, const char *, int, int)",
+        "launch": {
+          "gridX": 640,
+          "gridY": 1,
+          "gridZ": 1,
+          "blockX": 128,
+          "blockY": 1,
+          "blockZ": 1,
+          "registersPerThread": 74,
+          "staticSharedMemory": 0,
+          "dynamicSharedMemory": 2624,
+          "localMemoryPerThread": 0,
+          "localMemoryTotal": 32374784,
+          "sharedMemoryExecuted": 65536,
+          "launchType": 0,
+          "cacheConfig": 0
+        },
+        "fast": {
+          "timing": {
+            "calls": 48,
+            "total_ns": 1626396,
+            "min_ns": 33216,
+            "median_ns": 33776.0,
+            "p95_ns": 35124.8,
+            "max_ns": 35327,
+            "mean_ns": 33883.25
+          },
+          "first_relative_ns": 5066304565,
+          "last_relative_ns": 5111031472,
+          "distinct_ids": {
+            "deviceId": 1,
+            "contextId": 1,
+            "streamId": 1,
+            "graphNodeId": null
+          }
+        },
+        "slow": {
+          "timing": {
+            "calls": 48,
+            "total_ns": 1483741,
+            "min_ns": 30431,
+            "median_ns": 30784.0,
+            "p95_ns": 31804.8,
+            "max_ns": 32576,
+            "mean_ns": 30911.270833333332
+          },
+          "first_relative_ns": 6752685410,
+          "last_relative_ns": 6776150288,
+          "distinct_ids": {
+            "deviceId": 1,
+            "contextId": 1,
+            "streamId": 1,
+            "graphNodeId": null
+          }
+        },
+        "slow_fast_total_ratio": 0.9122876593400377
+      },
+      {
+        "name": "void mul_mat_vec_ptq1_0_pt<(int)1, (int)1, (bool)0, (bool)0>(const void *, const void *, ggml_cuda_mm_fusion_args_device, float *, int, int, int, int, int, int, uint3, uint3, bool, const char *, int, int)",
+        "launch": {
+          "gridX": 768,
+          "gridY": 1,
+          "gridZ": 1,
+          "blockX": 128,
+          "blockY": 1,
+          "blockZ": 1,
+          "registersPerThread": 74,
+          "staticSharedMemory": 0,
+          "dynamicSharedMemory": 2624,
+          "localMemoryPerThread": 0,
+          "localMemoryTotal": 32374784,
+          "sharedMemoryExecuted": 65536,
+          "launchType": 0,
+          "cacheConfig": 0
+        },
+        "fast": {
+          "timing": {
+            "calls": 16,
+            "total_ns": 636318,
+            "min_ns": 39360,
+            "median_ns": 39712.0,
+            "p95_ns": 40392.0,
+            "max_ns": 40608,
+            "mean_ns": 39769.875
+          },
+          "first_relative_ns": 5067989553,
+          "last_relative_ns": 5111512815,
+          "distinct_ids": {
+            "deviceId": 1,
+            "contextId": 1,
+            "streamId": 1,
+            "graphNodeId": null
+          }
+        },
+        "slow": {
+          "timing": {
+            "calls": 16,
+            "total_ns": 587295,
+            "min_ns": 36256,
+            "median_ns": 36575.5,
+            "p95_ns": 37704.0,
+            "max_ns": 38304,
+            "mean_ns": 36705.9375
+          },
+          "first_relative_ns": 6754189087,
+          "last_relative_ns": 6776472879,
+          "distinct_ids": {
+            "deviceId": 1,
+            "contextId": 1,
+            "streamId": 1,
+            "graphNodeId": null
+          }
+        },
+        "slow_fast_total_ratio": 0.9229583321546774
+      },
+      {
+        "name": "void mul_mat_vec_ptq1_0_pt<(int)1, (int)1, (bool)1, (bool)0>(const void *, const void *, ggml_cuda_mm_fusion_args_device, float *, int, int, int, int, int, int, uint3, uint3, bool, const char *, int, int)",
+        "launch": {
+          "gridX": 640,
+          "gridY": 1,
+          "gridZ": 1,
+          "blockX": 128,
+          "blockY": 1,
+          "blockZ": 1,
+          "registersPerThread": 76,
+          "staticSharedMemory": 0,
+          "dynamicSharedMemory": 1568,
+          "localMemoryPerThread": 0,
+          "localMemoryTotal": 32374784,
+          "sharedMemoryExecuted": 32768,
+          "launchType": 0,
+          "cacheConfig": 0
+        },
+        "fast": {
+          "timing": {
+            "calls": 64,
+            "total_ns": 1506971,
+            "min_ns": 23008,
+            "median_ns": 23456.0,
+            "p95_ns": 24300.8,
+            "max_ns": 24864,
+            "mean_ns": 23546.421875
+          },
+          "first_relative_ns": 5066638741,
+          "last_relative_ns": 5111896430,
+          "distinct_ids": {
+            "deviceId": 1,
+            "contextId": 1,
+            "streamId": 1,
+            "graphNodeId": null
+          }
+        },
+        "slow": {
+          "timing": {
+            "calls": 64,
+            "total_ns": 1381087,
+            "min_ns": 20960,
+            "median_ns": 21568.0,
+            "p95_ns": 22275.199999999997,
+            "max_ns": 23104,
+            "mean_ns": 21579.484375
+          },
+          "first_relative_ns": 6752963298,
+          "last_relative_ns": 6776610351,
+          "distinct_ids": {
+            "deviceId": 1,
+            "contextId": 1,
+            "streamId": 1,
+            "graphNodeId": null
+          }
+        },
+        "slow_fast_total_ratio": 0.9164655457868798
+      },
+      {
+        "name": "void mul_mat_vec_ptq1_0_pt<(int)1, (int)1, (bool)1, (bool)0>(const void *, const void *, ggml_cuda_mm_fusion_args_device, float *, int, int, int, int, int, int, uint3, uint3, bool, const char *, int, int)",
+        "launch": {
+          "gridX": 320,
+          "gridY": 1,
+          "gridZ": 1,
+          "blockX": 128,
+          "blockY": 1,
+          "blockZ": 1,
+          "registersPerThread": 76,
+          "staticSharedMemory": 0,
+          "dynamicSharedMemory": 8768,
+          "localMemoryPerThread": 0,
+          "localMemoryTotal": 32374784,
+          "sharedMemoryExecuted": 65536,
+          "launchType": 0,
+          "cacheConfig": 0
+        },
+        "fast": {
+          "timing": {
+            "calls": 65,
+            "total_ns": 3792694,
+            "min_ns": 56000,
+            "median_ns": 58176,
+            "p95_ns": 60185.4,
+            "max_ns": 60672,
+            "mean_ns": 58349.13846153846
+          },
+          "first_relative_ns": 100408760,
+          "last_relative_ns": 5112081646,
+          "distinct_ids": {
+            "deviceId": 1,
+            "contextId": 1,
+            "streamId": 1,
+            "graphNodeId": null
+          }
+        },
+        "slow": {
+          "timing": {
+            "calls": 65,
+            "total_ns": 3554746,
+            "min_ns": 53280,
+            "median_ns": 53952,
+            "p95_ns": 56921.6,
+            "max_ns": 57344,
+            "mean_ns": 54688.4
+          },
+          "first_relative_ns": 94104526,
+          "last_relative_ns": 6776815662,
+          "distinct_ids": {
+            "deviceId": 1,
+            "contextId": 1,
+            "streamId": 1,
+            "graphNodeId": null
+          }
+        },
+        "slow_fast_total_ratio": 0.937261482207634
+      },
+      {
+        "name": "void mul_mat_vec_ptq1_0_pt<(int)1, (int)1, (bool)1, (bool)1>(const void *, const void *, ggml_cuda_mm_fusion_args_device, float *, int, int, int, int, int, int, uint3, uint3, bool, const char *, int, int)",
+        "launch": {
+          "gridX": 1088,
+          "gridY": 1,
+          "gridZ": 1,
+          "blockX": 128,
+          "blockY": 1,
+          "blockZ": 1,
+          "registersPerThread": 98,
+          "staticSharedMemory": 0,
+          "dynamicSharedMemory": 5248,
+          "localMemoryPerThread": 0,
+          "localMemoryTotal": 32374784,
+          "sharedMemoryExecuted": 65536,
+          "launchType": 0,
+          "cacheConfig": 0
+        },
+        "fast": {
+          "timing": {
+            "calls": 65,
+            "total_ns": 6660469,
+            "min_ns": 98272,
+            "median_ns": 101984,
+            "p95_ns": 106950.4,
+            "max_ns": 108064,
+            "mean_ns": 102468.75384615385
+          },
+          "first_relative_ns": 100241977,
+          "last_relative_ns": 5112014158,
+          "distinct_ids": {
+            "deviceId": 1,
+            "contextId": 1,
+            "streamId": 1,
+            "graphNodeId": null
+          }
+        },
+        "slow": {
+          "timing": {
+            "calls": 65,
+            "total_ns": 6426894,
+            "min_ns": 97248,
+            "median_ns": 98176,
+            "p95_ns": 104460.8,
+            "max_ns": 105312,
+            "mean_ns": 98875.2923076923
+          },
+          "first_relative_ns": 93944110,
+          "last_relative_ns": 6776751566,
+          "distinct_ids": {
+            "deviceId": 1,
+            "contextId": 1,
+            "streamId": 1,
+            "graphNodeId": null
+          }
+        },
+        "slow_fast_total_ratio": 0.9649311482419631
+      },
+      {
+        "name": "void mul_mat_vec_ptq1_0_pt<(int)2, (int)4, (bool)0, (bool)0>(const void *, const void *, ggml_cuda_mm_fusion_args_device, float *, int, int, int, int, int, int, uint3, uint3, bool, const char *, int, int)",
+        "launch": {
+          "gridX": 640,
+          "gridY": 1,
+          "gridZ": 1,
+          "blockX": 128,
+          "blockY": 1,
+          "blockZ": 1,
+          "registersPerThread": 128,
+          "staticSharedMemory": 0,
+          "dynamicSharedMemory": 3136,
+          "localMemoryPerThread": 0,
+          "localMemoryTotal": 32374784,
+          "sharedMemoryExecuted": 65536,
+          "launchType": 0,
+          "cacheConfig": 0
+        },
+        "fast": {
+          "timing": {
+            "calls": 1,
+            "total_ns": 23264,
+            "min_ns": 23264,
+            "median_ns": 23264,
+            "p95_ns": 23264.0,
+            "max_ns": 23264,
+            "mean_ns": 23264
+          },
+          "first_relative_ns": 99362939,
+          "last_relative_ns": 99386203,
+          "distinct_ids": {
+            "deviceId": 1,
+            "contextId": 1,
+            "streamId": 1,
+            "graphNodeId": null
+          }
+        },
+        "slow": {
+          "timing": {
+            "calls": 1,
+            "total_ns": 23488,
+            "min_ns": 23488,
+            "median_ns": 23488,
+            "p95_ns": 23488.0,
+            "max_ns": 23488,
+            "mean_ns": 23488
+          },
+          "first_relative_ns": 93380303,
+          "last_relative_ns": 93403791,
+          "distinct_ids": {
+            "deviceId": 1,
+            "contextId": 1,
+            "streamId": 1,
+            "graphNodeId": null
+          }
+        },
+        "slow_fast_total_ratio": 1.0096286107290233
+      },
+      {
+        "name": "void mul_mat_vec_ptq1_0_pt<(int)2, (int)4, (bool)0, (bool)0>(const void *, const void *, ggml_cuda_mm_fusion_args_device, float *, int, int, int, int, int, int, uint3, uint3, bool, const char *, int, int)",
+        "launch": {
+          "gridX": 1024,
+          "gridY": 1,
+          "gridZ": 1,
+          "blockX": 128,
+          "blockY": 1,
+          "blockZ": 1,
+          "registersPerThread": 128,
+          "staticSharedMemory": 0,
+          "dynamicSharedMemory": 3936,
+          "localMemoryPerThread": 0,
+          "localMemoryTotal": 32374784,
+          "sharedMemoryExecuted": 65536,
+          "launchType": 0,
+          "cacheConfig": 0
+        },
+        "fast": {
+          "timing": {
+            "calls": 16,
+            "total_ns": 614878,
+            "min_ns": 37824,
+            "median_ns": 38431.5,
+            "p95_ns": 39256.0,
+            "max_ns": 39328,
+            "mean_ns": 38429.875
+          },
+          "first_relative_ns": 63536845,
+          "last_relative_ns": 99212283,
+          "distinct_ids": {
+            "deviceId": 1,
+            "contextId": 1,
+            "streamId": 1,
+            "graphNodeId": null
+          }
+        },
+        "slow": {
+          "timing": {
+            "calls": 16,
+            "total_ns": 614239,
+            "min_ns": 37856,
+            "median_ns": 38240.0,
+            "p95_ns": 39464.0,
+            "max_ns": 39776,
+            "mean_ns": 38389.9375
+          },
+          "first_relative_ns": 59512859,
+          "last_relative_ns": 93241520,
+          "distinct_ids": {
+            "deviceId": 1,
+            "contextId": 1,
+            "streamId": 1,
+            "graphNodeId": null
+          }
+        },
+        "slow_fast_total_ratio": 0.9989607694534526
+      },
+      {
+        "name": "void mul_mat_vec_ptq1_0_pt<(int)2, (int)4, (bool)0, (bool)0>(const void *, const void *, ggml_cuda_mm_fusion_args_device, float *, int, int, int, int, int, int, uint3, uint3, bool, const char *, int, int)",
+        "launch": {
+          "gridX": 512,
+          "gridY": 1,
+          "gridZ": 1,
+          "blockX": 128,
+          "blockY": 1,
+          "blockZ": 1,
+          "registersPerThread": 128,
+          "staticSharedMemory": 0,
+          "dynamicSharedMemory": 3936,
+          "localMemoryPerThread": 0,
+          "localMemoryTotal": 32374784,
+          "sharedMemoryExecuted": 65536,
+          "launchType": 0,
+          "cacheConfig": 0
+        },
+        "fast": {
+          "timing": {
+            "calls": 48,
+            "total_ns": 1253310,
+            "min_ns": 25600,
+            "median_ns": 26080.0,
+            "p95_ns": 26558.4,
+            "max_ns": 26848,
+            "mean_ns": 26110.625
+          },
+          "first_relative_ns": 56999516,
+          "last_relative_ns": 98943900,
+          "distinct_ids": {
+            "deviceId": 1,
+            "contextId": 1,
+            "streamId": 1,
+            "graphNodeId": null
+          }
+        },
+        "slow": {
+          "timing": {
+            "calls": 48,
+            "total_ns": 1261054,
+            "min_ns": 25664,
+            "median_ns": 26144.0,
+            "p95_ns": 27345.6,
+            "max_ns": 27776,
+            "mean_ns": 26271.958333333332
+          },
+          "first_relative_ns": 52478571,
+          "last_relative_ns": 92973008,
+          "distinct_ids": {
+            "deviceId": 1,
+            "contextId": 1,
+            "streamId": 1,
+            "graphNodeId": null
+          }
+        },
+        "slow_fast_total_ratio": 1.006178838435822
+      },
+      {
+        "name": "void mul_mat_vec_ptq1_0_pt<(int)2, (int)4, (bool)0, (bool)0>(const void *, const void *, ggml_cuda_mm_fusion_args_device, float *, int, int, int, int, int, int, uint3, uint3, bool, const char *, int, int)",
+        "launch": {
+          "gridX": 854,
+          "gridY": 1,
+          "gridZ": 1,
+          "blockX": 128,
+          "blockY": 1,
+          "blockZ": 1,
+          "registersPerThread": 128,
+          "staticSharedMemory": 0,
+          "dynamicSharedMemory": 3936,
+          "localMemoryPerThread": 0,
+          "localMemoryTotal": 32374784,
+          "sharedMemoryExecuted": 65536,
+          "launchType": 0,
+          "cacheConfig": 0
+        },
+        "fast": {
+          "timing": {
+            "calls": 48,
+            "total_ns": 1608127,
+            "min_ns": 32512,
+            "median_ns": 33264.0,
+            "p95_ns": 35360.0,
+            "max_ns": 35584,
+            "mean_ns": 33502.645833333336
+          },
+          "first_relative_ns": 43762939,
+          "last_relative_ns": 98857372,
+          "distinct_ids": {
+            "deviceId": 1,
+            "contextId": 1,
+            "streamId": 1,
+            "graphNodeId": null
+          }
+        },
+        "slow": {
+          "timing": {
+            "calls": 48,
+            "total_ns": 1610749,
+            "min_ns": 32928,
+            "median_ns": 33296.0,
+            "p95_ns": 34793.6,
+            "max_ns": 37248,
+            "mean_ns": 33557.270833333336
+          },
+          "first_relative_ns": 40019655,
+          "last_relative_ns": 92884880,
+          "distinct_ids": {
+            "deviceId": 1,
+            "contextId": 1,
+            "streamId": 1,
+            "graphNodeId": null
+          }
+        },
+        "slow_fast_total_ratio": 1.0016304682403816
+      },
+      {
+        "name": "void mul_mat_vec_ptq1_0_pt<(int)2, (int)4, (bool)0, (bool)0>(const void *, const void *, ggml_cuda_mm_fusion_args_device, float *, int, int, int, int, int, int, uint3, uint3, bool, const char *, int, int)",
+        "launch": {
+          "gridX": 86,
+          "gridY": 1,
+          "gridZ": 1,
+          "blockX": 128,
+          "blockY": 1,
+          "blockZ": 1,
+          "registersPerThread": 128,
+          "staticSharedMemory": 0,
+          "dynamicSharedMemory": 3936,
+          "localMemoryPerThread": 0,
+          "localMemoryTotal": 32374784,
+          "sharedMemoryExecuted": 65536,
+          "launchType": 0,
+          "cacheConfig": 0
+        },
+        "fast": {
+          "timing": {
+            "calls": 32,
+            "total_ns": 220544,
+            "min_ns": 6688,
+            "median_ns": 6880.0,
+            "p95_ns": 7097.6,
+            "max_ns": 7264,
+            "mean_ns": 6892
+          },
+          "first_relative_ns": 65595176,
+          "last_relative_ns": 99242107,
+          "distinct_ids": {
+            "deviceId": 1,
+            "contextId": 1,
+            "streamId": 1,
+            "graphNodeId": null
+          }
+        },
+        "slow": {
+          "timing": {
+            "calls": 32,
+            "total_ns": 221503,
+            "min_ns": 6688,
+            "median_ns": 6880.0,
+            "p95_ns": 7283.2,
+            "max_ns": 7424,
+            "mean_ns": 6921.96875
+          },
+          "first_relative_ns": 61742358,
+          "last_relative_ns": 93271056,
+          "distinct_ids": {
+            "deviceId": 1,
+            "contextId": 1,
+            "streamId": 1,
+            "graphNodeId": null
+          }
+        },
+        "slow_fast_total_ratio": 1.0043483386535113
+      },
+      {
+        "name": "void mul_mat_vec_ptq1_0_pt<(int)2, (int)4, (bool)1, (bool)0>(const void *, const void *, ggml_cuda_mm_fusion_args_device, float *, int, int, int, int, int, int, uint3, uint3, bool, const char *, int, int)",
+        "launch": {
+          "gridX": 427,
+          "gridY": 1,
+          "gridZ": 1,
+          "blockX": 128,
+          "blockY": 1,
+          "blockZ": 1,
+          "registersPerThread": 128,
+          "staticSharedMemory": 0,
+          "dynamicSharedMemory": 13152,
+          "localMemoryPerThread": 0,
+          "localMemoryTotal": 32374784,
+          "sharedMemoryExecuted": 65536,
+          "launchType": 0,
+          "cacheConfig": 0
+        },
+        "fast": {
+          "timing": {
+            "calls": 63,
+            "total_ns": 3624219,
+            "min_ns": 56096,
+            "median_ns": 57440,
+            "p95_ns": 59001.6,
+            "max_ns": 61024,
+            "mean_ns": 57527.28571428572
+          },
+          "first_relative_ns": 62546608,
+          "last_relative_ns": 99162043,
+          "distinct_ids": {
+            "deviceId": 1,
+            "contextId": 1,
+            "streamId": 1,
+            "graphNodeId": null
+          }
+        },
+        "slow": {
+          "timing": {
+            "calls": 63,
+            "total_ns": 3597493,
+            "min_ns": 55904,
+            "median_ns": 56992,
+            "p95_ns": 58262.3,
+            "max_ns": 60352,
+            "mean_ns": 57103.06349206349
+          },
+          "first_relative_ns": 58137918,
+          "last_relative_ns": 93191440,
+          "distinct_ids": {
+            "deviceId": 1,
+            "contextId": 1,
+            "streamId": 1,
+            "graphNodeId": null
+          }
+        },
+        "slow_fast_total_ratio": 0.992625721569254
+      },
+      {
+        "name": "void mul_mat_vec_ptq1_0_pt<(int)2, (int)4, (bool)1, (bool)0>(const void *, const void *, ggml_cuda_mm_fusion_args_device, float *, int, int, int, int, int, int, uint3, uint3, bool, const char *, int, int)",
+        "launch": {
+          "gridX": 640,
+          "gridY": 1,
+          "gridZ": 1,
+          "blockX": 128,
+          "blockY": 1,
+          "blockZ": 1,
+          "registersPerThread": 128,
+          "staticSharedMemory": 0,
+          "dynamicSharedMemory": 3136,
+          "localMemoryPerThread": 0,
+          "localMemoryTotal": 32374784,
+          "sharedMemoryExecuted": 65536,
+          "launchType": 0,
+          "cacheConfig": 0
+        },
+        "fast": {
+          "timing": {
+            "calls": 63,
+            "total_ns": 1525854,
+            "min_ns": 23008,
+            "median_ns": 24192,
+            "p95_ns": 25145.6,
+            "max_ns": 25344,
+            "mean_ns": 24219.904761904763
+          },
+          "first_relative_ns": 62334608,
+          "last_relative_ns": 98986012,
+          "distinct_ids": {
+            "deviceId": 1,
+            "contextId": 1,
+            "streamId": 1,
+            "graphNodeId": null
+          }
+        },
+        "slow": {
+          "timing": {
+            "calls": 63,
+            "total_ns": 1528958,
+            "min_ns": 23264,
+            "median_ns": 24256,
+            "p95_ns": 25241.6,
+            "max_ns": 25440,
+            "mean_ns": 24269.174603174604
+          },
+          "first_relative_ns": 57919487,
+          "last_relative_ns": 93015536,
+          "distinct_ids": {
+            "deviceId": 1,
+            "contextId": 1,
+            "streamId": 1,
+            "graphNodeId": null
+          }
+        },
+        "slow_fast_total_ratio": 1.0020342706445047
+      },
+      {
+        "name": "void mul_mat_vec_ptq1_0_pt<(int)2, (int)4, (bool)1, (bool)1>(const void *, const void *, ggml_cuda_mm_fusion_args_device, float *, int, int, int, int, int, int, uint3, uint3, bool, const char *, int, int)",
+        "launch": {
+          "gridX": 1451,
+          "gridY": 1,
+          "gridZ": 1,
+          "blockX": 128,
+          "blockY": 1,
+          "blockZ": 1,
+          "registersPerThread": 128,
+          "staticSharedMemory": 0,
+          "dynamicSharedMemory": 7872,
+          "localMemoryPerThread": 0,
+          "localMemoryTotal": 32374784,
+          "sharedMemoryExecuted": 65536,
+          "launchType": 0,
+          "cacheConfig": 0
+        },
+        "fast": {
+          "timing": {
+            "calls": 63,
+            "total_ns": 6285679,
+            "min_ns": 98336,
+            "median_ns": 99200,
+            "p95_ns": 105443.09999999999,
+            "max_ns": 106399,
+            "mean_ns": 99772.68253968254
+          },
+          "first_relative_ns": 62440944,
+          "last_relative_ns": 99096955,
+          "distinct_ids": {
+            "deviceId": 1,
+            "contextId": 1,
+            "streamId": 1,
+            "graphNodeId": null
+          }
+        },
+        "slow": {
+          "timing": {
+            "calls": 63,
+            "total_ns": 6282321,
+            "min_ns": 98400,
+            "median_ns": 99136,
+            "p95_ns": 101955.2,
+            "max_ns": 106272,
+            "mean_ns": 99719.38095238095
+          },
+          "first_relative_ns": 58031838,
+          "last_relative_ns": 93126064,
+          "distinct_ids": {
+            "deviceId": 1,
+            "contextId": 1,
+            "streamId": 1,
+            "graphNodeId": null
+          }
+        },
+        "slow_fast_total_ratio": 0.9994657697282983
+      },
+      {
+        "name": "void mul_mat_vec_ptq1_0_pt<(int)3, (int)4, (bool)0, (bool)0>(const void *, const void *, ggml_cuda_mm_fusion_args_device, float *, int, int, int, int, int, int, uint3, uint3, bool, const char *, int, int)",
+        "launch": {
+          "gridX": 1024,
+          "gridY": 1,
+          "gridZ": 1,
+          "blockX": 128,
+          "blockY": 1,
+          "blockZ": 1,
+          "registersPerThread": 164,
+          "staticSharedMemory": 0,
+          "dynamicSharedMemory": 5904,
+          "localMemoryPerThread": 0,
+          "localMemoryTotal": 32374784,
+          "sharedMemoryExecuted": 65536,
+          "launchType": 0,
+          "cacheConfig": 0
+        },
+        "fast": {
+          "timing": {
+            "calls": 1872,
+            "total_ns": 111625196,
+            "min_ns": 41504,
+            "median_ns": 58656.0,
+            "p95_ns": 66363.9,
+            "max_ns": 641470,
+            "mean_ns": 59628.844017094016
+          },
+          "first_relative_ns": 625749183,
+          "last_relative_ns": 5060305699,
+          "distinct_ids": {
+            "deviceId": 1,
+            "contextId": 1,
+            "streamId": 1,
+            "graphNodeId": 16
+          }
+        },
+        "slow": {
+          "timing": {
+            "calls": 1872,
+            "total_ns": 81980408,
+            "min_ns": 39776,
+            "median_ns": 42111.0,
+            "p95_ns": 43264.0,
+            "max_ns": 626206,
+            "mean_ns": 43792.95299145299
+          },
+          "first_relative_ns": 917271197,
+          "last_relative_ns": 6747826669,
+          "distinct_ids": {
+            "deviceId": 1,
+            "contextId": 1,
+            "streamId": 1,
+            "graphNodeId": 16
+          }
+        },
+        "slow_fast_total_ratio": 0.7344256578057878
+      },
+      {
+        "name": "void mul_mat_vec_ptq1_0_pt<(int)3, (int)4, (bool)0, (bool)0>(const void *, const void *, ggml_cuda_mm_fusion_args_device, float *, int, int, int, int, int, int, uint3, uint3, bool, const char *, int, int)",
+        "launch": {
+          "gridX": 20694,
+          "gridY": 1,
+          "gridZ": 1,
+          "blockX": 128,
+          "blockY": 1,
+          "blockZ": 1,
+          "registersPerThread": 164,
+          "staticSharedMemory": 0,
+          "dynamicSharedMemory": 5904,
+          "localMemoryPerThread": 0,
+          "localMemoryTotal": 32374784,
+          "sharedMemoryExecuted": 65536,
+          "launchType": 0,
+          "cacheConfig": 0
+        },
+        "fast": {
+          "timing": {
+            "calls": 117,
+            "total_ns": 130231257,
+            "min_ns": 748863,
+            "median_ns": 1079358,
+            "p95_ns": 1295574.5999999994,
+            "max_ns": 2243163,
+            "mean_ns": 1113087.6666666667
+          },
+          "first_relative_ns": 650728549,
+          "last_relative_ns": 5061776767,
+          "distinct_ids": {
+            "deviceId": 1,
+            "contextId": 1,
+            "streamId": 1,
+            "graphNodeId": 1
+          }
+        },
+        "slow": {
+          "timing": {
+            "calls": 117,
+            "total_ns": 93126487,
+            "min_ns": 742943,
+            "median_ns": 759198,
+            "p95_ns": 1203652.2,
+            "max_ns": 1491932,
+            "mean_ns": 795952.8803418804
+          },
+          "first_relative_ns": 958807296,
+          "last_relative_ns": 6749211754,
+          "distinct_ids": {
+            "deviceId": 1,
+            "contextId": 1,
+            "streamId": 1,
+            "graphNodeId": 1
+          }
+        },
+        "slow_fast_total_ratio": 0.7150855266643091
+      },
+      {
+        "name": "void mul_mat_vec_ptq1_0_pt<(int)3, (int)4, (bool)0, (bool)0>(const void *, const void *, ggml_cuda_mm_fusion_args_device, float *, int, int, int, int, int, int, uint3, uint3, bool, const char *, int, int)",
+        "launch": {
+          "gridX": 512,
+          "gridY": 1,
+          "gridZ": 1,
+          "blockX": 128,
+          "blockY": 1,
+          "blockZ": 1,
+          "registersPerThread": 164,
+          "staticSharedMemory": 0,
+          "dynamicSharedMemory": 5904,
+          "localMemoryPerThread": 0,
+          "localMemoryTotal": 32374784,
+          "sharedMemoryExecuted": 65536,
+          "launchType": 0,
+          "cacheConfig": 0
+        },
+        "fast": {
+          "timing": {
+            "calls": 5616,
+            "total_ns": 199710417,
+            "min_ns": 26688,
+            "median_ns": 34880.0,
+            "p95_ns": 38879.0,
+            "max_ns": 452927,
+            "mean_ns": 35560.97168803419
+          },
+          "first_relative_ns": 624327714,
+          "last_relative_ns": 5059919396,
+          "distinct_ids": {
+            "deviceId": 1,
+            "contextId": 1,
+            "streamId": 1,
+            "graphNodeId": 48
+          }
+        },
+        "slow": {
+          "timing": {
+            "calls": 5616,
+            "total_ns": 159632673,
+            "min_ns": 25696,
+            "median_ns": 27168.0,
+            "p95_ns": 28384.0,
+            "max_ns": 627390,
+            "mean_ns": 28424.62126068376
+          },
+          "first_relative_ns": 914988898,
+          "last_relative_ns": 6747243758,
+          "distinct_ids": {
+            "deviceId": 1,
+            "contextId": 1,
+            "streamId": 1,
+            "graphNodeId": 48
+          }
+        },
+        "slow_fast_total_ratio": 0.7993207134508161
+      },
+      {
+        "name": "void mul_mat_vec_ptq1_0_pt<(int)3, (int)4, (bool)0, (bool)0>(const void *, const void *, ggml_cuda_mm_fusion_args_device, float *, int, int, int, int, int, int, uint3, uint3, bool, const char *, int, int)",
+        "launch": {
+          "gridX": 854,
+          "gridY": 1,
+          "gridZ": 1,
+          "blockX": 128,
+          "blockY": 1,
+          "blockZ": 1,
+          "registersPerThread": 164,
+          "staticSharedMemory": 0,
+          "dynamicSharedMemory": 5904,
+          "localMemoryPerThread": 0,
+          "localMemoryTotal": 32374784,
+          "sharedMemoryExecuted": 65536,
+          "launchType": 0,
+          "cacheConfig": 0
+        },
+        "fast": {
+          "timing": {
+            "calls": 5616,
+            "total_ns": 289433450,
+            "min_ns": 35712,
+            "median_ns": 50464.0,
+            "p95_ns": 57191.75,
+            "max_ns": 606271,
+            "mean_ns": 51537.29522792023
+          },
+          "first_relative_ns": 624156707,
+          "last_relative_ns": 5059834276,
+          "distinct_ids": {
+            "deviceId": 1,
+            "contextId": 1,
+            "streamId": 1,
+            "graphNodeId": 48
+          }
+        },
+        "slow": {
+          "timing": {
+            "calls": 5616,
+            "total_ns": 210538525,
+            "min_ns": 34336,
+            "median_ns": 36384.0,
+            "p95_ns": 37536.0,
+            "max_ns": 630526,
+            "mean_ns": 37489.0535968661
+          },
+          "first_relative_ns": 914836130,
+          "last_relative_ns": 6747172142,
+          "distinct_ids": {
+            "deviceId": 1,
+            "contextId": 1,
+            "streamId": 1,
+            "graphNodeId": 48
+          }
+        },
+        "slow_fast_total_ratio": 0.7274160087577991
+      },
+      {
+        "name": "void mul_mat_vec_ptq1_0_pt<(int)3, (int)4, (bool)0, (bool)0>(const void *, const void *, ggml_cuda_mm_fusion_args_device, float *, int, int, int, int, int, int, uint3, uint3, bool, const char *, int, int)",
+        "launch": {
+          "gridX": 86,
+          "gridY": 1,
+          "gridZ": 1,
+          "blockX": 128,
+          "blockY": 1,
+          "blockZ": 1,
+          "registersPerThread": 164,
+          "staticSharedMemory": 0,
+          "dynamicSharedMemory": 5904,
+          "localMemoryPerThread": 0,
+          "localMemoryTotal": 32374784,
+          "sharedMemoryExecuted": 65536,
+          "launchType": 0,
+          "cacheConfig": 0
+        },
+        "fast": {
+          "timing": {
+            "calls": 3744,
+            "total_ns": 38535739,
+            "min_ns": 7552,
+            "median_ns": 10080.0,
+            "p95_ns": 11131.199999999997,
+            "max_ns": 539935,
+            "mean_ns": 10292.665331196582
+          },
+          "first_relative_ns": 625804831,
+          "last_relative_ns": 5060334211,
+          "distinct_ids": {
+            "deviceId": 1,
+            "contextId": 1,
+            "streamId": 1,
+            "graphNodeId": 32
+          }
+        },
+        "slow": {
+          "timing": {
+            "calls": 3744,
+            "total_ns": 29908568,
+            "min_ns": 7232,
+            "median_ns": 7648.0,
+            "p95_ns": 7872.0,
+            "max_ns": 701054,
+            "mean_ns": 7988.399572649572
+          },
+          "first_relative_ns": 917321661,
+          "last_relative_ns": 6747848397,
+          "distinct_ids": {
+            "deviceId": 1,
+            "contextId": 1,
+            "streamId": 1,
+            "graphNodeId": 32
+          }
+        },
+        "slow_fast_total_ratio": 0.7761254559047123
+      },
+      {
+        "name": "void mul_mat_vec_ptq1_0_pt<(int)3, (int)4, (bool)1, (bool)0>(const void *, const void *, ggml_cuda_mm_fusion_args_device, float *, int, int, int, int, int, int, uint3, uint3, bool, const char *, int, int)",
+        "launch": {
+          "gridX": 640,
+          "gridY": 1,
+          "gridZ": 1,
+          "blockX": 128,
+          "blockY": 1,
+          "blockZ": 1,
+          "registersPerThread": 160,
+          "staticSharedMemory": 0,
+          "dynamicSharedMemory": 13152,
+          "localMemoryPerThread": 0,
+          "localMemoryTotal": 32374784,
+          "sharedMemoryExecuted": 65536,
+          "launchType": 0,
+          "cacheConfig": 0
+        },
+        "fast": {
+          "timing": {
+            "calls": 7488,
+            "total_ns": 773966771,
+            "min_ns": 72543,
+            "median_ns": 101312.0,
+            "p95_ns": 114208.0,
+            "max_ns": 830462,
+            "mean_ns": 103360.94698183761
+          },
+          "first_relative_ns": 624834785,
+          "last_relative_ns": 5060714018,
+          "distinct_ids": {
+            "deviceId": 1,
+            "contextId": 1,
+            "streamId": 1,
+            "graphNodeId": 64
+          }
+        },
+        "slow": {
+          "timing": {
+            "calls": 7488,
+            "total_ns": 582966484,
+            "min_ns": 68096,
+            "median_ns": 75199.0,
+            "p95_ns": 77728.0,
+            "max_ns": 901054,
+            "mean_ns": 77853.43002136752
+          },
+          "first_relative_ns": 915854880,
+          "last_relative_ns": 6748438092,
+          "distinct_ids": {
+            "deviceId": 1,
+            "contextId": 1,
+            "streamId": 1,
+            "graphNodeId": 64
+          }
+        },
+        "slow_fast_total_ratio": 0.7532190086749861
+      },
+      {
+        "name": "void mul_mat_vec_ptq1_0_pt<(int)3, (int)4, (bool)1, (bool)0>(const void *, const void *, ggml_cuda_mm_fusion_args_device, float *, int, int, int, int, int, int, uint3, uint3, bool, const char *, int, int)",
+        "launch": {
+          "gridX": 640,
+          "gridY": 1,
+          "gridZ": 1,
+          "blockX": 128,
+          "blockY": 1,
+          "blockZ": 1,
+          "registersPerThread": 160,
+          "staticSharedMemory": 0,
+          "dynamicSharedMemory": 4704,
+          "localMemoryPerThread": 0,
+          "localMemoryTotal": 32374784,
+          "sharedMemoryExecuted": 65536,
+          "launchType": 0,
+          "cacheConfig": 0
+        },
+        "fast": {
+          "timing": {
+            "calls": 7488,
+            "total_ns": 273772304,
+            "min_ns": 26624,
+            "median_ns": 36032.0,
+            "p95_ns": 40255.0,
+            "max_ns": 498174,
+            "mean_ns": 36561.47222222222
+          },
+          "first_relative_ns": 624438210,
+          "last_relative_ns": 5060443906,
+          "distinct_ids": {
+            "deviceId": 1,
+            "contextId": 1,
+            "streamId": 1,
+            "graphNodeId": 64
+          }
+        },
+        "slow": {
+          "timing": {
+            "calls": 7488,
+            "total_ns": 212602452,
+            "min_ns": 25632,
+            "median_ns": 27456.0,
+            "p95_ns": 29216.0,
+            "max_ns": 783998,
+            "mean_ns": 28392.421474358973
+          },
+          "first_relative_ns": 915167074,
+          "last_relative_ns": 6747938765,
+          "distinct_ids": {
+            "deviceId": 1,
+            "contextId": 1,
+            "streamId": 1,
+            "graphNodeId": 64
+          }
+        },
+        "slow_fast_total_ratio": 0.7765666902522032
+      },
+      {
+        "name": "void mul_mat_vec_ptq1_0_pt<(int)3, (int)4, (bool)1, (bool)1>(const void *, const void *, ggml_cuda_mm_fusion_args_device, float *, int, int, int, int, int, int, uint3, uint3, bool, const char *, int, int)",
+        "launch": {
+          "gridX": 1451,
+          "gridY": 1,
+          "gridZ": 1,
+          "blockX": 128,
+          "blockY": 1,
+          "blockZ": 1,
+          "registersPerThread": 168,
+          "staticSharedMemory": 0,
+          "dynamicSharedMemory": 11808,
+          "localMemoryPerThread": 0,
+          "localMemoryTotal": 37355520,
+          "sharedMemoryExecuted": 65536,
+          "launchType": 0,
+          "cacheConfig": 0
+        },
+        "fast": {
+          "timing": {
+            "calls": 7488,
+            "total_ns": 1229918753,
+            "min_ns": 123200,
+            "median_ns": 160990.0,
+            "p95_ns": 182016.0,
+            "max_ns": 815454,
+            "mean_ns": 164251.9702190171
+          },
+          "first_relative_ns": 624699137,
+          "last_relative_ns": 5060610305,
+          "distinct_ids": {
+            "deviceId": 1,
+            "contextId": 1,
+            "streamId": 1,
+            "graphNodeId": 64
+          }
+        },
+        "slow": {
+          "timing": {
+            "calls": 7488,
+            "total_ns": 3244383330,
+            "min_ns": 395263,
+            "median_ns": 413247.0,
+            "p95_ns": 451118.9999999999,
+            "max_ns": 1520957,
+            "mean_ns": 433277.68830128206
+          },
+          "first_relative_ns": 915435361,
+          "last_relative_ns": 6748356972,
+          "distinct_ids": {
+            "deviceId": 1,
+            "contextId": 1,
+            "streamId": 1,
+            "graphNodeId": 64
+          }
+        },
+        "slow_fast_total_ratio": 2.6378842684415917
+      },
+      {
+        "name": "void mul_mat_vec_ptq1_0_pt<(int)4, (int)4, (bool)0, (bool)0>(const void *, const void *, ggml_cuda_mm_fusion_args_device, float *, int, int, int, int, int, int, uint3, uint3, bool, const char *, int, int)",
+        "launch": {
+          "gridX": 1024,
+          "gridY": 1,
+          "gridZ": 1,
+          "blockX": 128,
+          "blockY": 1,
+          "blockZ": 1,
+          "registersPerThread": 168,
+          "staticSharedMemory": 0,
+          "dynamicSharedMemory": 7872,
+          "localMemoryPerThread": 0,
+          "localMemoryTotal": 32374784,
+          "sharedMemoryExecuted": 65536,
+          "launchType": 0,
+          "cacheConfig": 0
+        },
+        "fast": {
+          "timing": {
+            "calls": 16,
+            "total_ns": 756574,
+            "min_ns": 44703,
+            "median_ns": 47344.0,
+            "p95_ns": 49527.25,
+            "max_ns": 49600,
+            "mean_ns": 47285.875
+          },
+          "first_relative_ns": 543890683,
+          "last_relative_ns": 599038076,
+          "distinct_ids": {
+            "deviceId": 1,
+            "contextId": 1,
+            "streamId": 1,
+            "graphNodeId": null
+          }
+        },
+        "slow": {
+          "timing": {
+            "calls": 16,
+            "total_ns": 713691,
+            "min_ns": 42816,
+            "median_ns": 45311.5,
+            "p95_ns": 46031.25,
+            "max_ns": 46272,
+            "mean_ns": 44605.6875
+          },
+          "first_relative_ns": 531264956,
+          "last_relative_ns": 883082185,
+          "distinct_ids": {
+            "deviceId": 1,
+            "contextId": 1,
+            "streamId": 1,
+            "graphNodeId": null
+          }
+        },
+        "slow_fast_total_ratio": 0.9433194902283187
+      },
+      {
+        "name": "void mul_mat_vec_ptq1_0_pt<(int)4, (int)4, (bool)0, (bool)0>(const void *, const void *, ggml_cuda_mm_fusion_args_device, float *, int, int, int, int, int, int, uint3, uint3, bool, const char *, int, int)",
+        "launch": {
+          "gridX": 512,
+          "gridY": 1,
+          "gridZ": 1,
+          "blockX": 128,
+          "blockY": 1,
+          "blockZ": 1,
+          "registersPerThread": 168,
+          "staticSharedMemory": 0,
+          "dynamicSharedMemory": 7872,
+          "localMemoryPerThread": 0,
+          "localMemoryTotal": 32374784,
+          "sharedMemoryExecuted": 65536,
+          "launchType": 0,
+          "cacheConfig": 0
+        },
+        "fast": {
+          "timing": {
+            "calls": 48,
+            "total_ns": 1441756,
+            "min_ns": 28544,
+            "median_ns": 30288.0,
+            "p95_ns": 31380.8,
+            "max_ns": 31552,
+            "mean_ns": 30036.583333333332
+          },
+          "first_relative_ns": 540968674,
+          "last_relative_ns": 598205086,
+          "distinct_ids": {
+            "deviceId": 1,
+            "contextId": 1,
+            "streamId": 1,
+            "graphNodeId": null
+          }
+        },
+        "slow": {
+          "timing": {
+            "calls": 48,
+            "total_ns": 1378430,
+            "min_ns": 26976,
+            "median_ns": 28800.0,
+            "p95_ns": 30193.6,
+            "max_ns": 30784,
+            "mean_ns": 28717.291666666668
+          },
+          "first_relative_ns": 513811779,
+          "last_relative_ns": 877433526,
+          "distinct_ids": {
+            "deviceId": 1,
+            "contextId": 1,
+            "streamId": 1,
+            "graphNodeId": null
+          }
+        },
+        "slow_fast_total_ratio": 0.9560771725590184
+      },
+      {
+        "name": "void mul_mat_vec_ptq1_0_pt<(int)4, (int)4, (bool)0, (bool)0>(const void *, const void *, ggml_cuda_mm_fusion_args_device, float *, int, int, int, int, int, int, uint3, uint3, bool, const char *, int, int)",
+        "launch": {
+          "gridX": 854,
+          "gridY": 1,
+          "gridZ": 1,
+          "blockX": 128,
+          "blockY": 1,
+          "blockZ": 1,
+          "registersPerThread": 168,
+          "staticSharedMemory": 0,
+          "dynamicSharedMemory": 7872,
+          "localMemoryPerThread": 0,
+          "localMemoryTotal": 32374784,
+          "sharedMemoryExecuted": 65536,
+          "launchType": 0,
+          "cacheConfig": 0
+        },
+        "fast": {
+          "timing": {
+            "calls": 48,
+            "total_ns": 1959166,
+            "min_ns": 38176,
+            "median_ns": 39888.0,
+            "p95_ns": 42804.8,
+            "max_ns": 42976,
+            "mean_ns": 40815.958333333336
+          },
+          "first_relative_ns": 540808930,
+          "last_relative_ns": 598116159,
+          "distinct_ids": {
+            "deviceId": 1,
+            "contextId": 1,
+            "streamId": 1,
+            "graphNodeId": null
+          }
+        },
+        "slow": {
+          "timing": {
+            "calls": 48,
+            "total_ns": 1852730,
+            "min_ns": 36512,
+            "median_ns": 39215.5,
+            "p95_ns": 39849.6,
+            "max_ns": 40320,
+            "mean_ns": 38598.541666666664
+          },
+          "first_relative_ns": 513624868,
+          "last_relative_ns": 877348694,
+          "distinct_ids": {
+            "deviceId": 1,
+            "contextId": 1,
+            "streamId": 1,
+            "graphNodeId": null
+          }
+        },
+        "slow_fast_total_ratio": 0.9456728015900644
+      },
+      {
+        "name": "void mul_mat_vec_ptq1_0_pt<(int)4, (int)4, (bool)0, (bool)0>(const void *, const void *, ggml_cuda_mm_fusion_args_device, float *, int, int, int, int, int, int, uint3, uint3, bool, const char *, int, int)",
+        "launch": {
+          "gridX": 86,
+          "gridY": 1,
+          "gridZ": 1,
+          "blockX": 128,
+          "blockY": 1,
+          "blockZ": 1,
+          "registersPerThread": 168,
+          "staticSharedMemory": 0,
+          "dynamicSharedMemory": 7872,
+          "localMemoryPerThread": 0,
+          "localMemoryTotal": 32374784,
+          "sharedMemoryExecuted": 65536,
+          "launchType": 0,
+          "cacheConfig": 0
+        },
+        "fast": {
+          "timing": {
+            "calls": 32,
+            "total_ns": 272672,
+            "min_ns": 8032,
+            "median_ns": 8544.0,
+            "p95_ns": 8950.4,
+            "max_ns": 9184,
+            "mean_ns": 8521
+          },
+          "first_relative_ns": 543961307,
+          "last_relative_ns": 599073308,
+          "distinct_ids": {
+            "deviceId": 1,
+            "contextId": 1,
+            "streamId": 1,
+            "graphNodeId": null
+          }
+        },
+        "slow": {
+          "timing": {
+            "calls": 32,
+            "total_ns": 258400,
+            "min_ns": 7744,
+            "median_ns": 8144.0,
+            "p95_ns": 8270.4,
+            "max_ns": 8288,
+            "mean_ns": 8075
+          },
+          "first_relative_ns": 531322140,
+          "last_relative_ns": 883112553,
+          "distinct_ids": {
+            "deviceId": 1,
+            "contextId": 1,
+            "streamId": 1,
+            "graphNodeId": null
+          }
+        },
+        "slow_fast_total_ratio": 0.9476587255017017
+      },
+      {
+        "name": "void mul_mat_vec_ptq1_0_pt<(int)4, (int)4, (bool)1, (bool)0>(const void *, const void *, ggml_cuda_mm_fusion_args_device, float *, int, int, int, int, int, int, uint3, uint3, bool, const char *, int, int)",
+        "launch": {
+          "gridX": 640,
+          "gridY": 1,
+          "gridZ": 1,
+          "blockX": 128,
+          "blockY": 1,
+          "blockZ": 1,
+          "registersPerThread": 168,
+          "staticSharedMemory": 0,
+          "dynamicSharedMemory": 6272,
+          "localMemoryPerThread": 0,
+          "localMemoryTotal": 32374784,
+          "sharedMemoryExecuted": 65536,
+          "launchType": 0,
+          "cacheConfig": 0
+        },
+        "fast": {
+          "timing": {
+            "calls": 64,
+            "total_ns": 1944157,
+            "min_ns": 28128,
+            "median_ns": 30671.5,
+            "p95_ns": 32835.2,
+            "max_ns": 33056,
+            "mean_ns": 30377.453125
+          },
+          "first_relative_ns": 541114242,
+          "last_relative_ns": 599185052,
+          "distinct_ids": {
+            "deviceId": 1,
+            "contextId": 1,
+            "streamId": 1,
+            "graphNodeId": null
+          }
+        },
+        "slow": {
+          "timing": {
+            "calls": 64,
+            "total_ns": 1854880,
+            "min_ns": 27008,
+            "median_ns": 29040.0,
+            "p95_ns": 30553.6,
+            "max_ns": 31040,
+            "mean_ns": 28982.5
+          },
+          "first_relative_ns": 513933763,
+          "last_relative_ns": 883217705,
+          "distinct_ids": {
+            "deviceId": 1,
+            "contextId": 1,
+            "streamId": 1,
+            "graphNodeId": null
+          }
+        },
+        "slow_fast_total_ratio": 0.9540793258980628
+      },
+      {
+        "name": "void mul_mat_vec_ptq1_0_pt<(int)4, (int)4, (bool)1, (bool)0>(const void *, const void *, ggml_cuda_mm_fusion_args_device, float *, int, int, int, int, int, int, uint3, uint3, bool, const char *, int, int)",
+        "launch": {
+          "gridX": 1280,
+          "gridY": 1,
+          "gridZ": 1,
+          "blockX": 128,
+          "blockY": 1,
+          "blockZ": 1,
+          "registersPerThread": 168,
+          "staticSharedMemory": 0,
+          "dynamicSharedMemory": 8768,
+          "localMemoryPerThread": 0,
+          "localMemoryTotal": 32374784,
+          "sharedMemoryExecuted": 65536,
+          "launchType": 0,
+          "cacheConfig": 0
+        },
+        "fast": {
+          "timing": {
+            "calls": 64,
+            "total_ns": 6822130,
+            "min_ns": 99168,
+            "median_ns": 106720.0,
+            "p95_ns": 115606.4,
+            "max_ns": 116512,
+            "mean_ns": 106595.78125
+          },
+          "first_relative_ns": 541995616,
+          "last_relative_ns": 599909466,
+          "distinct_ids": {
+            "deviceId": 1,
+            "contextId": 1,
+            "streamId": 1,
+            "graphNodeId": null
+          }
+        },
+        "slow": {
+          "timing": {
+            "calls": 64,
+            "total_ns": 6689710,
+            "min_ns": 98816,
+            "median_ns": 105839.5,
+            "p95_ns": 108584.0,
+            "max_ns": 109120,
+            "mean_ns": 104526.71875
+          },
+          "first_relative_ns": 519586230,
+          "last_relative_ns": 888744957,
+          "distinct_ids": {
+            "deviceId": 1,
+            "contextId": 1,
+            "streamId": 1,
+            "graphNodeId": null
+          }
+        },
+        "slow_fast_total_ratio": 0.9805896398925262
+      },
+      {
+        "name": "void mul_mat_vec_ptq1_0_pt<(int)4, (int)4, (bool)1, (bool)1>(const void *, const void *, ggml_cuda_mm_fusion_args_device, float *, int, int, int, int, int, int, uint3, uint3, bool, const char *, int, int)",
+        "launch": {
+          "gridX": 1451,
+          "gridY": 1,
+          "gridZ": 1,
+          "blockX": 128,
+          "blockY": 1,
+          "blockZ": 1,
+          "registersPerThread": 168,
+          "staticSharedMemory": 0,
+          "dynamicSharedMemory": 15744,
+          "localMemoryPerThread": 0,
+          "localMemoryTotal": 67239936,
+          "sharedMemoryExecuted": 65536,
+          "launchType": 0,
+          "cacheConfig": 0
+        },
+        "fast": {
+          "timing": {
+            "calls": 64,
+            "total_ns": 37924935,
+            "min_ns": 563519,
+            "median_ns": 586398.5,
+            "p95_ns": 647012.5499999999,
+            "max_ns": 675103,
+            "mean_ns": 592577.109375
+          },
+          "first_relative_ns": 541401697,
+          "last_relative_ns": 599791707,
+          "distinct_ids": {
+            "deviceId": 1,
+            "contextId": 1,
+            "streamId": 1,
+            "graphNodeId": null
+          }
+        },
+        "slow": {
+          "timing": {
+            "calls": 64,
+            "total_ns": 354577610,
+            "min_ns": 5393396,
+            "median_ns": 5457524.0,
+            "p95_ns": 5953993.3999999985,
+            "max_ns": 6917105,
+            "mean_ns": 5540275.15625
+          },
+          "first_relative_ns": 514138274,
+          "last_relative_ns": 888634333,
+          "distinct_ids": {
+            "deviceId": 1,
+            "contextId": 1,
+            "streamId": 1,
+            "graphNodeId": null
+          }
+        },
+        "slow_fast_total_ratio": 9.349458608169005
+      }
+    ]
+  }
+}

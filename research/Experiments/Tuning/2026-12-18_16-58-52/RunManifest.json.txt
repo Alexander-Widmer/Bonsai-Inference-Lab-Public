@@ -1,0 +1,144 @@
+{
+  "schema": 18,
+  "kind": "gate34-differential-cuda-trace-v18",
+  "prior_session": "2026-12-18_16-07-34",
+  "build_session": "2026-12-18_12-21-36",
+  "expected_dll": {
+    "bytes": 44006912,
+    "sha256": "a7d3b945f1fcd35ca5be905bba9c9838d2fed833a08535247fa7b4e60350516b"
+  },
+  "driver": "621.24",
+  "flags": {
+    "--n-gpu-layers": "99",
+    "--parallel": "1",
+    "--flash-attn": "on",
+    "--cache-type-k": "q8_0",
+    "--cache-type-v": "q8_0",
+    "--spec-type": "draft-mtp",
+    "--spec-draft-type-k": "q4_0",
+    "--spec-draft-type-v": "q4_0",
+    "--ctx-size": "16384",
+    "--spec-draft-n-max": "2",
+    "--spec-draft-window": "2048",
+    "--spec-draft-p-min": "0.25"
+  },
+  "power_limit_w": 100,
+  "production_changes": false,
+  "deploy": false,
+  "sampling": {
+    "temperature": 0,
+    "seed": 42,
+    "top_k": 20,
+    "top_p": 0.95,
+    "min_p": 0,
+    "cache_prompt": false
+  },
+  "workload": "long",
+  "prompt_sha256": "bf27debad95b9bf29f951b9768d161a900a78e87ea56f5cbbf44207d72107850",
+  "schedule": [
+    {
+      "sequence": 1,
+      "tokens": 256,
+      "phase": "warmup"
+    },
+    {
+      "sequence": 2,
+      "tokens": 256,
+      "phase": "warmup"
+    },
+    {
+      "sequence": 3,
+      "tokens": 1,
+      "phase": "probe"
+    },
+    {
+      "sequence": 4,
+      "tokens": 128,
+      "phase": "probe"
+    },
+    {
+      "sequence": 5,
+      "tokens": 128,
+      "phase": "probe"
+    },
+    {
+      "sequence": 6,
+      "tokens": 1,
+      "phase": "probe"
+    }
+  ],
+  "capture_seconds": 300,
+  "request_timeout_seconds": 60,
+  "deadline_margin_seconds": 10,
+  "finalization_grace_seconds": 60,
+  "idle_gap_seconds": 5,
+  "split_gap_seconds": 2.0,
+  "cuda_graph_trace": "node",
+  "trace": "cuda",
+  "profiler_replay": false,
+  "scope": "Differential 128-token vs 1-token request kernel census; not exact decode phase or native speed.",
+  "gpu": {
+    "index": "0",
+    "name": "NVIDIA GeForce RTX 3060 Ti",
+    "driver": "621.24",
+    "power_limit_w": 100.0,
+    "vram_mib": 8192.0
+  },
+  "runtime_artifacts": {
+    "ggml-base.dll": {
+      "bytes": 749056,
+      "sha256": "d93b244d1f6e5e518b9ea48ea8c9d724a290bf6e84ce5939c01f6541e8b6ea1a"
+    },
+    "ggml-cpu.dll": {
+      "bytes": 1211392,
+      "sha256": "8eee8f54e90e89da38d33d68458a924a0acb824a1d57e902b5b49775c662c03e"
+    },
+    "ggml-cuda.dll": {
+      "bytes": 44006912,
+      "sha256": "a7d3b945f1fcd35ca5be905bba9c9838d2fed833a08535247fa7b4e60350516b"
+    },
+    "ggml.dll": {
+      "bytes": 62464,
+      "sha256": "ab5d8aa8f3813a24b2ad2681b310998c26c86c48e503ada3f4224227baac47d4"
+    },
+    "llama-common.dll": {
+      "bytes": 9150464,
+      "sha256": "c9803d686ad39d97693241ab9e2df883446a410e34c1666f2379c029c77f195b"
+    },
+    "llama-server-impl.dll": {
+      "bytes": 3768320,
+      "sha256": "d62ba79d4056f94947af035508b9470aa489eec7798aa0e5e788c1d56142b603"
+    },
+    "llama-server.exe": {
+      "bytes": 10240,
+      "sha256": "3a4ce45c30aeedf51f8f022c8e72044c9095c9e2ed30621f992eeb22927cce45"
+    },
+    "llama.dll": {
+      "bytes": 3183616,
+      "sha256": "f80ff1c63e60f149fc4b58c258c049c71c6dc64a6c1d87cb11259100eebb3b03"
+    },
+    "mtmd.dll": {
+      "bytes": 2733056,
+      "sha256": "f69b58726d48944553cfe19146b9d6a40a9c5b9257ec5c8b33515e5883df90ee"
+    },
+    "test-backend-ops.exe": {
+      "bytes": 1546240,
+      "sha256": "133c9e49c80537cc1225f1414580b227132fd2dce0d8ca354005486b7948a847"
+    }
+  },
+  "model_artifacts": {
+    "Ternary-Bonsai-2.5-27B-PTQ1_0-mtp.gguf": {
+      "bytes": 6232818944,
+      "sha256": "e0fc5f3d47b9c926d52677d303b19df356a2376614b3e1cb9973865fc04ca431"
+    },
+    "Ternary-Bonsai-2.5-27B-mmproj-BF16.gguf": {
+      "bytes": 931145856,
+      "sha256": "e287342d92332fa3577ed1d42e921dac9370c08da58ba9337fa450f6cc76cfd7"
+    }
+  },
+  "profiler_version": "NVIDIA Nsight Systems version 2026.6.1.251-266139333969v0",
+  "removed_environment_keys": [
+    "CUDA_PATH",
+    "CUDA_PATH_V13_5"
+  ]
+}

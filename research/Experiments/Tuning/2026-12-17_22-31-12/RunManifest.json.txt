@@ -1,0 +1,73 @@
+{
+  "schema": 11,
+  "kind": "cuda-source-reference-v11",
+  "source_url": "https://github.com/PrismML-Eng/llama.cpp.git",
+  "revision": "ba8becbe83fc7026ead9775f9f9696b576f64417",
+  "source_blobs": {
+    "ggml/src/ggml-cuda/mmvq-ptq1_0.cuh": "577ac774bef1fba836c064c764314bcc477d0d72",
+    "ggml/src/ggml-cuda/mmvq.cu": "c38d961fcf8a0a426b5888e69aaa517a9ea8493f",
+    "ggml/src/ggml-cuda/CMakeLists.txt": "bf3faed90a3d775299347a286e42ba3b2a1261f0",
+    "CMakeLists.txt": "3206841051e6b5bfe9e8d2024ca5de7f8f80be4d",
+    "ggml/CMakeLists.txt": "76ab89bb4a85348557bf8f0843af2359dd4d96d9"
+  },
+  "evidence_sessions": [
+    "2026-12-17_20-56-56",
+    "2026-12-17_21-47-55",
+    "2026-12-17_21-52-49",
+    "2026-12-17_21-54-21"
+  ],
+  "generator": "Ninja",
+  "options": {
+    "CMAKE_BUILD_TYPE": "Release",
+    "CMAKE_CUDA_ARCHITECTURES": "86-real",
+    "CMAKE_EXPORT_COMPILE_COMMANDS": "ON",
+    "CMAKE_CUDA_FLAGS": "-Xptxas=-v",
+    "BUILD_SHARED_LIBS": "ON",
+    "GGML_BACKEND_DL": "ON",
+    "GGML_CPU": "ON",
+    "GGML_CPU_ALL_VARIANTS": "OFF",
+    "GGML_NATIVE": "OFF",
+    "GGML_CUDA": "ON",
+    "GGML_CUDA_GRAPHS": "ON",
+    "GGML_CUDA_FA": "ON",
+    "GGML_CUDA_NCCL": "OFF",
+    "GGML_CUDA_CCCL_VERSION": "",
+    "LLAMA_USE_SYSTEM_GGML": "OFF",
+    "LLAMA_BUILD_COMMON": "ON",
+    "LLAMA_BUILD_TOOLS": "ON",
+    "LLAMA_BUILD_SERVER": "ON",
+    "LLAMA_BUILD_TESTS": "ON",
+    "LLAMA_BUILD_EXAMPLES": "OFF",
+    "LLAMA_BUILD_APP": "OFF",
+    "LLAMA_BUILD_UI": "OFF",
+    "LLAMA_USE_PREBUILT_UI": "OFF",
+    "LLAMA_OPENSSL": "OFF",
+    "LLAMA_CONNECT": "OFF",
+    "LLAMA_LLGUIDANCE": "OFF",
+    "FETCHCONTENT_FULLY_DISCONNECTED": "ON"
+  },
+  "targets": [
+    "ggml-cuda",
+    "ggml-cpu",
+    "llama-server",
+    "test-backend-ops"
+  ],
+  "jobs": 2,
+  "patch": null,
+  "execute_binaries": false,
+  "gpu_workload": false,
+  "production_changes": false,
+  "deploy": false,
+  "tool_versions": {
+    "git": "git version 2.55.0.windows.3",
+    "cmake": "cmake version 4.4.4\n\nCMake suite maintained and supported by Kitware (kitware.com/cmake).",
+    "ninja": "1.13.0.git.kitware.jobserver-pipe-1",
+    "nvcc": "nvcc: NVIDIA (R) Cuda compiler driver\r\nCopyright (c) 2005-2026 NVIDIA Corporation\r\nBuilt on Sun_Oct_12_19:25:36_Pacific_Standard_Time_2026\r\nCuda compilation tools, release 13.5, V13.5.37\r\nBuild cuda_13.5.r13.5/compiler.39125733_0",
+    "cuobjdump": "cuobjdump: NVIDIA (R) fat binary listing tool\r\nCopyright (c) 2005-2026 NVIDIA Corporation\r\nBuilt on Sun_Oct_12_19:25:36_Pacific_Standard_Time_2026\r\nCuda compilation tools, release 13.5, V13.5.37\r\nBuild cuda_13.5.r13.5/compiler.39125733_0"
+  },
+  "removed_env_names": [],
+  "production_dll": {
+    "bytes": 226528768,
+    "sha256": "bc6b31d699e502f404803c1e8efa5e94745985bbe0524fc5d5ff8cc95c9d2828"
+  }
+}

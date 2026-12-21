@@ -1,0 +1,12 @@
+# V28 synthetic graph timings
+
+Dispatch not verified; no native throughput claim.
+
+- gate34 K=6144: 1.55 us/run
+- gate34 K=17408: 1.59 us/run
+- rows2 K=6144: 1.53 us/run
+- rows2 K=17408: 1.53 us/run
+- rows2 K=6144: 1.68 us/run
+- rows2 K=17408: 1.54 us/run
+- gate34 K=6144: 1.53 us/run
+- gate34 K=17408: 1.53 us/run

@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "files": [
+    {
+      "path": "18-lru-r1-a0-gpu.csv.txt",
+      "bytes": 8380,
+      "sha256": "D9946F6C058FF6F0EEF2C3ECC45438945387AC6E8E43A0883D230AC0335B58CF"
+    },
+    {
+      "path": "18-lru-r1-a1-gpu.csv.txt",
+      "bytes": 14640,
+      "sha256": "DAF438BD81D467BC0825B6111A7E33D38B586780A615E4D5836B36AAFC107BB0"
+    },
+    {
+      "path": "Analysis.json.txt",
+      "bytes": 336,
+      "sha256": "320EA62700F8B52413B4CDC6B0EBECB7699B2D9EE66A4C7E5B34C722CEBC1C0A"
+    },
+    {
+      "path": "Analysis.md.txt",
+      "bytes": 400,
+      "sha256": "D1D74DBA9CAC94254D888085BBBD4E37C871B1611E92F8170AAC08660C0C4009"
+    },
+    {
+      "path": "CodingSummary.json.txt",
+      "bytes": 336,
+      "sha256": "320EA62700F8B52413B4CDC6B0EBECB7699B2D9EE66A4C7E5B34C722CEBC1C0A"
+    },
+    {
+      "path": "CodingSummary.md.txt",
+      "bytes": 400,
+      "sha256": "D1D74DBA9CAC94254D888085BBBD4E37C871B1611E92F8170AAC08660C0C4009"
+    },
+    {
+      "path": "Completed.json.txt",
+      "bytes": 29,
+      "sha256": "975E461CE7409B855FF2FC9733CB3FCF60471093E55DFA8788F34669D3EE342C"
+    },
+    {
+      "path": "Results.csv.txt",
+      "bytes": 794,
+      "sha256": "8A9910230DE61230EC77DE18656D50BA014D5C6690ADA6DB8BF24428D669C3EE"
+    },
+    {
+      "path": "RunManifest.json.txt",
+      "bytes": 725,
+      "sha256": "ABBBCDA58C7DBD4391697406EEDB2FA41D93151B373C4B99EC124C34422652F5"
+    }
+  ],
+  "session": "2026-12-17_13-25-38",
+  "publishedUtc": "2026-12-17T12:29:50.0837583Z",
+  "kind": "Benchmarks"
+}

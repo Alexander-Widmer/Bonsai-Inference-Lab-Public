@@ -1,0 +1,84 @@
+{
+  "schema": 4,
+  "mode": "text",
+  "runs": 3,
+  "tokens": 512,
+  "power_limit_w": 100,
+  "workloads": [
+    "short",
+    "long"
+  ],
+  "prompt_sha256": {
+    "short": "3f75598b43c115e7ff7b12f29cd044854747dce4e8894bf1a04e4d37e43b5fc5",
+    "long": "bf27debad95b9bf29f951b9768d161a900a78e87ea56f5cbbf44207d72107850"
+  },
+  "profiles": [
+    {
+      "name": "baseline",
+      "flags": {
+        "--n-gpu-layers": "99",
+        "--parallel": "1",
+        "--flash-attn": "on",
+        "--cache-type-k": "q8_0",
+        "--cache-type-v": "q8_0",
+        "--spec-type": "draft-mtp",
+        "--spec-draft-type-k": "q4_0",
+        "--spec-draft-type-v": "q4_0",
+        "--ctx-size": "16384",
+        "--spec-draft-n-max": "1",
+        "--spec-draft-window": "2048"
+      }
+    },
+    {
+      "name": "draft2",
+      "flags": {
+        "--n-gpu-layers": "99",
+        "--parallel": "1",
+        "--flash-attn": "on",
+        "--cache-type-k": "q8_0",
+        "--cache-type-v": "q8_0",
+        "--spec-type": "draft-mtp",
+        "--spec-draft-type-k": "q4_0",
+        "--spec-draft-type-v": "q4_0",
+        "--ctx-size": "16384",
+        "--spec-draft-n-max": "2",
+        "--spec-draft-window": "2048"
+      }
+    },
+    {
+      "name": "ctx8192",
+      "flags": {
+        "--n-gpu-layers": "99",
+        "--parallel": "1",
+        "--flash-attn": "on",
+        "--cache-type-k": "q8_0",
+        "--cache-type-v": "q8_0",
+        "--spec-type": "draft-mtp",
+        "--spec-draft-type-k": "q4_0",
+        "--spec-draft-type-v": "q4_0",
+        "--ctx-size": "8192",
+        "--spec-draft-n-max": "1",
+        "--spec-draft-window": "2048"
+      }
+    },
+    {
+      "name": "baseline-end",
+      "flags": {
+        "--n-gpu-layers": "99",
+        "--parallel": "1",
+        "--flash-attn": "on",
+        "--cache-type-k": "q8_0",
+        "--cache-type-v": "q8_0",
+        "--spec-type": "draft-mtp",
+        "--spec-draft-type-k": "q4_0",
+        "--spec-draft-type-v": "q4_0",
+        "--ctx-size": "16384",
+        "--spec-draft-n-max": "1",
+        "--spec-draft-window": "2048"
+      }
+    }
+  ],
+  "requests": 24,
+  "environment_policy": "LLAMA_ARG_* and LLAMA_MTP_CHAIN stripped for isolated runs",
+  "cuda_environment_keys": []
+}

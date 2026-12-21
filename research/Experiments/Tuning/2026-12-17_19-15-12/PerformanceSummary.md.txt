@@ -1,0 +1,10 @@
+# Performance V5 — randomized MTP threshold sweep
+
+| Workload | Profile | Paired runs | t/s | Δ vs interpolated control % | Tokens/J | Acceptance % | Control drift max % | Exact match |
+|---|---|---:|---:|---:|---:|---:|---:|---:|
+| short | draft2-p025 | 1/1 | 55.78 | -0.16 | 0.60 | 67.29 | 3.55 | 0/1 |
+| long | draft2-p025 | 1/1 | 67.79 | 12.09 | 0.41 | 89.34 | 7.02 | 0/1 |
+
+Control interpolation is by sequence, not a correction for all thermal effects.
+Drift above 5% is flagged; repeat before selecting a profile. Output hashes are not correctness tests.
+Counter deltas include sampler margins and query overhead; not decode-only. No automatic deployment.

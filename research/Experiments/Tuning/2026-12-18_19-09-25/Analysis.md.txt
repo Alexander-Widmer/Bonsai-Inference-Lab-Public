@@ -1,0 +1,16 @@
+# V21 — Gate34 / Rows2 no-replay differential trace
+
+Negative change means lower traced duration. No native throughput claim.
+
+Request evidence matches: 6/6.
+Comparable differential pairs: True.
+
+| Pair | Gate34 large calls | Rows2 large calls | Gate34 mean µs/call | Rows2 mean µs/call | Change |
+|---:|---:|---:|---:|---:|---:|
+| 1 | 3008 | 3008 | 1013.384 | 1595.771 | +57.47% |
+| 2 | 3008 | 3008 | 998.078 | 1600.202 | +60.33% |
+
+Mean large kernel change: +58.90%.
+Mean whole-trace incremental kernel sum change: +30.97%.
+
+The two all-model binaries differ in more than Control3. Compatible geometry does not prove same tensor or decode phase. Signed kernel sums may overlap. Native quality, sustained performance and any targeted patch remain separate experiments.

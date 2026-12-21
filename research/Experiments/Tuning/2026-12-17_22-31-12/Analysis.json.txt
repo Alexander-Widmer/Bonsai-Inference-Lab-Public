@@ -1,0 +1,253 @@
+{
+  "schema": 11,
+  "kind": "cuda-source-reference-v11",
+  "source_url": "https://github.com/PrismML-Eng/llama.cpp.git",
+  "revision": "ba8becbe83fc7026ead9775f9f9696b576f64417",
+  "source_blobs": {
+    "ggml/src/ggml-cuda/mmvq-ptq1_0.cuh": "577ac774bef1fba836c064c764314bcc477d0d72",
+    "ggml/src/ggml-cuda/mmvq.cu": "c38d961fcf8a0a426b5888e69aaa517a9ea8493f",
+    "ggml/src/ggml-cuda/CMakeLists.txt": "bf3faed90a3d775299347a286e42ba3b2a1261f0",
+    "CMakeLists.txt": "3206841051e6b5bfe9e8d2024ca5de7f8f80be4d",
+    "ggml/CMakeLists.txt": "76ab89bb4a85348557bf8f0843af2359dd4d96d9"
+  },
+  "evidence_sessions": [
+    "2026-12-17_20-56-56",
+    "2026-12-17_21-47-55",
+    "2026-12-17_21-52-49",
+    "2026-12-17_21-54-21"
+  ],
+  "generator": "Ninja",
+  "options": {
+    "CMAKE_BUILD_TYPE": "Release",
+    "CMAKE_CUDA_ARCHITECTURES": "86-real",
+    "CMAKE_EXPORT_COMPILE_COMMANDS": "ON",
+    "CMAKE_CUDA_FLAGS": "-Xptxas=-v",
+    "BUILD_SHARED_LIBS": "ON",
+    "GGML_BACKEND_DL": "ON",
+    "GGML_CPU": "ON",
+    "GGML_CPU_ALL_VARIANTS": "OFF",
+    "GGML_NATIVE": "OFF",
+    "GGML_CUDA": "ON",
+    "GGML_CUDA_GRAPHS": "ON",
+    "GGML_CUDA_FA": "ON",
+    "GGML_CUDA_NCCL": "OFF",
+    "GGML_CUDA_CCCL_VERSION": "",
+    "LLAMA_USE_SYSTEM_GGML": "OFF",
+    "LLAMA_BUILD_COMMON": "ON",
+    "LLAMA_BUILD_TOOLS": "ON",
+    "LLAMA_BUILD_SERVER": "ON",
+    "LLAMA_BUILD_TESTS": "ON",
+    "LLAMA_BUILD_EXAMPLES": "OFF",
+    "LLAMA_BUILD_APP": "OFF",
+    "LLAMA_BUILD_UI": "OFF",
+    "LLAMA_USE_PREBUILT_UI": "OFF",
+    "LLAMA_OPENSSL": "OFF",
+    "LLAMA_CONNECT": "OFF",
+    "LLAMA_LLGUIDANCE": "OFF",
+    "FETCHCONTENT_FULLY_DISCONNECTED": "ON"
+  },
+  "targets": [
+    "ggml-cuda",
+    "ggml-cpu",
+    "llama-server",
+    "test-backend-ops"
+  ],
+  "jobs": 2,
+  "patch": null,
+  "execute_binaries": false,
+  "gpu_workload": false,
+  "production_changes": false,
+  "deploy": false,
+  "seconds": 1566.8439999999973,
+  "tool_versions": {
+    "git": "git version 2.55.0.windows.3",
+    "cmake": "cmake version 4.4.4\n\nCMake suite maintained and supported by Kitware (kitware.com/cmake).",
+    "ninja": "1.13.0.git.kitware.jobserver-pipe-1",
+    "nvcc": "nvcc: NVIDIA (R) Cuda compiler driver\r\nCopyright (c) 2005-2026 NVIDIA Corporation\r\nBuilt on Sun_Oct_12_19:25:36_Pacific_Standard_Time_2026\r\nCuda compilation tools, release 13.5, V13.5.37\r\nBuild cuda_13.5.r13.5/compiler.39125733_0",
+    "cuobjdump": "cuobjdump: NVIDIA (R) fat binary listing tool\r\nCopyright (c) 2005-2026 NVIDIA Corporation\r\nBuilt on Sun_Oct_12_19:25:36_Pacific_Standard_Time_2026\r\nCuda compilation tools, release 13.5, V13.5.37\r\nBuild cuda_13.5.r13.5/compiler.39125733_0"
+  },
+  "compiler_versions": {
+    "CXX": "19.52.37029.0",
+    "CUDA": "13.5.37"
+  },
+  "cuda_compile_commands": 186,
+  "elf_records": 185,
+  "variants": [
+    {
+      "variant": "ptq3-4-false-false",
+      "template": [
+        3,
+        4,
+        0,
+        0
+      ],
+      "candidates": [
+        {
+          "symbol": "_Z21mul_mat_vec_ptq1_0_ptILi3ELi4ELb0ELb0EEvPKvS1_31ggml_cuda_mm_fusion_args_devicePfiiiiii5uint3S4_bPKcii",
+          "resources": {
+            "REG": 166,
+            "STACK": 0,
+            "SHARED": 0,
+            "LOCAL": 0,
+            "CONSTANT[0]": 528,
+            "TEXTURE": 0,
+            "SURFACE": 0,
+            "SAMPLER": 0
+          },
+          "occurrences": 2
+        }
+      ]
+    },
+    {
+      "variant": "ptq3-4-true-false",
+      "template": [
+        3,
+        4,
+        1,
+        0
+      ],
+      "candidates": [
+        {
+          "symbol": "_Z21mul_mat_vec_ptq1_0_ptILi3ELi4ELb1ELb0EEvPKvS1_31ggml_cuda_mm_fusion_args_devicePfiiiiii5uint3S4_bPKcii",
+          "resources": {
+            "REG": 168,
+            "STACK": 0,
+            "SHARED": 0,
+            "LOCAL": 0,
+            "CONSTANT[0]": 528,
+            "TEXTURE": 0,
+            "SURFACE": 0,
+            "SAMPLER": 0
+          },
+          "occurrences": 2
+        }
+      ]
+    },
+    {
+      "variant": "ptq3-4-true-true",
+      "template": [
+        3,
+        4,
+        1,
+        1
+      ],
+      "candidates": [
+        {
+          "symbol": "_Z21mul_mat_vec_ptq1_0_ptILi3ELi4ELb1ELb1EEvPKvS1_31ggml_cuda_mm_fusion_args_devicePfiiiiii5uint3S4_bPKcii",
+          "resources": {
+            "REG": 168,
+            "STACK": 72,
+            "SHARED": 0,
+            "LOCAL": 0,
+            "CONSTANT[2]": 48,
+            "CONSTANT[0]": 528,
+            "TEXTURE": 0,
+            "SURFACE": 0,
+            "SAMPLER": 0
+          },
+          "occurrences": 2
+        }
+      ]
+    },
+    {
+      "variant": "ptq4-4-false-false",
+      "template": [
+        4,
+        4,
+        0,
+        0
+      ],
+      "candidates": [
+        {
+          "symbol": "_Z21mul_mat_vec_ptq1_0_ptILi4ELi4ELb0ELb0EEvPKvS1_31ggml_cuda_mm_fusion_args_devicePfiiiiii5uint3S4_bPKcii",
+          "resources": {
+            "REG": 164,
+            "STACK": 0,
+            "SHARED": 0,
+            "LOCAL": 0,
+            "CONSTANT[0]": 528,
+            "TEXTURE": 0,
+            "SURFACE": 0,
+            "SAMPLER": 0
+          },
+          "occurrences": 2
+        }
+      ]
+    },
+    {
+      "variant": "ptq4-4-true-false",
+      "template": [
+        4,
+        4,
+        1,
+        0
+      ],
+      "candidates": [
+        {
+          "symbol": "_Z21mul_mat_vec_ptq1_0_ptILi4ELi4ELb1ELb0EEvPKvS1_31ggml_cuda_mm_fusion_args_devicePfiiiiii5uint3S4_bPKcii",
+          "resources": {
+            "REG": 168,
+            "STACK": 0,
+            "SHARED": 0,
+            "LOCAL": 0,
+            "CONSTANT[0]": 528,
+            "TEXTURE": 0,
+            "SURFACE": 0,
+            "SAMPLER": 0
+          },
+          "occurrences": 2
+        }
+      ]
+    },
+    {
+      "variant": "ptq4-4-true-true",
+      "template": [
+        4,
+        4,
+        1,
+        1
+      ],
+      "candidates": [
+        {
+          "symbol": "_Z21mul_mat_vec_ptq1_0_ptILi4ELi4ELb1ELb1EEvPKvS1_31ggml_cuda_mm_fusion_args_devicePfiiiiii5uint3S4_bPKcii",
+          "resources": {
+            "REG": 168,
+            "STACK": 608,
+            "SHARED": 0,
+            "LOCAL": 0,
+            "CONSTANT[2]": 48,
+            "CONSTANT[0]": 528,
+            "TEXTURE": 0,
+            "SURFACE": 0,
+            "SAMPLER": 0
+          },
+          "occurrences": 2
+        }
+      ]
+    }
+  ],
+  "artifacts": {
+    "ggml-cuda.dll": {
+      "bytes": 44040704,
+      "sha256": "cb9d1c44eb2cf526ececaeba135dfc5fce4105896ba94bbe1680c051a716c851"
+    },
+    "ggml-cpu.dll": {
+      "bytes": 1211392,
+      "sha256": "8eee8f54e90e89da38d33d68458a924a0acb824a1d57e902b5b49775c662c03e"
+    },
+    "llama-server.exe": {
+      "bytes": 10240,
+      "sha256": "3a4ce45c30aeedf51f8f022c8e72044c9095c9e2ed30621f992eeb22927cce45"
+    },
+    "test-backend-ops.exe": {
+      "bytes": 1546240,
+      "sha256": "133c9e49c80537cc1225f1414580b227132fd2dce0d8ca354005486b7948a847"
+    }
+  },
+  "production_dll_unchanged": true,
+  "correctness_status": "NOT_RUN",
+  "performance_status": "NOT_RUN",
+  "build_status": "PASS",
+  "cmake_cache_sha256": "f92aaa5187068d470abac13b5521c2f7ba9573892672b23ce89c46398accb68f",
+  "compile_commands_sha256": "900e9e269d3878ad1bcbda912ff6288560a80e87b2187e20886730b22e6cce28"
+}

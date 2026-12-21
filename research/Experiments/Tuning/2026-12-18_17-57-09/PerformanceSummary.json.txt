@@ -1,0 +1,455 @@
+{
+  "schema": 19,
+  "kind": "gate34-offline-geometry-v19",
+  "source_session": "2026-12-18_16-58-52",
+  "sqlite_sha256": "9a86ee43d125661b2382cc5f47d6ffefb6bb154c2f1bb797221a1f476c4d7d9b",
+  "trace_sha256": "cfc3ddf0949f2fdb9964bdf874b0209212fa9d545009a0e00668feb930f41994",
+  "targets": [
+    {
+      "template": [
+        3,
+        4,
+        1,
+        0
+      ],
+      "label": "control3"
+    },
+    {
+      "template": [
+        3,
+        2,
+        1,
+        1
+      ],
+      "label": "gate3"
+    },
+    {
+      "template": [
+        3,
+        4,
+        0,
+        0
+      ],
+      "label": "plain3"
+    }
+  ],
+  "comparison_v13": {
+    "session": "2026-12-18_11-55-39",
+    "control3_reference_launch": {
+      "gridX": 640,
+      "gridY": 1,
+      "gridZ": 1,
+      "blockX": 128,
+      "blockY": 1,
+      "blockZ": 1,
+      "registersPerThread": 168,
+      "staticSharedMemory": 0,
+      "dynamicSharedMemory": 4704
+    }
+  },
+  "required_fields": [
+    "gridX",
+    "gridY",
+    "gridZ",
+    "blockX",
+    "blockY",
+    "blockZ",
+    "registersPerThread",
+    "staticSharedMemory",
+    "dynamicSharedMemory"
+  ],
+  "gpu_workload": false,
+  "deploy": false,
+  "production_changes": false,
+  "scope": "Differential launch geometry census from existing V18 nodes; no hardware counters or exact phase markers.",
+  "geometry_groups": [
+    {
+      "label": "control3",
+      "template": [
+        3,
+        4,
+        1,
+        0
+      ],
+      "kernel": "void mul_mat_vec_ptq1_0_pt<(int)3, (int)4, (bool)1, (bool)0>(const void *, const void *, ggml_cuda_mm_fusion_args_device, float *, int, int, int, int, int, int, uint3, uint3, bool, const char *, int, int)",
+      "launch": {
+        "gridX": 640,
+        "gridY": 1,
+        "gridZ": 1,
+        "blockX": 128,
+        "blockY": 1,
+        "blockZ": 1,
+        "registersPerThread": 168,
+        "staticSharedMemory": 0,
+        "dynamicSharedMemory": 13152
+      },
+      "pairs": [
+        {
+          "short_calls": 0,
+          "long_calls": 3008,
+          "short_ns": 0,
+          "long_ns": 2975450824,
+          "delta_calls": 3008,
+          "delta_ns": 2975450824
+        },
+        {
+          "short_calls": 0,
+          "long_calls": 3008,
+          "short_ns": 0,
+          "long_ns": 2975083871,
+          "delta_calls": 3008,
+          "delta_ns": 2975083871
+        }
+      ],
+      "mean_delta_ns_per_token": 23427301.948818896,
+      "reproducible_count": true,
+      "positive_both": true,
+      "matches_v13_control3_geometry": false
+    },
+    {
+      "label": "gate3",
+      "template": [
+        3,
+        2,
+        1,
+        1
+      ],
+      "kernel": "void mul_mat_vec_ptq1_0_pt<(int)3, (int)2, (bool)1, (bool)1>(const void *, const void *, ggml_cuda_mm_fusion_args_device, float *, int, int, int, int, int, int, uint3, uint3, bool, const char *, int, int)",
+      "launch": {
+        "gridX": 2902,
+        "gridY": 1,
+        "gridZ": 1,
+        "blockX": 128,
+        "blockY": 1,
+        "blockZ": 1,
+        "registersPerThread": 163,
+        "staticSharedMemory": 0,
+        "dynamicSharedMemory": 5904
+      },
+      "pairs": [
+        {
+          "short_calls": 0,
+          "long_calls": 3008,
+          "short_ns": 0,
+          "long_ns": 1059895801,
+          "delta_calls": 3008,
+          "delta_ns": 1059895801
+        },
+        {
+          "short_calls": 0,
+          "long_calls": 3008,
+          "short_ns": 0,
+          "long_ns": 1049991739,
+          "delta_calls": 3008,
+          "delta_ns": 1049991739
+        }
+      ],
+      "mean_delta_ns_per_token": 8306643.858267716,
+      "reproducible_count": true,
+      "positive_both": true,
+      "matches_v13_control3_geometry": null
+    },
+    {
+      "label": "plain3",
+      "template": [
+        3,
+        4,
+        0,
+        0
+      ],
+      "kernel": "void mul_mat_vec_ptq1_0_pt<(int)3, (int)4, (bool)0, (bool)0>(const void *, const void *, ggml_cuda_mm_fusion_args_device, float *, int, int, int, int, int, int, uint3, uint3, bool, const char *, int, int)",
+      "launch": {
+        "gridX": 854,
+        "gridY": 1,
+        "gridZ": 1,
+        "blockX": 128,
+        "blockY": 1,
+        "blockZ": 1,
+        "registersPerThread": 166,
+        "staticSharedMemory": 0,
+        "dynamicSharedMemory": 5904
+      },
+      "pairs": [
+        {
+          "short_calls": 0,
+          "long_calls": 2256,
+          "short_ns": 0,
+          "long_ns": 231542163,
+          "delta_calls": 2256,
+          "delta_ns": 231542163
+        },
+        {
+          "short_calls": 0,
+          "long_calls": 2256,
+          "short_ns": 0,
+          "long_ns": 230146138,
+          "delta_calls": 2256,
+          "delta_ns": 230146138
+        }
+      ],
+      "mean_delta_ns_per_token": 1817670.4763779528,
+      "reproducible_count": true,
+      "positive_both": true,
+      "matches_v13_control3_geometry": null
+    },
+    {
+      "label": "plain3",
+      "template": [
+        3,
+        4,
+        0,
+        0
+      ],
+      "kernel": "void mul_mat_vec_ptq1_0_pt<(int)3, (int)4, (bool)0, (bool)0>(const void *, const void *, ggml_cuda_mm_fusion_args_device, float *, int, int, int, int, int, int, uint3, uint3, bool, const char *, int, int)",
+      "launch": {
+        "gridX": 512,
+        "gridY": 1,
+        "gridZ": 1,
+        "blockX": 128,
+        "blockY": 1,
+        "blockZ": 1,
+        "registersPerThread": 166,
+        "staticSharedMemory": 0,
+        "dynamicSharedMemory": 5904
+      },
+      "pairs": [
+        {
+          "short_calls": 0,
+          "long_calls": 2256,
+          "short_ns": 0,
+          "long_ns": 163005761,
+          "delta_calls": 2256,
+          "delta_ns": 163005761
+        },
+        {
+          "short_calls": 0,
+          "long_calls": 2256,
+          "short_ns": 0,
+          "long_ns": 156220783,
+          "delta_calls": 2256,
+          "delta_ns": 156220783
+        }
+      ],
+      "mean_delta_ns_per_token": 1256797.4173228347,
+      "reproducible_count": true,
+      "positive_both": true,
+      "matches_v13_control3_geometry": null
+    },
+    {
+      "label": "control3",
+      "template": [
+        3,
+        4,
+        1,
+        0
+      ],
+      "kernel": "void mul_mat_vec_ptq1_0_pt<(int)3, (int)4, (bool)1, (bool)0>(const void *, const void *, ggml_cuda_mm_fusion_args_device, float *, int, int, int, int, int, int, uint3, uint3, bool, const char *, int, int)",
+      "launch": {
+        "gridX": 640,
+        "gridY": 1,
+        "gridZ": 1,
+        "blockX": 128,
+        "blockY": 1,
+        "blockZ": 1,
+        "registersPerThread": 168,
+        "staticSharedMemory": 0,
+        "dynamicSharedMemory": 4704
+      },
+      "pairs": [
+        {
+          "short_calls": 0,
+          "long_calls": 3008,
+          "short_ns": 0,
+          "long_ns": 125390896,
+          "delta_calls": 3008,
+          "delta_ns": 125390896
+        },
+        {
+          "short_calls": 0,
+          "long_calls": 3008,
+          "short_ns": 0,
+          "long_ns": 127539437,
+          "delta_calls": 3008,
+          "delta_ns": 127539437
+        }
+      ],
+      "mean_delta_ns_per_token": 995788.7125984252,
+      "reproducible_count": true,
+      "positive_both": true,
+      "matches_v13_control3_geometry": true
+    },
+    {
+      "label": "plain3",
+      "template": [
+        3,
+        4,
+        0,
+        0
+      ],
+      "kernel": "void mul_mat_vec_ptq1_0_pt<(int)3, (int)4, (bool)0, (bool)0>(const void *, const void *, ggml_cuda_mm_fusion_args_device, float *, int, int, int, int, int, int, uint3, uint3, bool, const char *, int, int)",
+      "launch": {
+        "gridX": 20694,
+        "gridY": 1,
+        "gridZ": 1,
+        "blockX": 128,
+        "blockY": 1,
+        "blockZ": 1,
+        "registersPerThread": 166,
+        "staticSharedMemory": 0,
+        "dynamicSharedMemory": 5904
+      },
+      "pairs": [
+        {
+          "short_calls": 0,
+          "long_calls": 47,
+          "short_ns": 0,
+          "long_ns": 98267555,
+          "delta_calls": 47,
+          "delta_ns": 98267555
+        },
+        {
+          "short_calls": 0,
+          "long_calls": 47,
+          "short_ns": 0,
+          "long_ns": 100797472,
+          "delta_calls": 47,
+          "delta_ns": 100797472
+        }
+      ],
+      "mean_delta_ns_per_token": 783720.5787401575,
+      "reproducible_count": true,
+      "positive_both": true,
+      "matches_v13_control3_geometry": null
+    },
+    {
+      "label": "plain3",
+      "template": [
+        3,
+        4,
+        0,
+        0
+      ],
+      "kernel": "void mul_mat_vec_ptq1_0_pt<(int)3, (int)4, (bool)0, (bool)0>(const void *, const void *, ggml_cuda_mm_fusion_args_device, float *, int, int, int, int, int, int, uint3, uint3, bool, const char *, int, int)",
+      "launch": {
+        "gridX": 1024,
+        "gridY": 1,
+        "gridZ": 1,
+        "blockX": 128,
+        "blockY": 1,
+        "blockZ": 1,
+        "registersPerThread": 166,
+        "staticSharedMemory": 0,
+        "dynamicSharedMemory": 5904
+      },
+      "pairs": [
+        {
+          "short_calls": 0,
+          "long_calls": 752,
+          "short_ns": 0,
+          "long_ns": 89485354,
+          "delta_calls": 752,
+          "delta_ns": 89485354
+        },
+        {
+          "short_calls": 0,
+          "long_calls": 752,
+          "short_ns": 0,
+          "long_ns": 89476141,
+          "delta_calls": 752,
+          "delta_ns": 89476141
+        }
+      ],
+      "mean_delta_ns_per_token": 704572.8149606299,
+      "reproducible_count": true,
+      "positive_both": true,
+      "matches_v13_control3_geometry": null
+    },
+    {
+      "label": "plain3",
+      "template": [
+        3,
+        4,
+        0,
+        0
+      ],
+      "kernel": "void mul_mat_vec_ptq1_0_pt<(int)3, (int)4, (bool)0, (bool)0>(const void *, const void *, ggml_cuda_mm_fusion_args_device, float *, int, int, int, int, int, int, uint3, uint3, bool, const char *, int, int)",
+      "launch": {
+        "gridX": 86,
+        "gridY": 1,
+        "gridZ": 1,
+        "blockX": 128,
+        "blockY": 1,
+        "blockZ": 1,
+        "registersPerThread": 166,
+        "staticSharedMemory": 0,
+        "dynamicSharedMemory": 5904
+      },
+      "pairs": [
+        {
+          "short_calls": 0,
+          "long_calls": 1504,
+          "short_ns": 0,
+          "long_ns": 43812022,
+          "delta_calls": 1504,
+          "delta_ns": 43812022
+        },
+        {
+          "short_calls": 0,
+          "long_calls": 1504,
+          "short_ns": 0,
+          "long_ns": 43746681,
+          "delta_calls": 1504,
+          "delta_ns": 43746681
+        }
+      ],
+      "mean_delta_ns_per_token": 344719.3031496063,
+      "reproducible_count": true,
+      "positive_both": true,
+      "matches_v13_control3_geometry": null
+    }
+  ],
+  "control3_recommended": {
+    "label": "control3",
+    "template": [
+      3,
+      4,
+      1,
+      0
+    ],
+    "kernel": "void mul_mat_vec_ptq1_0_pt<(int)3, (int)4, (bool)1, (bool)0>(const void *, const void *, ggml_cuda_mm_fusion_args_device, float *, int, int, int, int, int, int, uint3, uint3, bool, const char *, int, int)",
+    "launch": {
+      "gridX": 640,
+      "gridY": 1,
+      "gridZ": 1,
+      "blockX": 128,
+      "blockY": 1,
+      "blockZ": 1,
+      "registersPerThread": 168,
+      "staticSharedMemory": 0,
+      "dynamicSharedMemory": 13152
+    },
+    "pairs": [
+      {
+        "short_calls": 0,
+        "long_calls": 3008,
+        "short_ns": 0,
+        "long_ns": 2975450824,
+        "delta_calls": 3008,
+        "delta_ns": 2975450824
+      },
+      {
+        "short_calls": 0,
+        "long_calls": 3008,
+        "short_ns": 0,
+        "long_ns": 2975083871,
+        "delta_calls": 3008,
+        "delta_ns": 2975083871
+      }
+    ],
+    "mean_delta_ns_per_token": 23427301.948818896,
+    "reproducible_count": true,
+    "positive_both": true,
+    "matches_v13_control3_geometry": false
+  },
+  "recommendation_scope": "Select a matching long-workload launch for hardware counters; no performance claim or automatic build."
+}

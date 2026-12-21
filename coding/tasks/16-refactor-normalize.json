@@ -1,0 +1,13 @@
+{
+  "id": "16-refactor-normalize",
+  "category": "Refactoring",
+  "description": "Refactor starter to a clear implementation: trim names, discard null/empty/whitespace, deduplicate ignoring case preserving first trimmed spelling and order; do not mutate input.",
+  "signature": "public static string[] Solve(string?[] names)",
+  "reference": "return names.Where(x=>!string.IsNullOrWhiteSpace(x)).Select(x=>x!.Trim()).Distinct(StringComparer.OrdinalIgnoreCase).ToArray();",
+  "checks": [
+    "Seq(Solution.Solve(new string?[]{\" Alex \",null,\"alex\",\" \",\"Bob\"}),new[]{\"Alex\",\"Bob\"})",
+    "Solution.Solve(Array.Empty<string?>()).Length==0",
+    "Seq(Solution.Solve(new string?[]{\"a\",\"A\",\" b \"}),new[]{\"a\",\"b\"})"
+  ],
+  "starter": "var result=new List<string>();foreach(var name in names){if(name!=null){if(name.Trim().Length>0){bool found=false;foreach(var existing in result){if(string.Equals(existing,name.Trim(),StringComparison.OrdinalIgnoreCase))found=true;}if(!found)result.Add(name.Trim());}}}return result.ToArray();"
+}

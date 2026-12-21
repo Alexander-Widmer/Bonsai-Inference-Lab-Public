@@ -1,0 +1,203 @@
+{
+  "publishedUtc": "2026-12-19T13:03:24.1176167Z",
+  "schema": 1,
+  "session": "2026-12-19_13-54-27",
+  "files": [
+    {
+      "path": "01-gpu-projector-long-gpu.csv.txt",
+      "bytes": 3348,
+      "sha256": "33DE4F5AD092EA773A0C407E8FFA12C871A9E5A11FB3F2FF2E67E0565105AE3B"
+    },
+    {
+      "path": "02-gpu-projector-short-gpu.csv.txt",
+      "bytes": 2515,
+      "sha256": "5580D08DD44470974E3E07ECA5E0A3C58A55803E81549304878C703BD8ADBB78"
+    },
+    {
+      "path": "03-gpu-projector-long-gpu.csv.txt",
+      "bytes": 3465,
+      "sha256": "4659685B846E607B5A013A241697547ED40F18F482B4D5D290CD64A2E4DF5624"
+    },
+    {
+      "path": "04-gpu-projector-vision-gpu.csv.txt",
+      "bytes": 3813,
+      "sha256": "9E1DF7E48C80E148794EBB6FA15BBFBD5FFC7AF788F7BADD93A469C806460353"
+    },
+    {
+      "path": "05-cpu-projector-long-gpu.csv.txt",
+      "bytes": 3572,
+      "sha256": "7688134A0FB533523EB86648ACD8E7449BF58F11118601D3219CB793C535CB40"
+    },
+    {
+      "path": "06-cpu-projector-short-gpu.csv.txt",
+      "bytes": 2623,
+      "sha256": "4738F8F98FB5CE33ABBBB24FF0ECE328B4A78F0D59CFF7C115A785178EDFD38B"
+    },
+    {
+      "path": "07-cpu-projector-long-gpu.csv.txt",
+      "bytes": 3559,
+      "sha256": "19FDDC56338807DA26D989E033DDA6E4874983CD89DBD82240BDA20241080484"
+    },
+    {
+      "path": "08-cpu-projector-vision-gpu.csv.txt",
+      "bytes": 6043,
+      "sha256": "91D851D0914BA2E065412A3990302040C9D511D00355433A27E386C848CAEA59"
+    },
+    {
+      "path": "09-cpu-projector-long-gpu.csv.txt",
+      "bytes": 3573,
+      "sha256": "3AB83080478CC576606AD7D4E13FCACC0192F9164891A6424F7439581C7A6643"
+    },
+    {
+      "path": "10-cpu-projector-vision-gpu.csv.txt",
+      "bytes": 6517,
+      "sha256": "D89AE4BC59F107D8D4F0BD6EECF23F0B3CBFDC2D0E813A9E0A14774C51B196FE"
+    },
+    {
+      "path": "11-cpu-projector-long-gpu.csv.txt",
+      "bytes": 3570,
+      "sha256": "BCB3A5814DEA4554A497013A59C9284C030225DFB7BC252183025781FDAD3829"
+    },
+    {
+      "path": "12-cpu-projector-short-gpu.csv.txt",
+      "bytes": 2622,
+      "sha256": "332A94498530A410B7FC86E11F6F2ABA1A43D1BF757823F9253AAFF3D6BA70FC"
+    },
+    {
+      "path": "13-gpu-projector-long-gpu.csv.txt",
+      "bytes": 3575,
+      "sha256": "2E25BA11F4A733541BBCB0A661DDC3F3199D2D57FAE7FA119123EF7727D5D72B"
+    },
+    {
+      "path": "14-gpu-projector-vision-gpu.csv.txt",
+      "bytes": 4046,
+      "sha256": "5E42A220DD08F3E3E6BA532C4416CD4B8FD53F722F42AC3A82290244AECD7C2F"
+    },
+    {
+      "path": "15-gpu-projector-long-gpu.csv.txt",
+      "bytes": 3688,
+      "sha256": "D1C1AFCF241C6F8FCC6C658E8CD5F85C9B344CAF0EA00CE576570B4194D65145"
+    },
+    {
+      "path": "16-gpu-projector-short-gpu.csv.txt",
+      "bytes": 2742,
+      "sha256": "9B73305D900FE930CE6820EF954E18BAFDD0C16DF90B8BA1F31DB635C023A24C"
+    },
+    {
+      "path": "17-gpu-projector-long-gpu.csv.txt",
+      "bytes": 3571,
+      "sha256": "A3775A44F38D46142D28D08F89A6493DB0FF54395517EE6BA81EB74DB47F18A9"
+    },
+    {
+      "path": "18-gpu-projector-short-gpu.csv.txt",
+      "bytes": 2741,
+      "sha256": "5E16726A91EF5C1016CBE937790378A493DE3FF73DED79106743C8165635321F"
+    },
+    {
+      "path": "19-gpu-projector-long-gpu.csv.txt",
+      "bytes": 3687,
+      "sha256": "6F1260206616094C21600315A95BA48085DAEE8248E05D1B474FE1124012622F"
+    },
+    {
+      "path": "20-gpu-projector-vision-gpu.csv.txt",
+      "bytes": 4161,
+      "sha256": "97CBC1D7317E54DCF491860549BCFD2488C73EDD1BD3BE7105B8807F0BE74AAC"
+    },
+    {
+      "path": "21-cpu-projector-long-gpu.csv.txt",
+      "bytes": 3685,
+      "sha256": "9A759F6E13D902C383DB3D9DAE22C0996F14BCCFBDBBC621FFA5968F34F10BC6"
+    },
+    {
+      "path": "22-cpu-projector-short-gpu.csv.txt",
+      "bytes": 2743,
+      "sha256": "6C6ADDCCCD2461D9830D3DB7E3C58A3DA6A1BBB9220CF45F8CC6D59D19FCCF94"
+    },
+    {
+      "path": "23-cpu-projector-long-gpu.csv.txt",
+      "bytes": 3690,
+      "sha256": "39E274CD74BC6F9697869BB188B15576AE4B9E90D49D65E428D12DE98A129259"
+    },
+    {
+      "path": "24-cpu-projector-vision-gpu.csv.txt",
+      "bytes": 6631,
+      "sha256": "64FD50E364F29D593082DBDFA766358A6AE6890456DB8DD815CF9C2B813369A0"
+    },
+    {
+      "path": "25-cpu-projector-long-gpu.csv.txt",
+      "bytes": 3688,
+      "sha256": "98ABEC0F16F300B3E6B3F4EDD7A75B83CF7E26AF4AFACC50B11C0AFAA6A33AB7"
+    },
+    {
+      "path": "26-cpu-projector-vision-gpu.csv.txt",
+      "bytes": 6512,
+      "sha256": "6C61A6CDA1EAC60862E95BA42E635BFF5C04DAFFB111BFCE3E4C3D8538239DDE"
+    },
+    {
+      "path": "27-cpu-projector-long-gpu.csv.txt",
+      "bytes": 3568,
+      "sha256": "7C78498E100B5088BC5E3501349C1583E8F9E6793FCB562FB07865A7044DCFC0"
+    },
+    {
+      "path": "28-cpu-projector-short-gpu.csv.txt",
+      "bytes": 2741,
+      "sha256": "7906D8E51CE862F2E0A87D6424CF76D9B5FA590E871FD022E6A32666D7B2EF2B"
+    },
+    {
+      "path": "29-gpu-projector-long-gpu.csv.txt",
+      "bytes": 3678,
+      "sha256": "21054B1C32667F232CB80830367263E953A2BE95A166E477D22293DD7108F778"
+    },
+    {
+      "path": "30-gpu-projector-vision-gpu.csv.txt",
+      "bytes": 4155,
+      "sha256": "B6D416304C2C343621156D145BDAA9C7645B1B288B5AA909BDA9CBFB811848D8"
+    },
+    {
+      "path": "31-gpu-projector-long-gpu.csv.txt",
+      "bytes": 3684,
+      "sha256": "56BE19670FAA36CD46D8E64C441F935A18B6659F61E1A85BC79AE4B19F1A0904"
+    },
+    {
+      "path": "32-gpu-projector-short-gpu.csv.txt",
+      "bytes": 2738,
+      "sha256": "03FC03836A1AB01EB54DCC840D34C27D205B7223A937C9CD01CBA6481AB00B14"
+    },
+    {
+      "path": "Analysis.json.txt",
+      "bytes": 46617,
+      "sha256": "284EB73BA459D161D677B1A54E1CA7F00379A0DE65DA75671C733C5DA9FB31DD"
+    },
+    {
+      "path": "Analysis.md.txt",
+      "bytes": 1056,
+      "sha256": "5725A4FAEC2FB206D5AB706A9725F473F492D140B508A0F2002C0043BF6D70A9"
+    },
+    {
+      "path": "Completed.json.txt",
+      "bytes": 158,
+      "sha256": "6BB473B6F302ABD2E967E0024F18C5353B5CAC0176DD05C520D8E438388FA433"
+    },
+    {
+      "path": "PerformanceSummary.json.txt",
+      "bytes": 46619,
+      "sha256": "B08C0CB52F3B0C81093E8B7E3FFE4B4A0D045D9A038C828BAEAEBFDC7BA1998F"
+    },
+    {
+      "path": "PerformanceSummary.md.txt",
+      "bytes": 1056,
+      "sha256": "5725A4FAEC2FB206D5AB706A9725F473F492D140B508A0F2002C0043BF6D70A9"
+    },
+    {
+      "path": "Results.csv.txt",
+      "bytes": 5739,
+      "sha256": "C9748F4A10169184A53205BCE3053337DA895D1D0C6DCB159A8953DCAA362264"
+    },
+    {
+      "path": "RunManifest.json.txt",
+      "bytes": 6526,
+      "sha256": "6F88A1C86CD8C699D27DBDB443201526C16B08CFAEED864A93EB49B2CFAF3D95"
+    }
+  ],
+  "kind": "Tuning"
+}

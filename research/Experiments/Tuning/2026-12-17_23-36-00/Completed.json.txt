@@ -1,0 +1,6 @@
+{
+  "complete": true,
+  "backend": "PASS",
+  "rows": 12,
+  "all_pairs_valid": true
+}

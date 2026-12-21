@@ -1,0 +1,26 @@
+# Performance V4 — fixed-length native completion
+
+| Workload | Profile | OK | Mean t/s | Prompt t/s | Tokens/J | Baseline delta % | Output matches |
+|---|---|---:|---:|---:|---:|---:|---:|
+| short | baseline | 2/2 | 60.88 | 71.66 | — | 0.00 | 2/2 |
+| long | baseline | 2/2 | 63.42 | 491.34 | — | 0.00 | 2/2 |
+| short | ctx8192 | 2/2 | 58.51 | 70.60 | — | -3.90 | 2/2 |
+| long | ctx8192 | 2/2 | 61.53 | 486.40 | — | -2.98 | 2/2 |
+| short | ctx12288 | 2/2 | 56.82 | 74.42 | — | -6.67 | 2/2 |
+| long | ctx12288 | 2/2 | 60.05 | 475.21 | — | -5.31 | 2/2 |
+| short | window512 | 2/2 | 55.99 | 71.18 | — | -8.03 | 2/2 |
+| long | window512 | 2/2 | 58.85 | 474.68 | — | -7.22 | 2/2 |
+| short | window1024 | 2/2 | 55.66 | 70.96 | — | -8.57 | 2/2 |
+| long | window1024 | 2/2 | 59.47 | 475.05 | — | -6.23 | 2/2 |
+| short | draft2 | 2/2 | 55.30 | 73.59 | — | -9.16 | 0/2 |
+| long | draft2 | 2/2 | 64.80 | 474.27 | — | 2.16 | 0/2 |
+| short | ubatch128 | 2/2 | 55.74 | 68.41 | — | -8.44 | 2/2 |
+| long | ubatch128 | 2/2 | 58.47 | 456.03 | — | -7.81 | 0/2 |
+| short | batch1024 | 2/2 | 55.64 | 68.77 | — | -8.60 | 2/2 |
+| long | batch1024 | 2/2 | 59.30 | 477.78 | — | -6.50 | 2/2 |
+| short | baseline-end | 2/2 | 55.65 | 71.96 | — | -8.58 | 2/2 |
+| long | baseline-end | 2/2 | 59.22 | 474.03 | — | -6.63 | 2/2 |
+
+Compare within each workload only. Compare closing baseline against opening baseline for drift.
+Exact text matches are not a quality test. GPU energy includes prompt processing, generation and request overhead, not whole-system energy.
+No winner is automatically deployed.

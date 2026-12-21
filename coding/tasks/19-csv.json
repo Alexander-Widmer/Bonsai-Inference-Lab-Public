@@ -1,0 +1,16 @@
+{
+  "id": "19-csv",
+  "category": "Component",
+  "description": "Parse a single CSV record (comma separator). Double-quoted fields allow commas and escaped double quotes (two quotes). Preserve whitespace and empty fields, reject malformed quoting with FormatException. No CR/LF input. Empty record gives one empty field.",
+  "signature": "public static string[] Solve(string record)",
+  "reference": "var result=new List<string>();var field=new System.Text.StringBuilder();bool quoted=false,closed=false;for(int i=0;i<record.Length;i++){char c=record[i];if(quoted){if(c=='\"'){if(i+1<record.Length&&record[i+1]=='\"'){field.Append(c);i++;}else{quoted=false;closed=true;}}else field.Append(c);}else if(c==','){result.Add(field.ToString());field.Clear();closed=false;}else if(closed)throw new FormatException();else if(c=='\"'){if(field.Length!=0)throw new FormatException();quoted=true;}else field.Append(c);}if(quoted)throw new FormatException();result.Add(field.ToString());return result.ToArray();",
+  "checks": [
+    "Seq(Solution.Solve(\"a,b,\"),new[]{\"a\",\"b\",\"\"})",
+    "Seq(Solution.Solve(\"\\\"a,b\\\",\\\"c\\\"\\\"d\\\"\"),new[]{\"a,b\",\"c\\\"d\"})",
+    "Seq(Solution.Solve(\"\"),new[]{\"\"})",
+    "Throws<FormatException>(()=>Solution.Solve(\"\\\"a\"))",
+    "Throws<FormatException>(()=>Solution.Solve(\"a\\\"b\"))",
+    "Throws<FormatException>(()=>Solution.Solve(\"\\\"a\\\"b\"))"
+  ],
+  "starter": null
+}

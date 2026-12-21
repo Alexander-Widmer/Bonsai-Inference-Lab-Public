@@ -1,0 +1,223 @@
+{
+  "kind": "coding_suite",
+  "settings": {
+    "schema": 1,
+    "models": [
+      "Bonsai-2.5-27B",
+      "Bonsai-2.5-27B-MTP",
+      "Bonsai-2.5-27B-Vision",
+      "Bonsai-2.5-27B-MTP-Vision"
+    ],
+    "modes": [
+      "native",
+      "legacy",
+      "compiler",
+      "agentic"
+    ],
+    "tasks": [
+      "18-lru"
+    ],
+    "cells": [
+      {
+        "model": "Bonsai-2.5-27B",
+        "mode": "native",
+        "repairs": 0
+      },
+      {
+        "model": "Bonsai-2.5-27B",
+        "mode": "legacy",
+        "repairs": 1
+      },
+      {
+        "model": "Bonsai-2.5-27B",
+        "mode": "compiler",
+        "repairs": 1
+      },
+      {
+        "model": "Bonsai-2.5-27B",
+        "mode": "agentic",
+        "repairs": 1
+      },
+      {
+        "model": "Bonsai-2.5-27B-MTP",
+        "mode": "native",
+        "repairs": 0
+      },
+      {
+        "model": "Bonsai-2.5-27B-MTP",
+        "mode": "legacy",
+        "repairs": 1
+      },
+      {
+        "model": "Bonsai-2.5-27B-MTP",
+        "mode": "compiler",
+        "repairs": 1
+      },
+      {
+        "model": "Bonsai-2.5-27B-MTP",
+        "mode": "agentic",
+        "repairs": 1
+      },
+      {
+        "model": "Bonsai-2.5-27B-Vision",
+        "mode": "native",
+        "repairs": 0
+      },
+      {
+        "model": "Bonsai-2.5-27B-Vision",
+        "mode": "legacy",
+        "repairs": 1
+      },
+      {
+        "model": "Bonsai-2.5-27B-Vision",
+        "mode": "compiler",
+        "repairs": 1
+      },
+      {
+        "model": "Bonsai-2.5-27B-Vision",
+        "mode": "agentic",
+        "repairs": 1
+      },
+      {
+        "model": "Bonsai-2.5-27B-MTP-Vision",
+        "mode": "native",
+        "repairs": 0
+      },
+      {
+        "model": "Bonsai-2.5-27B-MTP-Vision",
+        "mode": "legacy",
+        "repairs": 1
+      },
+      {
+        "model": "Bonsai-2.5-27B-MTP-Vision",
+        "mode": "compiler",
+        "repairs": 1
+      },
+      {
+        "model": "Bonsai-2.5-27B-MTP-Vision",
+        "mode": "agentic",
+        "repairs": 1
+      }
+    ],
+    "checks_per_cell": 4,
+    "runs": 1,
+    "repairs": 1,
+    "max_tokens": 8192,
+    "seed": 42,
+    "image": "mcr.microsoft.com/dotnet/sdk:10.0",
+    "gpu_sampler": true,
+    "thinking": "default",
+    "initial_attempts": 16,
+    "maximum_attempts": 28,
+    "maximum_completion_tokens": 229376,
+    "no_publish": false,
+    "fingerprints": {
+      "scripts/Benchmark-Coding.py": "b931a4f5c5167c7e080cbb863d916c0342c271845512540ba742d2e4eb03f3be",
+      "scripts/coding_research.py": "02f2515c836d58ff4845b0397b59bac234af96bb57672a9be465dc9ae1287c1b",
+      "scripts/Benchmark-CodingSuite.py": "4bfac52cc7651593a7d7c20a2c4b56a72c4ebc609efac64033276a982a3ee18d",
+      "scripts/Benchmark-CodingSuite.ps1": "213f993a17c52401fa03fb47ff3bd2d174ab8fc67de121ce20cd10e67d9f7b44",
+      "config/Models.ini": "0e8c77d6cfe61a487c8856d6e2a8eb464e4a2e1bdc26dde93f7961641c889a84",
+      "fixtures": "2e602fc9c8c7fcf7175bd7e8fe9c87bbf56dbabe138db28382dce57404567dac"
+    },
+    "image_id": "sha256:1c547a334138af68cb39bc40ac7cb312d805818994691ac7bd4548340947a0fa",
+    "mcp_sdk": "1.30.0"
+  },
+  "state": {
+    "Bonsai-2.5-27B|native": {
+      "status": "COMPLETE",
+      "session": "2026-12-17_12-58-10",
+      "previous_sessions": [],
+      "publication": "PUBLISHED"
+    },
+    "Bonsai-2.5-27B|legacy": {
+      "status": "COMPLETE",
+      "session": "2026-12-17_13-01-25",
+      "previous_sessions": [],
+      "publication": "PUBLISHED"
+    },
+    "Bonsai-2.5-27B|compiler": {
+      "status": "COMPLETE",
+      "session": "2026-12-17_13-08-52",
+      "previous_sessions": [],
+      "publication": "PUBLISHED"
+    },
+    "Bonsai-2.5-27B|agentic": {
+      "status": "COMPLETE",
+      "session": "2026-12-17_13-16-24",
+      "previous_sessions": [],
+      "publication": "PUBLISHED"
+    },
+    "Bonsai-2.5-27B-MTP|native": {
+      "status": "COMPLETE",
+      "session": "2026-12-17_13-23-56",
+      "previous_sessions": [],
+      "publication": "PUBLISHED"
+    },
+    "Bonsai-2.5-27B-MTP|legacy": {
+      "status": "COMPLETE",
+      "session": "2026-12-17_13-25-38",
+      "previous_sessions": [],
+      "publication": "PUBLISHED"
+    },
+    "Bonsai-2.5-27B-MTP|compiler": {
+      "status": "COMPLETE",
+      "session": "2026-12-17_13-29-51",
+      "previous_sessions": [],
+      "publication": "PUBLISHED"
+    },
+    "Bonsai-2.5-27B-MTP|agentic": {
+      "status": "COMPLETE",
+      "session": "2026-12-17_13-34-08",
+      "previous_sessions": [],
+      "publication": "PUBLISHED"
+    },
+    "Bonsai-2.5-27B-Vision|native": {
+      "status": "COMPLETE",
+      "session": "2026-12-17_13-38-22",
+      "previous_sessions": [],
+      "publication": "PUBLISHED"
+    },
+    "Bonsai-2.5-27B-Vision|legacy": {
+      "status": "COMPLETE",
+      "session": "2026-12-17_13-41-36",
+      "previous_sessions": [],
+      "publication": "PUBLISHED"
+    },
+    "Bonsai-2.5-27B-Vision|compiler": {
+      "status": "COMPLETE",
+      "session": "2026-12-17_13-48-49",
+      "previous_sessions": [],
+      "publication": "PUBLISHED"
+    },
+    "Bonsai-2.5-27B-Vision|agentic": {
+      "status": "COMPLETE",
+      "session": "2026-12-17_13-56-05",
+      "previous_sessions": [],
+      "publication": "PUBLISHED"
+    },
+    "Bonsai-2.5-27B-MTP-Vision|native": {
+      "status": "COMPLETE",
+      "session": "2026-12-17_14-03-25",
+      "previous_sessions": [],
+      "publication": "PUBLISHED"
+    },
+    "Bonsai-2.5-27B-MTP-Vision|legacy": {
+      "status": "COMPLETE",
+      "session": "2026-12-17_14-05-08",
+      "previous_sessions": [],
+      "publication": "PUBLISHED"
+    },
+    "Bonsai-2.5-27B-MTP-Vision|compiler": {
+      "status": "COMPLETE",
+      "session": "2026-12-17_14-09-21",
+      "previous_sessions": [],
+      "publication": "PUBLISHED"
+    },
+    "Bonsai-2.5-27B-MTP-Vision|agentic": {
+      "status": "COMPLETE",
+      "session": "2026-12-17_14-13-39",
+      "previous_sessions": [],
+      "publication": "PUBLISHED"
+    }
+  }
+}

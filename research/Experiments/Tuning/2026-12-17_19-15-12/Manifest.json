@@ -1,0 +1,78 @@
+{
+  "publishedUtc": "2026-12-17T18:17:17.6005648Z",
+  "schema": 1,
+  "kind": "Tuning",
+  "files": [
+    {
+      "path": "Analysis.json.txt",
+      "bytes": 1307,
+      "sha256": "29AF5BEF61E903A6D06B44CB859A99FE3D487111607F9AA136F23271CDBC8BDE"
+    },
+    {
+      "path": "Analysis.md.txt",
+      "bytes": 676,
+      "sha256": "281ED39E683D18A50B1ADC0DDD0C3DC7FC788E67C062FA2741FF1BEA44478D2D"
+    },
+    {
+      "path": "baseline-after-long-1-gpu.csv.txt",
+      "bytes": 2649,
+      "sha256": "0108612F497088C5A28FAC7B97D5330B9C1902FF7F28CEAAB0FD578C56970A03"
+    },
+    {
+      "path": "baseline-after-short-1-gpu.csv.txt",
+      "bytes": 1803,
+      "sha256": "4B1653778BF00C70B75876FAFC400F446806A966760DF262DCF2C0E89E3DED9C"
+    },
+    {
+      "path": "baseline-before-long-1-gpu.csv.txt",
+      "bytes": 2495,
+      "sha256": "56F9D1ECFEA5C40983A8E688E111171597A2EC664D43C76A21A9D2563F061D9B"
+    },
+    {
+      "path": "baseline-before-short-1-gpu.csv.txt",
+      "bytes": 1793,
+      "sha256": "BE143F67154E9A09639725482EB18379B94980E56DCEA756E4F0160A5DD3C5C0"
+    },
+    {
+      "path": "Completed.json.txt",
+      "bytes": 68,
+      "sha256": "EDE6B026C304DC8C3404C543D097A013663729C181B7111A97306BE466486B83"
+    },
+    {
+      "path": "draft2-p025-long-1-gpu.csv.txt",
+      "bytes": 2349,
+      "sha256": "34A2893F01955DBD80E7F48471B350499BE805ABF0F073C3FA50738D01AE0083"
+    },
+    {
+      "path": "draft2-p025-short-1-gpu.csv.txt",
+      "bytes": 1792,
+      "sha256": "081DE4C30BDCD0846593C231B9377BE1853847ED3E2D2EF3A02081DC8A46E95C"
+    },
+    {
+      "path": "PerformanceSummary.json.txt",
+      "bytes": 1309,
+      "sha256": "CAF5599B089553CEC415F1C0878BFE52865F3E3A3E0DFA1700EEB861F5B370A4"
+    },
+    {
+      "path": "PerformanceSummary.md.txt",
+      "bytes": 676,
+      "sha256": "281ED39E683D18A50B1ADC0DDD0C3DC7FC788E67C062FA2741FF1BEA44478D2D"
+    },
+    {
+      "path": "Results.csv.txt",
+      "bytes": 1442,
+      "sha256": "C659B9F0F1D26C03C3BA7F16D3001C70188652893EF0A9AE9DE958A1A4E926D4"
+    },
+    {
+      "path": "RunManifest.json.txt",
+      "bytes": 2357,
+      "sha256": "A5241CE134B3455F5653F3AD3D9860D5DE0B0B033A20136A035CF34EBA3A6F45"
+    },
+    {
+      "path": "RuntimeAudit.json.txt",
+      "bytes": 1080,
+      "sha256": "640DADC4842597DF257AFE61EDCF9B63D49390D1D708618BB77CF96B0A3BC490"
+    }
+  ],
+  "session": "2026-12-17_19-15-12"
+}

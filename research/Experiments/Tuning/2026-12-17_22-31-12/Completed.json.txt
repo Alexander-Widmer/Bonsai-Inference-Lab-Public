@@ -1,0 +1,7 @@
+{
+  "complete": true,
+  "schema": 11,
+  "tool": "offline-build",
+  "profiled": false,
+  "executed_binaries": false
+}

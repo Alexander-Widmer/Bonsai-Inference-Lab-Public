@@ -1,0 +1,183 @@
+{
+  "kind": "Benchmarks",
+  "publishedUtc": "2026-12-17T10:29:46.9745127Z",
+  "session": "2026-12-17_11-27-15",
+  "schema": 1,
+  "files": [
+    {
+      "path": "Analysis.json.txt",
+      "bytes": 4725,
+      "sha256": "44A5E74C177E7EDAE6E88960B15D194517C19C7D35AB448AD4431C58E88A5EBC"
+    },
+    {
+      "path": "Analysis.md.txt",
+      "bytes": 371,
+      "sha256": "2D5F44FDC927A21F00248E8889A66B19EAE75E5A36B235C4385A63AF51463D25"
+    },
+    {
+      "path": "Bonsai-2.5-27B-MTP-Vision-run1-gpu.csv.txt",
+      "bytes": 2480,
+      "sha256": "BF5C4D29FDE42199008E6585223FB12FAF35CBAB9753D4BBE43285A22267CC6C"
+    },
+    {
+      "path": "Bonsai-2.5-27B-MTP-Vision-run1-gpu.stderr.log.txt",
+      "bytes": 0,
+      "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+      "path": "Bonsai-2.5-27B-MTP-Vision-run1-score.json.txt",
+      "bytes": 2443,
+      "sha256": "962E7CC0A242A601C5F9BEE09B1A67855EA99FADB813A3FE86321FC02D890736"
+    },
+    {
+      "path": "Bonsai-2.5-27B-MTP-Vision-run1.json.txt",
+      "bytes": 2928,
+      "sha256": "BC64E82C91A49D11AA72EF487D3E50522E95CC12E4F895E081353B33CBA825EE"
+    },
+    {
+      "path": "Bonsai-2.5-27B-MTP-Vision-run2-gpu.csv.txt",
+      "bytes": 2773,
+      "sha256": "6C5C9EDBE5668899083EFAFAE3146D83107DC52310D044D97BEAC30BD9434C7D"
+    },
+    {
+      "path": "Bonsai-2.5-27B-MTP-Vision-run2-gpu.stderr.log.txt",
+      "bytes": 0,
+      "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+      "path": "Bonsai-2.5-27B-MTP-Vision-run2-score.json.txt",
+      "bytes": 2443,
+      "sha256": "962E7CC0A242A601C5F9BEE09B1A67855EA99FADB813A3FE86321FC02D890736"
+    },
+    {
+      "path": "Bonsai-2.5-27B-MTP-Vision-run2.json.txt",
+      "bytes": 2928,
+      "sha256": "C9F10535C55C8D513520CB077C6711CCC16564141B22421346E1EC4E2E305D0D"
+    },
+    {
+      "path": "Bonsai-2.5-27B-MTP-Vision-run3-gpu.csv.txt",
+      "bytes": 2770,
+      "sha256": "F24EDFC246D5EA635896B6E2E8913F72070B20BF3522D8B991112AF50FCF6179"
+    },
+    {
+      "path": "Bonsai-2.5-27B-MTP-Vision-run3-gpu.stderr.log.txt",
+      "bytes": 0,
+      "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+      "path": "Bonsai-2.5-27B-MTP-Vision-run3-score.json.txt",
+      "bytes": 2443,
+      "sha256": "962E7CC0A242A601C5F9BEE09B1A67855EA99FADB813A3FE86321FC02D890736"
+    },
+    {
+      "path": "Bonsai-2.5-27B-MTP-Vision-run3.json.txt",
+      "bytes": 2929,
+      "sha256": "683C5C07D8E0C32E31602C20D2BFFC3A98E56293CB9AEF553813665DFE0BE42B"
+    },
+    {
+      "path": "Bonsai-2.5-27B-MTP-Vision-stderr.log.txt",
+      "bytes": 9479,
+      "sha256": "3C64B1077A29426339FF906228F29D46FB77063AE761579108F4A74093C69ABB"
+    },
+    {
+      "path": "Bonsai-2.5-27B-MTP-Vision-stdout.log.txt",
+      "bytes": 0,
+      "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+      "path": "Bonsai-2.5-27B-Vision-run1-gpu.csv.txt",
+      "bytes": 3211,
+      "sha256": "779BF2BA9F565B6B9C9B122F8C3BE2D0BC9E39B24689B12D5778971373B2F619"
+    },
+    {
+      "path": "Bonsai-2.5-27B-Vision-run1-gpu.stderr.log.txt",
+      "bytes": 0,
+      "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+      "path": "Bonsai-2.5-27B-Vision-run1-score.json.txt",
+      "bytes": 2443,
+      "sha256": "962E7CC0A242A601C5F9BEE09B1A67855EA99FADB813A3FE86321FC02D890736"
+    },
+    {
+      "path": "Bonsai-2.5-27B-Vision-run1.json.txt",
+      "bytes": 2872,
+      "sha256": "FAA39CBA3F46F12D5C9D09984990701916975B079372AEF47E9D0416CEC44BD8"
+    },
+    {
+      "path": "Bonsai-2.5-27B-Vision-run2-gpu.csv.txt",
+      "bytes": 3209,
+      "sha256": "86ADAA96FDA774DD390510C968BA85C4766327A10A4A1F6873B4F38F77A89D61"
+    },
+    {
+      "path": "Bonsai-2.5-27B-Vision-run2-gpu.stderr.log.txt",
+      "bytes": 0,
+      "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+      "path": "Bonsai-2.5-27B-Vision-run2-score.json.txt",
+      "bytes": 2443,
+      "sha256": "962E7CC0A242A601C5F9BEE09B1A67855EA99FADB813A3FE86321FC02D890736"
+    },
+    {
+      "path": "Bonsai-2.5-27B-Vision-run2.json.txt",
+      "bytes": 2874,
+      "sha256": "1EF7E062373D02FDA8A686A0380D2F31077C925B022171A9620EA96657F17E68"
+    },
+    {
+      "path": "Bonsai-2.5-27B-Vision-run3-gpu.csv.txt",
+      "bytes": 3209,
+      "sha256": "FE6251E1EC06D937D584300A85CBF42AE0565886E84D0AC2F1D6DE164C37ACED"
+    },
+    {
+      "path": "Bonsai-2.5-27B-Vision-run3-gpu.stderr.log.txt",
+      "bytes": 0,
+      "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+      "path": "Bonsai-2.5-27B-Vision-run3-score.json.txt",
+      "bytes": 2443,
+      "sha256": "962E7CC0A242A601C5F9BEE09B1A67855EA99FADB813A3FE86321FC02D890736"
+    },
+    {
+      "path": "Bonsai-2.5-27B-Vision-run3.json.txt",
+      "bytes": 2875,
+      "sha256": "37DC0CD61BB8560E6C0590BC0011B4100135A6409AC31F4DA0B686ECD43ADD3A"
+    },
+    {
+      "path": "Bonsai-2.5-27B-Vision-stderr.log.txt",
+      "bytes": 8906,
+      "sha256": "0BBC0354AE37D6FB53017CC0C2AF2112F68DABC4921157F3E630FB2937A9D04A"
+    },
+    {
+      "path": "Bonsai-2.5-27B-Vision-stdout.log.txt",
+      "bytes": 0,
+      "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855"
+    },
+    {
+      "path": "Results.csv.txt",
+      "bytes": 1507,
+      "sha256": "C92D41F81834BDBCD328F20F843B7BF9A2F92F08A5204A964205CC6D3C52DF8A"
+    },
+    {
+      "path": "Results.json.txt",
+      "bytes": 4432,
+      "sha256": "771CA6F90FB631C6A3F2DBC3D7D1589747FE49B9E15AD3DAFD6A41C49275FD80"
+    },
+    {
+      "path": "VisionConfig.json.txt",
+      "bytes": 4024,
+      "sha256": "35B844589216CB31EFEC3EC7DCDE6EEFD06B6B0A7037F857B800B725CDA39972"
+    },
+    {
+      "path": "VisionPrompt.txt.txt",
+      "bytes": 1337,
+      "sha256": "7F2C9656BAB5319978189A2D1153EB7CEF58B5CB33AE9AB6914A554E8EE239C3"
+    },
+    {
+      "path": "VisionSummary.md.txt",
+      "bytes": 917,
+      "sha256": "67A0DD80A3974BF83B4E3C022A667B9BA85AE64F54014040BB9B9A8394465565"
+    }
+  ]
+}

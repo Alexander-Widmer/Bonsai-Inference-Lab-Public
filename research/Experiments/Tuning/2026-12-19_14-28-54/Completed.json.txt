@@ -1,0 +1,8 @@
+{
+  "schema": 25,
+  "complete": true,
+  "kind": "gate34-text-only-v25",
+  "rows": 16,
+  "decision": "NO_CLEAR_TEXT_ONLY_BENEFIT",
+  "deploy": false
+}

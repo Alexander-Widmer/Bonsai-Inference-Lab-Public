@@ -1,0 +1,13 @@
+# V15 — sustained Gate34 efficiency
+
+| Profile | Workload | Mean t/s | Minimum t/s | All ≥70 | GPU tokens/J |
+|---|---|---:|---:|---|---:|
+| draft1 | long | 56.34 | 56.14 | False | 0.3559 |
+| draft1 | short | 53.00 | 52.85 | False | 0.5419 |
+| draft2 | long | 66.85 | 64.66 | False | 0.3988 |
+| draft2 | short | 57.87 | 56.14 | False | 0.5912 |
+
+Exact across profiles: {'long': False, 'short': False}.
+Warmup excluded from measured results. GPU energy includes prompt and wall time. Clock reason fractions are sampled active-request observations, not causal proof.
+Draft count and p-min change together; compare the two complete profiles, not individual effects.
+No deployment or hardware changes.

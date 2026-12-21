@@ -1,0 +1,1127 @@
+{
+  "phase": "B125",
+  "gpu": {
+    "index": "0",
+    "name": "NVIDIA GeForce RTX 3060 Ti",
+    "driver": "621.24",
+    "power_limit_w": 124.0,
+    "vram_mib": 8192.0,
+    "temperature": 44.53
+  },
+  "models": {
+    "Ternary-Bonsai-2.5-27B-PTQ1_0-mtp.gguf": {
+      "bytes": 6232818944,
+      "sha256": "e0fc5f3d47b9c926d52677d303b19df356a2376614b3e1cb9973865fc04ca431"
+    },
+    "Ternary-Bonsai-2.5-27B-mmproj-BF16.gguf": {
+      "bytes": 931145856,
+      "sha256": "e287342d92332fa3577ed1d42e921dac9370c08da58ba9337fa450f6cc76cfd7"
+    }
+  },
+  "runtime": {
+    "ggml-base.dll": {
+      "bytes": 749056,
+      "sha256": "d93b244d1f6e5e518b9ea48ea8c9d724a290bf6e84ce5939c01f6541e8b6ea1a"
+    },
+    "ggml-cpu.dll": {
+      "bytes": 1211392,
+      "sha256": "8eee8f54e90e89da38d33d68458a924a0acb824a1d57e902b5b49775c662c03e"
+    },
+    "ggml-cuda.dll": {
+      "bytes": 44006912,
+      "sha256": "a7d3b945f1fcd35ca5be905bba9c9838d2fed833a08535247fa7b4e60350516b"
+    },
+    "ggml.dll": {
+      "bytes": 62464,
+      "sha256": "ab5d8aa8f3813a24b2ad2681b310998c26c86c48e503ada3f4224227baac47d4"
+    },
+    "llama-common.dll": {
+      "bytes": 9150464,
+      "sha256": "c9803d686ad39d97693241ab9e2df883446a410e34c1666f2379c029c77f195b"
+    },
+    "llama-server-impl.dll": {
+      "bytes": 3768320,
+      "sha256": "d62ba79d4056f94947af035508b9470aa489eec7798aa0e5e788c1d56142b603"
+    },
+    "llama-server.exe": {
+      "bytes": 10240,
+      "sha256": "3a4ce45c30aeedf51f8f022c8e72044c9095c9e2ed30621f992eeb22927cce45"
+    },
+    "llama.dll": {
+      "bytes": 3183616,
+      "sha256": "f80ff1c63e60f149fc4b58c258c049c71c6dc64a6c1d87cb11259100eebb3b03"
+    },
+    "mtmd.dll": {
+      "bytes": 2733056,
+      "sha256": "f69b58726d48944553cfe19146b9d6a40a9c5b9257ec5c8b33515e5883df90ee"
+    },
+    "test-backend-ops.exe": {
+      "bytes": 1546240,
+      "sha256": "133c9e49c80537cc1225f1414580b227132fd2dce0d8ca354005486b7948a847"
+    }
+  },
+  "fields": [
+    "timestamp",
+    "power.draw",
+    "power.limit",
+    "memory.used",
+    "memory.total",
+    "utilization.gpu",
+    "utilization.memory",
+    "temperature.gpu",
+    "clocks.gr",
+    "clocks.mem",
+    "clocks_event_reasons.sw_power_cap",
+    "clocks_event_reasons.sw_thermal_slowdown",
+    "clocks_event_reasons.hw_thermal_slowdown",
+    "clocks_event_reasons.hw_power_brake_slowdown"
+  ],
+  "modules": [
+    {
+      "verified_modules": [
+        "cublas64_13.dll",
+        "cublaslt64_13.dll",
+        "ggml-base.dll",
+        "ggml-cpu.dll",
+        "ggml-cuda.dll",
+        "ggml.dll",
+        "llama-common.dll",
+        "llama-server-impl.dll",
+        "llama-server.exe",
+        "llama.dll",
+        "mtmd.dll"
+      ],
+      "cuda_dependencies": {
+        "cublas64_13.dll": {
+          "bytes": 55212656,
+          "sha256": "db5a1d5a0ed0ef126e005fc7449d3584353aaeb8739a18d716fe74be1254a3da"
+        },
+        "cublaslt64_13.dll": {
+          "bytes": 499102832,
+          "sha256": "ca478e1ea932f883ef4fc284f8f33d910079df4e77f9a2ec38d9b4387795f96f"
+        }
+      },
+      "actual_ubatch": 512
+    },
+    {
+      "verified_modules": [
+        "cublas64_13.dll",
+        "cublaslt64_13.dll",
+        "ggml-base.dll",
+        "ggml-cpu.dll",
+        "ggml-cuda.dll",
+        "ggml.dll",
+        "llama-common.dll",
+        "llama-server-impl.dll",
+        "llama-server.exe",
+        "llama.dll",
+        "mtmd.dll"
+      ],
+      "cuda_dependencies": {
+        "cublas64_13.dll": {
+          "bytes": 55212656,
+          "sha256": "db5a1d5a0ed0ef126e005fc7449d3584353aaeb8739a18d716fe74be1254a3da"
+        },
+        "cublaslt64_13.dll": {
+          "bytes": 499102832,
+          "sha256": "ca478e1ea932f883ef4fc284f8f33d910079df4e77f9a2ec38d9b4387795f96f"
+        }
+      },
+      "actual_ubatch": 512
+    },
+    {
+      "verified_modules": [
+        "cublas64_13.dll",
+        "cublaslt64_13.dll",
+        "ggml-base.dll",
+        "ggml-cpu.dll",
+        "ggml-cuda.dll",
+        "ggml.dll",
+        "llama-common.dll",
+        "llama-server-impl.dll",
+        "llama-server.exe",
+        "llama.dll",
+        "mtmd.dll"
+      ],
+      "cuda_dependencies": {
+        "cublas64_13.dll": {
+          "bytes": 55212656,
+          "sha256": "db5a1d5a0ed0ef126e005fc7449d3584353aaeb8739a18d716fe74be1254a3da"
+        },
+        "cublaslt64_13.dll": {
+          "bytes": 499102832,
+          "sha256": "ca478e1ea932f883ef4fc284f8f33d910079df4e77f9a2ec38d9b4387795f96f"
+        }
+      },
+      "actual_ubatch": 512
+    },
+    {
+      "verified_modules": [
+        "cublas64_13.dll",
+        "cublaslt64_13.dll",
+        "ggml-base.dll",
+        "ggml-cpu.dll",
+        "ggml-cuda.dll",
+        "ggml.dll",
+        "llama-common.dll",
+        "llama-server-impl.dll",
+        "llama-server.exe",
+        "llama.dll",
+        "mtmd.dll"
+      ],
+      "cuda_dependencies": {
+        "cublas64_13.dll": {
+          "bytes": 55212656,
+          "sha256": "db5a1d5a0ed0ef126e005fc7449d3584353aaeb8739a18d716fe74be1254a3da"
+        },
+        "cublaslt64_13.dll": {
+          "bytes": 499102832,
+          "sha256": "ca478e1ea932f883ef4fc284f8f33d910079df4e77f9a2ec38d9b4387795f96f"
+        }
+      },
+      "actual_ubatch": 512
+    }
+  ],
+  "rows": [
+    {
+      "Status": "OK",
+      "Tokens": 512,
+      "PromptTokens": 20,
+      "ProcessedPromptTokens": 20,
+      "Generation": 81.90499149213905,
+      "PromptTPS": 125.35883967857993,
+      "DraftTokens": 431,
+      "AcceptedDraftTokens": 290,
+      "OutputSHA256": "7cecc46abe4d43e04158fd424b04946dc81c4385d4dcec71cfa963b3826e0498",
+      "QualityStatus": "NOT_SCORED",
+      "CorrectFields": null,
+      "FinishReason": null,
+      "Profile": "B125",
+      "Run": 1,
+      "Workload": "short",
+      "Sequence": 22,
+      "Seconds": 6.547,
+      "EnergyJ": 749.568,
+      "TokensPerJ": 0.68306,
+      "Coverage": 0.933,
+      "GpuSamples": 16,
+      "Error": "",
+      "BeforeTempC": 48.88,
+      "AfterTempC": 50.34,
+      "GPUCapVerified": true,
+      "PeakVRAMMiB": 7987.0,
+      "PeakTemperatureC": 53.38
+    },
+    {
+      "Status": "OK",
+      "Tokens": 512,
+      "PromptTokens": 2797,
+      "ProcessedPromptTokens": 2797,
+      "Generation": 96.08178120204136,
+      "PromptTPS": 666.5214633255919,
+      "DraftTokens": 366,
+      "AcceptedDraftTokens": 327,
+      "OutputSHA256": "e17a3bd210e0da5eb186e52ed8a65fa23cdc6814c1826d088a69a12e18e76f10",
+      "QualityStatus": "NOT_SCORED",
+      "CorrectFields": null,
+      "FinishReason": null,
+      "Profile": "B125",
+      "Run": 1,
+      "Workload": "long",
+      "Sequence": 23,
+      "Seconds": 9.641,
+      "EnergyJ": 1135.556,
+      "TokensPerJ": 0.45088,
+      "Coverage": 0.955,
+      "GpuSamples": 22,
+      "Error": "",
+      "BeforeTempC": 50.34,
+      "AfterTempC": 52.12,
+      "GPUCapVerified": true,
+      "PeakVRAMMiB": 7866.0,
+      "PeakTemperatureC": 55.12
+    },
+    {
+      "Status": "OK",
+      "Tokens": 597,
+      "PromptTokens": 1379,
+      "ProcessedPromptTokens": 1379,
+      "Generation": 93.89840004058428,
+      "PromptTPS": 294.8252502968029,
+      "DraftTokens": 429,
+      "AcceptedDraftTokens": 379,
+      "OutputSHA256": "cc8a6590b7cf4d9aa9931a439b40036e32d536e92112cd7f5eaedf4641b51c77",
+      "QualityStatus": "PASS",
+      "CorrectFields": 17,
+      "FinishReason": "stop",
+      "Profile": "B125",
+      "Run": 1,
+      "Workload": "vision",
+      "Sequence": 24,
+      "Seconds": 11.156,
+      "EnergyJ": 1167.383,
+      "TokensPerJ": 0.5114,
+      "Coverage": 0.957,
+      "GpuSamples": 25,
+      "Error": "",
+      "BeforeTempC": 52.12,
+      "AfterTempC": 53.31,
+      "GPUCapVerified": true,
+      "PeakVRAMMiB": 7974.0,
+      "PeakTemperatureC": 56.31
+    },
+    {
+      "Status": "OK",
+      "Tokens": 8192,
+      "PromptTokens": 20,
+      "ProcessedPromptTokens": 20,
+      "Generation": 92.81526663941699,
+      "PromptTPS": 134.97007038689168,
+      "DraftTokens": 5909,
+      "AcceptedDraftTokens": 5231,
+      "OutputSHA256": "116e8caddc887e0adc2d1c0169a6b8bdbc9d2c8b658e125c22606df9c072b799",
+      "QualityStatus": "NOT_SCORED",
+      "CorrectFields": null,
+      "FinishReason": null,
+      "Profile": "B125",
+      "Run": 1,
+      "Workload": "extended",
+      "Sequence": 25,
+      "Seconds": 88.532,
+      "EnergyJ": 10879.576,
+      "TokensPerJ": 0.75297,
+      "Coverage": 0.995,
+      "GpuSamples": 177,
+      "Error": "",
+      "BeforeTempC": 53.31,
+      "AfterTempC": 58.59,
+      "GPUCapVerified": true,
+      "PeakVRAMMiB": 7976.0,
+      "PeakTemperatureC": 61.38
+    },
+    {
+      "Status": "OK",
+      "Tokens": 8192,
+      "PromptTokens": 20,
+      "ProcessedPromptTokens": 20,
+      "Generation": 91.23186485449955,
+      "PromptTPS": 123.58571596294901,
+      "DraftTokens": 5940,
+      "AcceptedDraftTokens": 5216,
+      "OutputSHA256": "ec64c56ece24a3d258455bf4605bfbb638f7394087afd6fada22ead245b7d9eb",
+      "QualityStatus": "NOT_SCORED",
+      "CorrectFields": null,
+      "FinishReason": null,
+      "Profile": "B125",
+      "Run": 2,
+      "Workload": "extended",
+      "Sequence": 27,
+      "Seconds": 90.078,
+      "EnergyJ": 11077.848,
+      "TokensPerJ": 0.73949,
+      "Coverage": 0.993,
+      "GpuSamples": 180,
+      "Error": "",
+      "BeforeTempC": 57.28,
+      "AfterTempC": 59.56,
+      "GPUCapVerified": true,
+      "PeakVRAMMiB": 7999.0,
+      "PeakTemperatureC": 62.06
+    },
+    {
+      "Status": "OK",
+      "Tokens": 597,
+      "PromptTokens": 1379,
+      "ProcessedPromptTokens": 1379,
+      "Generation": 93.33341058917655,
+      "PromptTPS": 285.31833374093094,
+      "DraftTokens": 429,
+      "AcceptedDraftTokens": 379,
+      "OutputSHA256": "cc8a6590b7cf4d9aa9931a439b40036e32d536e92112cd7f5eaedf4641b51c77",
+      "QualityStatus": "PASS",
+      "CorrectFields": 17,
+      "FinishReason": "stop",
+      "Profile": "B125",
+      "Run": 2,
+      "Workload": "vision",
+      "Sequence": 28,
+      "Seconds": 11.375,
+      "EnergyJ": 1199.012,
+      "TokensPerJ": 0.49791,
+      "Coverage": 0.944,
+      "GpuSamples": 25,
+      "Error": "",
+      "BeforeTempC": 59.16,
+      "AfterTempC": 58.75,
+      "GPUCapVerified": true,
+      "PeakVRAMMiB": 7935.0,
+      "PeakTemperatureC": 61.34
+    },
+    {
+      "Status": "OK",
+      "Tokens": 512,
+      "PromptTokens": 2797,
+      "ProcessedPromptTokens": 2797,
+      "Generation": 92.84194086531596,
+      "PromptTPS": 640.7667391433337,
+      "DraftTokens": 366,
+      "AcceptedDraftTokens": 327,
+      "OutputSHA256": "e17a3bd210e0da5eb186e52ed8a65fa23cdc6814c1826d088a69a12e18e76f10",
+      "QualityStatus": "NOT_SCORED",
+      "CorrectFields": null,
+      "FinishReason": null,
+      "Profile": "B125",
+      "Run": 2,
+      "Workload": "long",
+      "Sequence": 29,
+      "Seconds": 10.031,
+      "EnergyJ": 1167.719,
+      "TokensPerJ": 0.43846,
+      "Coverage": 0.961,
+      "GpuSamples": 23,
+      "Error": "",
+      "BeforeTempC": 58.75,
+      "AfterTempC": 58.44,
+      "GPUCapVerified": true,
+      "PeakVRAMMiB": 7886.0,
+      "PeakTemperatureC": 61.28
+    },
+    {
+      "Status": "OK",
+      "Tokens": 512,
+      "PromptTokens": 20,
+      "ProcessedPromptTokens": 20,
+      "Generation": 77.93786476179001,
+      "PromptTPS": 141.2499205469197,
+      "DraftTokens": 431,
+      "AcceptedDraftTokens": 290,
+      "OutputSHA256": "7cecc46abe4d43e04158fd424b04946dc81c4385d4dcec71cfa963b3826e0498",
+      "QualityStatus": "NOT_SCORED",
+      "CorrectFields": null,
+      "FinishReason": null,
+      "Profile": "B125",
+      "Run": 2,
+      "Workload": "short",
+      "Sequence": 30,
+      "Seconds": 6.828,
+      "EnergyJ": 775.802,
+      "TokensPerJ": 0.65996,
+      "Coverage": 0.893,
+      "GpuSamples": 17,
+      "Error": "",
+      "BeforeTempC": 58.44,
+      "AfterTempC": 58.41,
+      "GPUCapVerified": true,
+      "PeakVRAMMiB": 7882.0,
+      "PeakTemperatureC": 61.0
+    },
+    {
+      "Status": "OK",
+      "Tokens": 512,
+      "PromptTokens": 20,
+      "ProcessedPromptTokens": 20,
+      "Generation": 79.80833505132098,
+      "PromptTPS": 138.55309008029153,
+      "DraftTokens": 431,
+      "AcceptedDraftTokens": 290,
+      "OutputSHA256": "7cecc46abe4d43e04158fd424b04946dc81c4385d4dcec71cfa963b3826e0498",
+      "QualityStatus": "NOT_SCORED",
+      "CorrectFields": null,
+      "FinishReason": null,
+      "Profile": "B125",
+      "Run": 3,
+      "Workload": "short",
+      "Sequence": 32,
+      "Seconds": 6.672,
+      "EnergyJ": 759.464,
+      "TokensPerJ": 0.67416,
+      "Coverage": 0.92,
+      "GpuSamples": 16,
+      "Error": "",
+      "BeforeTempC": 57.0,
+      "AfterTempC": 57.25,
+      "GPUCapVerified": true,
+      "PeakVRAMMiB": 7921.0,
+      "PeakTemperatureC": 59.69
+    },
+    {
+      "Status": "OK",
+      "Tokens": 512,
+      "PromptTokens": 2797,
+      "ProcessedPromptTokens": 2797,
+      "Generation": 93.41026244262169,
+      "PromptTPS": 644.727194187359,
+      "DraftTokens": 366,
+      "AcceptedDraftTokens": 327,
+      "OutputSHA256": "e17a3bd210e0da5eb186e52ed8a65fa23cdc6814c1826d088a69a12e18e76f10",
+      "QualityStatus": "NOT_SCORED",
+      "CorrectFields": null,
+      "FinishReason": null,
+      "Profile": "B125",
+      "Run": 3,
+      "Workload": "long",
+      "Sequence": 33,
+      "Seconds": 9.937,
+      "EnergyJ": 1170.643,
+      "TokensPerJ": 0.43737,
+      "Coverage": 0.917,
+      "GpuSamples": 23,
+      "Error": "",
+      "BeforeTempC": 57.25,
+      "AfterTempC": 57.34,
+      "GPUCapVerified": true,
+      "PeakVRAMMiB": 7970.0,
+      "PeakTemperatureC": 60.0
+    },
+    {
+      "Status": "OK",
+      "Tokens": 597,
+      "PromptTokens": 1379,
+      "ProcessedPromptTokens": 1379,
+      "Generation": 93.4341795397332,
+      "PromptTPS": 230.58808657203136,
+      "DraftTokens": 429,
+      "AcceptedDraftTokens": 379,
+      "OutputSHA256": "cc8a6590b7cf4d9aa9931a439b40036e32d536e92112cd7f5eaedf4641b51c77",
+      "QualityStatus": "PASS",
+      "CorrectFields": 17,
+      "FinishReason": "stop",
+      "Profile": "B125",
+      "Run": 3,
+      "Workload": "vision",
+      "Sequence": 34,
+      "Seconds": 12.5,
+      "EnergyJ": 1267.259,
+      "TokensPerJ": 0.4711,
+      "Coverage": 0.97,
+      "GpuSamples": 28,
+      "Error": "",
+      "BeforeTempC": 57.34,
+      "AfterTempC": 56.59,
+      "GPUCapVerified": true,
+      "PeakVRAMMiB": 7918.0,
+      "PeakTemperatureC": 59.53
+    },
+    {
+      "Status": "OK",
+      "Tokens": 8192,
+      "PromptTokens": 20,
+      "ProcessedPromptTokens": 20,
+      "Generation": 92.96697512498389,
+      "PromptTPS": 140.94730684933438,
+      "DraftTokens": 5909,
+      "AcceptedDraftTokens": 5231,
+      "OutputSHA256": "116e8caddc887e0adc2d1c0169a6b8bdbc9d2c8b658e125c22606df9c072b799",
+      "QualityStatus": "NOT_SCORED",
+      "CorrectFields": null,
+      "FinishReason": null,
+      "Profile": "B125",
+      "Run": 3,
+      "Workload": "extended",
+      "Sequence": 35,
+      "Seconds": 88.344,
+      "EnergyJ": 10859.122,
+      "TokensPerJ": 0.75439,
+      "Coverage": 0.992,
+      "GpuSamples": 176,
+      "Error": "",
+      "BeforeTempC": 56.59,
+      "AfterTempC": 59.12,
+      "GPUCapVerified": true,
+      "PeakVRAMMiB": 7943.0,
+      "PeakTemperatureC": 61.88
+    },
+    {
+      "Status": "OK",
+      "Tokens": 8192,
+      "PromptTokens": 20,
+      "ProcessedPromptTokens": 20,
+      "Generation": 90.2355157978747,
+      "PromptTPS": 141.75248598422294,
+      "DraftTokens": 5940,
+      "AcceptedDraftTokens": 5216,
+      "OutputSHA256": "ec64c56ece24a3d258455bf4605bfbb638f7394087afd6fada22ead245b7d9eb",
+      "QualityStatus": "NOT_SCORED",
+      "CorrectFields": null,
+      "FinishReason": null,
+      "Profile": "B125",
+      "Run": 4,
+      "Workload": "extended",
+      "Sequence": 37,
+      "Seconds": 91.047,
+      "EnergyJ": 11188.476,
+      "TokensPerJ": 0.73218,
+      "Coverage": 0.993,
+      "GpuSamples": 182,
+      "Error": "",
+      "BeforeTempC": 57.88,
+      "AfterTempC": 59.25,
+      "GPUCapVerified": true,
+      "PeakVRAMMiB": 7978.0,
+      "PeakTemperatureC": 62.03
+    },
+    {
+      "Status": "OK",
+      "Tokens": 597,
+      "PromptTokens": 1379,
+      "ProcessedPromptTokens": 1379,
+      "Generation": 92.31493643280216,
+      "PromptTPS": 236.01305995981102,
+      "DraftTokens": 429,
+      "AcceptedDraftTokens": 379,
+      "OutputSHA256": "cc8a6590b7cf4d9aa9931a439b40036e32d536e92112cd7f5eaedf4641b51c77",
+      "QualityStatus": "PASS",
+      "CorrectFields": 17,
+      "FinishReason": "stop",
+      "Profile": "B125",
+      "Run": 4,
+      "Workload": "vision",
+      "Sequence": 38,
+      "Seconds": 12.437,
+      "EnergyJ": 1275.122,
+      "TokensPerJ": 0.46819,
+      "Coverage": 0.94,
+      "GpuSamples": 28,
+      "Error": "",
+      "BeforeTempC": 59.25,
+      "AfterTempC": 58.34,
+      "GPUCapVerified": true,
+      "PeakVRAMMiB": 7918.0,
+      "PeakTemperatureC": 61.25
+    },
+    {
+      "Status": "OK",
+      "Tokens": 512,
+      "PromptTokens": 2797,
+      "ProcessedPromptTokens": 2797,
+      "Generation": 91.99110332617146,
+      "PromptTPS": 645.0784115065198,
+      "DraftTokens": 366,
+      "AcceptedDraftTokens": 327,
+      "OutputSHA256": "e17a3bd210e0da5eb186e52ed8a65fa23cdc6814c1826d088a69a12e18e76f10",
+      "QualityStatus": "NOT_SCORED",
+      "CorrectFields": null,
+      "FinishReason": null,
+      "Profile": "B125",
+      "Run": 4,
+      "Workload": "long",
+      "Sequence": 39,
+      "Seconds": 10.046,
+      "EnergyJ": 1169.459,
+      "TokensPerJ": 0.43781,
+      "Coverage": 0.913,
+      "GpuSamples": 23,
+      "Error": "",
+      "BeforeTempC": 58.34,
+      "AfterTempC": 58.34,
+      "GPUCapVerified": true,
+      "PeakVRAMMiB": 7937.0,
+      "PeakTemperatureC": 61.25
+    },
+    {
+      "Status": "OK",
+      "Tokens": 512,
+      "PromptTokens": 20,
+      "ProcessedPromptTokens": 20,
+      "Generation": 77.45771354530775,
+      "PromptTPS": 136.65495989176924,
+      "DraftTokens": 431,
+      "AcceptedDraftTokens": 290,
+      "OutputSHA256": "7cecc46abe4d43e04158fd424b04946dc81c4385d4dcec71cfa963b3826e0498",
+      "QualityStatus": "NOT_SCORED",
+      "CorrectFields": null,
+      "FinishReason": null,
+      "Profile": "B125",
+      "Run": 4,
+      "Workload": "short",
+      "Sequence": 40,
+      "Seconds": 6.86,
+      "EnergyJ": 782.806,
+      "TokensPerJ": 0.65406,
+      "Coverage": 0.891,
+      "GpuSamples": 16,
+      "Error": "",
+      "BeforeTempC": 58.34,
+      "AfterTempC": 58.16,
+      "GPUCapVerified": true,
+      "PeakVRAMMiB": 7936.0,
+      "PeakTemperatureC": 60.88
+    }
+  ],
+  "warmups": [
+    {
+      "Status": "OK",
+      "Tokens": 512,
+      "PromptTokens": 2797,
+      "ProcessedPromptTokens": 2797,
+      "Generation": 93.64879721773274,
+      "PromptTPS": 647.3921115375366,
+      "DraftTokens": 366,
+      "AcceptedDraftTokens": 327,
+      "OutputSHA256": "e17a3bd210e0da5eb186e52ed8a65fa23cdc6814c1826d088a69a12e18e76f10",
+      "QualityStatus": "NOT_SCORED",
+      "CorrectFields": null,
+      "FinishReason": null,
+      "Profile": "B125",
+      "Run": 1,
+      "Workload": "long",
+      "Sequence": 21,
+      "Seconds": 9.812,
+      "EnergyJ": 1149.793,
+      "TokensPerJ": 0.4453,
+      "Coverage": 0.932,
+      "GpuSamples": 22,
+      "Error": "",
+      "BeforeTempC": 44.53,
+      "AfterTempC": 48.88,
+      "GPUCapVerified": true,
+      "PeakVRAMMiB": 7948.0,
+      "PeakTemperatureC": 52.09
+    },
+    {
+      "Status": "OK",
+      "Tokens": 512,
+      "PromptTokens": 2797,
+      "ProcessedPromptTokens": 2797,
+      "Generation": 92.03270528966529,
+      "PromptTPS": 613.2991856298979,
+      "DraftTokens": 366,
+      "AcceptedDraftTokens": 327,
+      "OutputSHA256": "e17a3bd210e0da5eb186e52ed8a65fa23cdc6814c1826d088a69a12e18e76f10",
+      "QualityStatus": "NOT_SCORED",
+      "CorrectFields": null,
+      "FinishReason": null,
+      "Profile": "B125",
+      "Run": 2,
+      "Workload": "long",
+      "Sequence": 26,
+      "Seconds": 10.156,
+      "EnergyJ": 1180.408,
+      "TokensPerJ": 0.43375,
+      "Coverage": 0.957,
+      "GpuSamples": 23,
+      "Error": "",
+      "BeforeTempC": 55.91,
+      "AfterTempC": 57.56,
+      "GPUCapVerified": true,
+      "PeakVRAMMiB": 7989.0,
+      "PeakTemperatureC": 59.97
+    },
+    {
+      "Status": "OK",
+      "Tokens": 512,
+      "PromptTokens": 2797,
+      "ProcessedPromptTokens": 2797,
+      "Generation": 91.9813006155907,
+      "PromptTPS": 628.4777491463758,
+      "DraftTokens": 366,
+      "AcceptedDraftTokens": 327,
+      "OutputSHA256": "e17a3bd210e0da5eb186e52ed8a65fa23cdc6814c1826d088a69a12e18e76f10",
+      "QualityStatus": "NOT_SCORED",
+      "CorrectFields": null,
+      "FinishReason": null,
+      "Profile": "B125",
+      "Run": 3,
+      "Workload": "long",
+      "Sequence": 31,
+      "Seconds": 10.031,
+      "EnergyJ": 1169.949,
+      "TokensPerJ": 0.43763,
+      "Coverage": 0.963,
+      "GpuSamples": 23,
+      "Error": "",
+      "BeforeTempC": 55.53,
+      "AfterTempC": 57.0,
+      "GPUCapVerified": true,
+      "PeakVRAMMiB": 7928.0,
+      "PeakTemperatureC": 59.94
+    },
+    {
+      "Status": "OK",
+      "Tokens": 512,
+      "PromptTokens": 2797,
+      "ProcessedPromptTokens": 2797,
+      "Generation": 91.80179435679459,
+      "PromptTPS": 632.9681112611748,
+      "DraftTokens": 366,
+      "AcceptedDraftTokens": 327,
+      "OutputSHA256": "e17a3bd210e0da5eb186e52ed8a65fa23cdc6814c1826d088a69a12e18e76f10",
+      "QualityStatus": "NOT_SCORED",
+      "CorrectFields": null,
+      "FinishReason": null,
+      "Profile": "B125",
+      "Run": 4,
+      "Workload": "long",
+      "Sequence": 36,
+      "Seconds": 10.016,
+      "EnergyJ": 1175.486,
+      "TokensPerJ": 0.43556,
+      "Coverage": 0.919,
+      "GpuSamples": 23,
+      "Error": "",
+      "BeforeTempC": 56.34,
+      "AfterTempC": 57.88,
+      "GPUCapVerified": true,
+      "PeakVRAMMiB": 7990.0,
+      "PeakTemperatureC": 60.38
+    }
+  ],
+  "telemetry": [
+    {
+      "sequence": 22,
+      "segments": [],
+      "active_samples": 12,
+      "mean_clock_mhz": 1545.0,
+      "mean_memory_clock_mhz": 6801.0,
+      "mean_power_w": 120.8625,
+      "mean_temp_c": 52.6075,
+      "mean_gpu_utilization": 95.08333333333333,
+      "mean_memory_utilization": 79.08333333333333,
+      "active_reason_sample_fraction": {
+        "clocks_event_reasons.sw_power_cap": 1.0,
+        "clocks_event_reasons.sw_thermal_slowdown": 0.0,
+        "clocks_event_reasons.hw_thermal_slowdown": 0.0,
+        "clocks_event_reasons.hw_power_brake_slowdown": 0.0
+      }
+    },
+    {
+      "sequence": 23,
+      "segments": [],
+      "active_samples": 18,
+      "mean_clock_mhz": 1570.8333333333333,
+      "mean_memory_clock_mhz": 6801.0,
+      "mean_power_w": 118.56555555555555,
+      "mean_temp_c": 54.144444444444446,
+      "mean_gpu_utilization": 97.66666666666667,
+      "mean_memory_utilization": 63.05555555555556,
+      "active_reason_sample_fraction": {
+        "clocks_event_reasons.sw_power_cap": 1.0,
+        "clocks_event_reasons.sw_thermal_slowdown": 0.0,
+        "clocks_event_reasons.hw_thermal_slowdown": 0.0,
+        "clocks_event_reasons.hw_power_brake_slowdown": 0.0
+      }
+    },
+    {
+      "sequence": 24,
+      "segments": [],
+      "active_samples": 18,
+      "mean_clock_mhz": 1600.8333333333333,
+      "mean_memory_clock_mhz": 6801.0,
+      "mean_power_w": 108.67,
+      "mean_temp_c": 54.781666666666666,
+      "mean_gpu_utilization": 97.22222222222223,
+      "mean_memory_utilization": 54.77777777777778,
+      "active_reason_sample_fraction": {
+        "clocks_event_reasons.sw_power_cap": 0.7777777777777778,
+        "clocks_event_reasons.sw_thermal_slowdown": 0.0,
+        "clocks_event_reasons.hw_thermal_slowdown": 0.0,
+        "clocks_event_reasons.hw_power_brake_slowdown": 0.0
+      }
+    },
+    {
+      "sequence": 25,
+      "segments": [
+        {
+          "start_token": 1,
+          "end_token": 2048,
+          "tps": 93.84742343661735
+        },
+        {
+          "start_token": 2048,
+          "end_token": 4096,
+          "tps": 99.2969696969697
+        },
+        {
+          "start_token": 4096,
+          "end_token": 6144,
+          "tps": 90.20436927414504
+        },
+        {
+          "start_token": 6144,
+          "end_token": 8192,
+          "tps": 88.62348002943827
+        }
+      ],
+      "active_samples": 171,
+      "mean_clock_mhz": 1525.5263157894738,
+      "mean_memory_clock_mhz": 6801.0,
+      "mean_power_w": 123.6612865497076,
+      "mean_temp_c": 59.597719298245615,
+      "mean_gpu_utilization": 95.24561403508773,
+      "mean_memory_utilization": 76.86549707602339,
+      "active_reason_sample_fraction": {
+        "clocks_event_reasons.sw_power_cap": 1.0,
+        "clocks_event_reasons.sw_thermal_slowdown": 0.0,
+        "clocks_event_reasons.hw_thermal_slowdown": 0.0,
+        "clocks_event_reasons.hw_power_brake_slowdown": 0.0
+      }
+    },
+    {
+      "sequence": 27,
+      "segments": [
+        {
+          "start_token": 1,
+          "end_token": 2048,
+          "tps": 92.1947484574101
+        },
+        {
+          "start_token": 2048,
+          "end_token": 4096,
+          "tps": 98.17833173537598
+        },
+        {
+          "start_token": 4096,
+          "end_token": 6144,
+          "tps": 90.45936395759949
+        },
+        {
+          "start_token": 6144,
+          "end_token": 8192,
+          "tps": 85.10991979386762
+        }
+      ],
+      "active_samples": 175,
+      "mean_clock_mhz": 1521.1714285714286,
+      "mean_memory_clock_mhz": 6801.0,
+      "mean_power_w": 123.4508,
+      "mean_temp_c": 61.12582857142857,
+      "mean_gpu_utilization": 95.04571428571428,
+      "mean_memory_utilization": 75.92571428571429,
+      "active_reason_sample_fraction": {
+        "clocks_event_reasons.sw_power_cap": 1.0,
+        "clocks_event_reasons.sw_thermal_slowdown": 0.0,
+        "clocks_event_reasons.hw_thermal_slowdown": 0.0,
+        "clocks_event_reasons.hw_power_brake_slowdown": 0.0
+      }
+    },
+    {
+      "sequence": 28,
+      "segments": [],
+      "active_samples": 19,
+      "mean_clock_mhz": 1573.421052631579,
+      "mean_memory_clock_mhz": 6801.0,
+      "mean_power_w": 106.83473684210526,
+      "mean_temp_c": 60.56421052631579,
+      "mean_gpu_utilization": 97.78947368421052,
+      "mean_memory_utilization": 49.8421052631579,
+      "active_reason_sample_fraction": {
+        "clocks_event_reasons.sw_power_cap": 0.7368421052631579,
+        "clocks_event_reasons.sw_thermal_slowdown": 0.0,
+        "clocks_event_reasons.hw_thermal_slowdown": 0.0,
+        "clocks_event_reasons.hw_power_brake_slowdown": 0.0
+      }
+    },
+    {
+      "sequence": 29,
+      "segments": [],
+      "active_samples": 17,
+      "mean_clock_mhz": 1539.7058823529412,
+      "mean_memory_clock_mhz": 6801.0,
+      "mean_power_w": 120.39882352941176,
+      "mean_temp_c": 61.04352941176471,
+      "mean_gpu_utilization": 97.11764705882354,
+      "mean_memory_utilization": 61.76470588235294,
+      "active_reason_sample_fraction": {
+        "clocks_event_reasons.sw_power_cap": 1.0,
+        "clocks_event_reasons.sw_thermal_slowdown": 0.0,
+        "clocks_event_reasons.hw_thermal_slowdown": 0.0,
+        "clocks_event_reasons.hw_power_brake_slowdown": 0.0
+      }
+    },
+    {
+      "sequence": 30,
+      "segments": [],
+      "active_samples": 12,
+      "mean_clock_mhz": 1503.75,
+      "mean_memory_clock_mhz": 6801.0,
+      "mean_power_w": 119.6125,
+      "mean_temp_c": 60.73166666666667,
+      "mean_gpu_utilization": 94.75,
+      "mean_memory_utilization": 75.75,
+      "active_reason_sample_fraction": {
+        "clocks_event_reasons.sw_power_cap": 1.0,
+        "clocks_event_reasons.sw_thermal_slowdown": 0.0,
+        "clocks_event_reasons.hw_thermal_slowdown": 0.0,
+        "clocks_event_reasons.hw_power_brake_slowdown": 0.0
+      }
+    },
+    {
+      "sequence": 32,
+      "segments": [],
+      "active_samples": 12,
+      "mean_clock_mhz": 1502.5,
+      "mean_memory_clock_mhz": 6801.0,
+      "mean_power_w": 119.93166666666667,
+      "mean_temp_c": 59.4325,
+      "mean_gpu_utilization": 95.83333333333333,
+      "mean_memory_utilization": 76.5,
+      "active_reason_sample_fraction": {
+        "clocks_event_reasons.sw_power_cap": 1.0,
+        "clocks_event_reasons.sw_thermal_slowdown": 0.0,
+        "clocks_event_reasons.hw_thermal_slowdown": 0.0,
+        "clocks_event_reasons.hw_power_brake_slowdown": 0.0
+      }
+    },
+    {
+      "sequence": 33,
+      "segments": [],
+      "active_samples": 19,
+      "mean_clock_mhz": 1518.157894736842,
+      "mean_memory_clock_mhz": 6801.0,
+      "mean_power_w": 118.56473684210526,
+      "mean_temp_c": 59.705263157894734,
+      "mean_gpu_utilization": 97.10526315789474,
+      "mean_memory_utilization": 60.89473684210526,
+      "active_reason_sample_fraction": {
+        "clocks_event_reasons.sw_power_cap": 1.0,
+        "clocks_event_reasons.sw_thermal_slowdown": 0.0,
+        "clocks_event_reasons.hw_thermal_slowdown": 0.0,
+        "clocks_event_reasons.hw_power_brake_slowdown": 0.0
+      }
+    },
+    {
+      "sequence": 34,
+      "segments": [],
+      "active_samples": 24,
+      "mean_clock_mhz": 1595.0,
+      "mean_memory_clock_mhz": 6801.0,
+      "mean_power_w": 104.40875,
+      "mean_temp_c": 58.54625,
+      "mean_gpu_utilization": 97.54166666666667,
+      "mean_memory_utilization": 49.75,
+      "active_reason_sample_fraction": {
+        "clocks_event_reasons.sw_power_cap": 0.75,
+        "clocks_event_reasons.sw_thermal_slowdown": 0.0,
+        "clocks_event_reasons.hw_thermal_slowdown": 0.0,
+        "clocks_event_reasons.hw_power_brake_slowdown": 0.0
+      }
+    },
+    {
+      "sequence": 35,
+      "segments": [
+        {
+          "start_token": 1,
+          "end_token": 2048,
+          "tps": 93.64135407136072
+        },
+        {
+          "start_token": 2048,
+          "end_token": 4096,
+          "tps": 99.45126984897415
+        },
+        {
+          "start_token": 4096,
+          "end_token": 6144,
+          "tps": 90.89295224569807
+        },
+        {
+          "start_token": 6144,
+          "end_token": 8192,
+          "tps": 88.56216216216217
+        }
+      ],
+      "active_samples": 171,
+      "mean_clock_mhz": 1512.5438596491229,
+      "mean_memory_clock_mhz": 6801.0,
+      "mean_power_w": 123.67754385964912,
+      "mean_temp_c": 60.80286549707602,
+      "mean_gpu_utilization": 95.2280701754386,
+      "mean_memory_utilization": 76.85964912280701,
+      "active_reason_sample_fraction": {
+        "clocks_event_reasons.sw_power_cap": 1.0,
+        "clocks_event_reasons.sw_thermal_slowdown": 0.0,
+        "clocks_event_reasons.hw_thermal_slowdown": 0.0,
+        "clocks_event_reasons.hw_power_brake_slowdown": 0.0
+      }
+    },
+    {
+      "sequence": 37,
+      "segments": [
+        {
+          "start_token": 1,
+          "end_token": 2048,
+          "tps": 92.12835861200985
+        },
+        {
+          "start_token": 2048,
+          "end_token": 4096,
+          "tps": 97.30602936286076
+        },
+        {
+          "start_token": 4096,
+          "end_token": 6144,
+          "tps": 88.08602150537635
+        },
+        {
+          "start_token": 6144,
+          "end_token": 8192,
+          "tps": 84.39792301985185
+        }
+      ],
+      "active_samples": 177,
+      "mean_clock_mhz": 1523.9830508474577,
+      "mean_memory_clock_mhz": 6801.0,
+      "mean_power_w": 123.35768361581921,
+      "mean_temp_c": 61.245423728813556,
+      "mean_gpu_utilization": 95.01129943502825,
+      "mean_memory_utilization": 74.7231638418079,
+      "active_reason_sample_fraction": {
+        "clocks_event_reasons.sw_power_cap": 1.0,
+        "clocks_event_reasons.sw_thermal_slowdown": 0.0,
+        "clocks_event_reasons.hw_thermal_slowdown": 0.0,
+        "clocks_event_reasons.hw_power_brake_slowdown": 0.0
+      }
+    },
+    {
+      "sequence": 38,
+      "segments": [],
+      "active_samples": 22,
+      "mean_clock_mhz": 1579.7727272727273,
+      "mean_memory_clock_mhz": 6801.0,
+      "mean_power_w": 104.95227272727273,
+      "mean_temp_c": 60.24136363636364,
+      "mean_gpu_utilization": 97.5909090909091,
+      "mean_memory_utilization": 48.13636363636363,
+      "active_reason_sample_fraction": {
+        "clocks_event_reasons.sw_power_cap": 0.6818181818181818,
+        "clocks_event_reasons.sw_thermal_slowdown": 0.0,
+        "clocks_event_reasons.hw_thermal_slowdown": 0.0,
+        "clocks_event_reasons.hw_power_brake_slowdown": 0.0
+      }
+    },
+    {
+      "sequence": 39,
+      "segments": [],
+      "active_samples": 18,
+      "mean_clock_mhz": 1531.6666666666667,
+      "mean_memory_clock_mhz": 6801.0,
+      "mean_power_w": 120.65,
+      "mean_temp_c": 60.970555555555556,
+      "mean_gpu_utilization": 97.55555555555556,
+      "mean_memory_utilization": 60.333333333333336,
+      "active_reason_sample_fraction": {
+        "clocks_event_reasons.sw_power_cap": 1.0,
+        "clocks_event_reasons.sw_thermal_slowdown": 0.0,
+        "clocks_event_reasons.hw_thermal_slowdown": 0.0,
+        "clocks_event_reasons.hw_power_brake_slowdown": 0.0
+      }
+    },
+    {
+      "sequence": 40,
+      "segments": [],
+      "active_samples": 12,
+      "mean_clock_mhz": 1538.75,
+      "mean_memory_clock_mhz": 6801.0,
+      "mean_power_w": 120.06333333333333,
+      "mean_temp_c": 60.6425,
+      "mean_gpu_utilization": 95.5,
+      "mean_memory_utilization": 73.66666666666667,
+      "active_reason_sample_fraction": {
+        "clocks_event_reasons.sw_power_cap": 1.0,
+        "clocks_event_reasons.sw_thermal_slowdown": 0.0,
+        "clocks_event_reasons.hw_thermal_slowdown": 0.0,
+        "clocks_event_reasons.hw_power_brake_slowdown": 0.0
+      }
+    }
+  ]
+}

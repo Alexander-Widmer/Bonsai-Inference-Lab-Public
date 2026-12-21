@@ -1,0 +1,65 @@
+{
+  "schema": 19,
+  "kind": "gate34-offline-geometry-v19",
+  "source_session": "2026-12-18_16-58-52",
+  "sqlite_sha256": "9a86ee43d125661b2382cc5f47d6ffefb6bb154c2f1bb797221a1f476c4d7d9b",
+  "trace_sha256": "cfc3ddf0949f2fdb9964bdf874b0209212fa9d545009a0e00668feb930f41994",
+  "targets": [
+    {
+      "template": [
+        3,
+        4,
+        1,
+        0
+      ],
+      "label": "control3"
+    },
+    {
+      "template": [
+        3,
+        2,
+        1,
+        1
+      ],
+      "label": "gate3"
+    },
+    {
+      "template": [
+        3,
+        4,
+        0,
+        0
+      ],
+      "label": "plain3"
+    }
+  ],
+  "comparison_v13": {
+    "session": "2026-12-18_11-55-39",
+    "control3_reference_launch": {
+      "gridX": 640,
+      "gridY": 1,
+      "gridZ": 1,
+      "blockX": 128,
+      "blockY": 1,
+      "blockZ": 1,
+      "registersPerThread": 168,
+      "staticSharedMemory": 0,
+      "dynamicSharedMemory": 4704
+    }
+  },
+  "required_fields": [
+    "gridX",
+    "gridY",
+    "gridZ",
+    "blockX",
+    "blockY",
+    "blockZ",
+    "registersPerThread",
+    "staticSharedMemory",
+    "dynamicSharedMemory"
+  ],
+  "gpu_workload": false,
+  "deploy": false,
+  "production_changes": false,
+  "scope": "Differential launch geometry census from existing V18 nodes; no hardware counters or exact phase markers."
+}

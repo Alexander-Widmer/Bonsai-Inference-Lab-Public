@@ -1,0 +1,43 @@
+{
+  "kind": "Tuning",
+  "files": [
+    {
+      "path": "Analysis.json.txt",
+      "bytes": 2585,
+      "sha256": "121719390E6378E3C5BCD2A522337952D79AB61E8A6ED7E1FA0FB8EA8E1B5C65"
+    },
+    {
+      "path": "Analysis.md.txt",
+      "bytes": 1914,
+      "sha256": "B652801E3E8A4EA8222EB621F346D5EBD0CB8FA540CBB14FCC223C2F5A92A000"
+    },
+    {
+      "path": "Completed.json.txt",
+      "bytes": 138,
+      "sha256": "D969B1D10B8B0C572D3D2DB9D854EA0636A89F49C4DE5729DE24AD5622843142"
+    },
+    {
+      "path": "gate3-r1-gpu.csv.txt",
+      "bytes": 1622,
+      "sha256": "734072EAAAB987FB06BA86E6F28A96991FEFE98D678A9B05E14FB50DB8D9C546"
+    },
+    {
+      "path": "PerformanceSummary.json.txt",
+      "bytes": 2587,
+      "sha256": "3A4FEA66443AE41179C9C9CBBA5D23CA9676F28D3CCD23C2EF5DCC2CE7B3668B"
+    },
+    {
+      "path": "PerformanceSummary.md.txt",
+      "bytes": 1914,
+      "sha256": "B652801E3E8A4EA8222EB621F346D5EBD0CB8FA540CBB14FCC223C2F5A92A000"
+    },
+    {
+      "path": "RunManifest.json.txt",
+      "bytes": 5329,
+      "sha256": "8846F7D5467701E7296839BE97B7D898C0C25B108FDDE8CB9BFEA638850CBFE0"
+    }
+  ],
+  "session": "2026-12-17_21-47-55",
+  "schema": 1,
+  "publishedUtc": "2026-12-17T20:47:56.7215337Z"
+}

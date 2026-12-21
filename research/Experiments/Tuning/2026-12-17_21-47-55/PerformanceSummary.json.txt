@@ -1,0 +1,85 @@
+{
+  "kind": "cuda-hardware-counters-v10",
+  "data": [
+    {
+      "target": "gate3",
+      "launch": {
+        "gridX": 1451,
+        "gridY": 1,
+        "gridZ": 1,
+        "blockX": 128,
+        "blockY": 1,
+        "blockZ": 1,
+        "registersPerThread": 168,
+        "staticSharedMemory": 0,
+        "dynamicSharedMemory": 11808
+      },
+      "binary_symbol_sha256": "4dc1f1d77d87fde1c89a6641287633b3b7224230480e3640ecb1f8aba0650d71",
+      "metrics": {
+        "l1tex__t_sectors_pipe_lsu_mem_local_op_ld.sum": {
+          "value": 522360.0,
+          "unit": "sector"
+        },
+        "l1tex__t_sectors_pipe_lsu_mem_local_op_st.sum": {
+          "value": 413535.0,
+          "unit": "sector"
+        },
+        "gpu__time_duration.sum": {
+          "value": 396256.0,
+          "unit": "ns"
+        },
+        "sm__warps_active.avg.pct_of_peak_sustained_active": {
+          "value": 23.94,
+          "unit": "%"
+        },
+        "sm__throughput.avg.pct_of_peak_sustained_elapsed": {
+          "value": 36.52,
+          "unit": "%"
+        },
+        "dram__throughput.avg.pct_of_peak_sustained_elapsed": {
+          "value": 33.04,
+          "unit": "%"
+        },
+        "dram__bytes_read.sum": {
+          "value": 39123584.0,
+          "unit": "byte"
+        },
+        "dram__bytes_write.sum": {
+          "value": 2726400.0,
+          "unit": "byte"
+        },
+        "l1tex__t_sector_hit_rate.pct": {
+          "value": 81.55,
+          "unit": "%"
+        },
+        "lts__t_sector_hit_rate.pct": {
+          "value": 43.88,
+          "unit": "%"
+        },
+        "smsp__warp_issue_stalled_long_scoreboard_per_warp_active.pct": {
+          "value": 58.34,
+          "unit": "%"
+        },
+        "smsp__warp_issue_stalled_short_scoreboard_per_warp_active.pct": {
+          "value": 0.6,
+          "unit": "%"
+        },
+        "smsp__warp_issue_stalled_wait_per_warp_active.pct": {
+          "value": 8.3,
+          "unit": "%"
+        }
+      },
+      "run": 1,
+      "request_status": "ORIGINAL_REQUEST_STATUS_NOT_RECORDED",
+      "reported_replay_pass_counts": [
+        8
+      ],
+      "profiler_warning_count": 3,
+      "report_format": ".ncu-repz",
+      "raw_encoding": "cp1252",
+      "report_sha256": "ad2047320874478dd29a18df25907e6441a473027afc858be5d02a298e859dcc",
+      "raw_sha256": "677b2980ec8ea1136bcfad1a9060cf56638026ddafce2aed818f076432d691e3",
+      "original_log_sha256": "fa0a337ddeec5f2b9bc09a9db862e6b43556da9b310bb466f04b7b6299a550b2"
+    }
+  ]
+}

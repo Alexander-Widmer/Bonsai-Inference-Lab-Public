@@ -1,0 +1,7 @@
+{
+  "schema": 19,
+  "kind": "gate34-offline-geometry-v19",
+  "complete": true,
+  "profiled": false,
+  "deploy": false
+}

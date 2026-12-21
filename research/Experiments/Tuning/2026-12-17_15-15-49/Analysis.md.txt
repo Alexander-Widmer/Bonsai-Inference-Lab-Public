@@ -1,0 +1,16 @@
+# Performance V4 — fixed-length native completion
+
+| Workload | Profile | OK | Mean t/s | Prompt t/s | Tokens/J | Baseline delta % | Output matches |
+|---|---|---:|---:|---:|---:|---:|---:|
+| short | baseline | 3/3 | 60.34 | 62.04 | 0.63 | 0.00 | 3/3 |
+| long | baseline | 3/3 | 63.01 | 479.67 | 0.40 | 0.00 | 3/3 |
+| short | draft2 | 3/3 | 57.04 | 59.50 | 0.59 | -5.47 | 0/3 |
+| long | draft2 | 3/3 | 65.82 | 480.13 | 0.40 | 4.45 | 0/3 |
+| short | ctx8192 | 3/3 | 56.29 | 60.33 | 0.58 | -6.70 | 3/3 |
+| long | ctx8192 | 3/3 | 59.64 | 468.55 | 0.37 | -5.36 | 3/3 |
+| short | baseline-end | 3/3 | 55.40 | 61.82 | 0.57 | -8.19 | 3/3 |
+| long | baseline-end | 3/3 | 59.50 | 473.51 | 0.38 | -5.57 | 3/3 |
+
+Compare within each workload only. Compare closing baseline against opening baseline for drift.
+Exact text matches are not a quality test. GPU energy includes prompt processing, generation and request overhead, not whole-system energy.
+No winner is automatically deployed.

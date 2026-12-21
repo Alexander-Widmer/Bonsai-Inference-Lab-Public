@@ -1,0 +1,23 @@
+{
+  "model": "Bonsai-2.5-27B",
+  "tasks": [
+    "18-lru"
+  ],
+  "checks": 4,
+  "runs": 1,
+  "repairs": 1,
+  "max_tokens": 8192,
+  "seed": 42,
+  "fixture_sha256": "2e602fc9c8c7fcf7175bd7e8fe9c87bbf56dbabe138db28382dce57404567dac",
+  "gpu_sampler": true,
+  "mode": "model",
+  "repair_mode": "agentic",
+  "thinking": "default",
+  "schema": 2,
+  "docs_provider": "Microsoft Learn MCP",
+  "mcp_sdk": "1.30.0",
+  "image_id": "sha256:1c547a334138af68cb39bc40ac7cb312d805818994691ac7bd4548340947a0fa",
+  "gpu_before": "NVIDIA GeForce RTX 3060 Ti, 100.00, 36.96, 7686, 8192, 53.47, 3, 210, 5001",
+  "git_commit": "026492e561198b780b7e54e310989145d1e5f140",
+  "gpu_after": "NVIDIA GeForce RTX 3060 Ti, 100.00, 99.88, 7603, 8192, 57.47, 76, 750, 6801"
+}

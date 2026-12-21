@@ -1,0 +1,14 @@
+{
+  "id": "04-top-frequency",
+  "category": "Algorithms",
+  "description": "Return up to k distinct integers ordered by descending frequency, breaking ties by ascending integer. k <= 0 returns empty.",
+  "signature": "public static int[] Solve(int[] values,int k)",
+  "reference": "return values.GroupBy(x=>x).OrderByDescending(g=>g.Count()).ThenBy(g=>g.Key).Take(Math.Max(0,k)).Select(g=>g.Key).ToArray();",
+  "checks": [
+    "Seq(Solution.Solve(new[]{3,2,2,3,1},2),new[]{2,3})",
+    "Seq(Solution.Solve(new[]{-2,1,1},9),new[]{1,-2})",
+    "Solution.Solve(new[]{1},0).Length==0",
+    "Solution.Solve(Array.Empty<int>(),3).Length==0"
+  ],
+  "starter": null
+}

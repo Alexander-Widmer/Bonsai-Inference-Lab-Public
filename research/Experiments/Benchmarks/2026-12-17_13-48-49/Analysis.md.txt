@@ -1,0 +1,17 @@
+# Coding quality
+
+- task_runs: 1
+- first_pass: 0
+- final_pass: 0
+- first_compile: 1
+- final_compile: 0
+- repaired: 0
+- final_checks_passed: 0
+- final_checks_total: 4
+- mean_generation_tps: 34.80824668353078
+- research_calls: 0
+- research_successes: 0
+- research_seconds: 0
+- token_limit_attempts: 1
+
+Architecture, naming and style are instructed but not quantitatively scored in v1.

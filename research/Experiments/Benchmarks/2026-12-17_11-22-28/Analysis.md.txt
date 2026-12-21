@@ -1,0 +1,9 @@
+# Experiment analysis
+
+| Profile | OK / runs | Mean t/s | Final answers |
+|---|---:|---:|---:|
+| Bonsai-2.5-27B-MTP-Vision | 1/1 | 88.75 | 1 |
+| Bonsai-2.5-27B-Vision | 1/1 | 51.60 | 1 |
+
+OK denotes performance-run status, not code correctness.
+GPU sample counts are recorded in Analysis.json; incomplete sampling must not be treated as full energy measurement.

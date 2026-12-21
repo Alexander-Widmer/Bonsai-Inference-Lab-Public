@@ -1,0 +1,5 @@
+"Profile","Runs","Average","Minimum","Maximum"
+"vision-ctx8192-draft1-chain0","3","59.17","57.48","61.02"
+"vision-ctx16384-draft1-chain0","3","55.9","55.44","56.48"
+"vision-ctx32768-draft1-chain0","3","55.61","55.57","55.64"
+"vision-ctx24576-draft1-chain0","3","55.36","55.07","55.56"

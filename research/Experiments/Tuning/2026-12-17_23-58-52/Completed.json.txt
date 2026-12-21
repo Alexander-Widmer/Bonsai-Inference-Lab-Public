@@ -1,0 +1,6 @@
+{
+  "schema": 12,
+  "complete": true,
+  "kind": "cuda-rows2-build-v12",
+  "executed_binaries": false
+}

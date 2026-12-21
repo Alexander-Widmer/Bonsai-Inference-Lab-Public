@@ -1,0 +1,10 @@
+# Multimodal benchmark — TechnicalDashboard-v1
+
+| Profile | Performance OK | Quality PASS | Mean fields correct | Mean decode t/s | GPU coverage OK |
+|---|---:|---:|---:|---:|---:|
+| Bonsai-2.5-27B-Vision | 1/1 | 1/1 | 17.00/17 (1 scored) | 51.60 | 1/1 |
+| Bonsai-2.5-27B-MTP-Vision | 1/1 | 1/1 | 17.00/17 (1 scored) | 88.75 | 1/1 |
+
+Performance OK is independent of quality. PASS requires stop, strict JSON, all 17 fields correct, and no extra fields. INCOMPLETE never passes. Mean field score includes any parsed partial answers but excludes unscored transport failures.
+Decode rates measure all output tokens, including reasoning. GPU coverage OK means active sample arrival gaps met the sampler threshold; not proof of continuous measurement.
+Text warm-up precedes each profile; first image request can be cold. Prompt-cache reuse is disabled by request; internal image caching is not assumed absent.

@@ -1,0 +1,10 @@
+# Experiment analysis
+
+| Profile | OK / runs | Mean t/s | Final answers |
+|---|---:|---:|---:|
+| text-draft1-chain0 | 3/3 | 58.60 | 0 |
+| text-draft2-chain0 | 3/3 | 40.60 | 0 |
+| text-draft3-chain0 | 3/3 | 7.28 | 0 |
+
+OK denotes performance-run status, not code correctness.
+GPU sample counts are recorded in Analysis.json; incomplete sampling must not be treated as full energy measurement.

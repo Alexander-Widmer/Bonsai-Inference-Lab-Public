@@ -1,0 +1,7 @@
+{
+  "schema": 38,
+  "kind": "gate34-power-aba-v38",
+  "complete": true,
+  "rows": 36,
+  "deploy": false
+}

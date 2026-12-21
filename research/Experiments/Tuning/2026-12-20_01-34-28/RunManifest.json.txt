@@ -1,0 +1,85 @@
+{
+  "schema": 39,
+  "kind": "gate34-power-sweep-v39",
+  "phases": {
+    "A100": 100,
+    "B125": 125,
+    "C150": 150,
+    "D175": 175,
+    "E200": 200,
+    "F220": 220
+  },
+  "flags": {
+    "--n-gpu-layers": "99",
+    "--parallel": "1",
+    "--flash-attn": "on",
+    "--cache-type-k": "q8_0",
+    "--cache-type-v": "q8_0",
+    "--spec-type": "draft-mtp",
+    "--spec-draft-type-k": "q4_0",
+    "--spec-draft-type-v": "q4_0",
+    "--ctx-size": "16384",
+    "--spec-draft-n-max": "2",
+    "--spec-draft-window": "2048",
+    "--spec-draft-p-min": "0.25",
+    "--verbosity": "4",
+    "--ubatch-size": "512"
+  },
+  "rounds": 4,
+  "requests": 96,
+  "warmups": 24,
+  "extended_tokens": 8192,
+  "extended_prompt": "short",
+  "schedule": [
+    [
+      "short",
+      "long",
+      "vision",
+      "extended"
+    ],
+    [
+      "extended",
+      "vision",
+      "long",
+      "short"
+    ],
+    [
+      "short",
+      "long",
+      "vision",
+      "extended"
+    ],
+    [
+      "extended",
+      "vision",
+      "long",
+      "short"
+    ]
+  ],
+  "projector_loaded": true,
+  "automatic_power_changes": false,
+  "build_session": "2026-12-18_12-21-36",
+  "expected_dll": {
+    "bytes": 44006912,
+    "sha256": "a7d3b945f1fcd35ca5be905bba9c9838d2fed833a08535247fa7b4e60350516b"
+  },
+  "driver": "621.24",
+  "sampling": {
+    "temperature": 0,
+    "seed": 42,
+    "top_k": 20,
+    "top_p": 0.95,
+    "min_p": 0,
+    "cache_prompt": false
+  },
+  "text_tokens": 512,
+  "vision_max_tokens": 4096,
+  "fixture_sha256": "476855ee8327406b3f31fe58ed8380f8da04ad84e8f6c56fff5e7ba044737d9d",
+  "vision_prompt_sha256": "ad342ab214a60ecfab2dec757c3b68d4df4d05f7d5e8f7d45db994bab61718e5",
+  "prompt_sha256": {
+    "short": "3f75598b43c115e7ff7b12f29cd044854747dce4e8894bf1a04e4d37e43b5fc5",
+    "long": "bf27debad95b9bf29f951b9768d161a900a78e87ea56f5cbbf44207d72107850"
+  },
+  "production_changes": false,
+  "deploy": false
+}

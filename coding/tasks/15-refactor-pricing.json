@@ -1,0 +1,15 @@
+{
+  "id": "15-refactor-pricing",
+  "category": "Refactoring",
+  "description": "Refactor starter into readable guard clauses and named constants, retaining behavior: negative age/price throws; age <=12 maximum 30, otherwise 50; equal to limit accepted.",
+  "signature": "public static bool Solve(int age,decimal price)",
+  "reference": "const int ChildAgeLimit=12;const decimal MaxPriceChild=30m,MaxPriceOther=50m;if(age<0||price<0)throw new ArgumentOutOfRangeException();return price<=(age<=ChildAgeLimit?MaxPriceChild:MaxPriceOther);",
+  "checks": [
+    "Solution.Solve(12,30)",
+    "!Solution.Solve(12,30.01m)",
+    "Solution.Solve(13,50)",
+    "!Solution.Solve(13,50.01m)",
+    "Throws<ArgumentOutOfRangeException>(()=>Solution.Solve(-1,0))"
+  ],
+  "starter": "if(age>=0){if(price>=0){if(age<=12){if(price<=30)return true;else return false;}else{if(price<=50)return true;else return false;}}}throw new ArgumentOutOfRangeException();"
+}

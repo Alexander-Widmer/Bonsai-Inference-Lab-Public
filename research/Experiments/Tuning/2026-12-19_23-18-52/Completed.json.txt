@@ -1,0 +1,9 @@
+{
+  "schema": 35,
+  "complete": true,
+  "kind": "cuda-seed3-comparison-v35",
+  "rows": 24,
+  "equivalence_pass": true,
+  "decision": "NO_CLEAR_IMPROVEMENT",
+  "deploy": false
+}

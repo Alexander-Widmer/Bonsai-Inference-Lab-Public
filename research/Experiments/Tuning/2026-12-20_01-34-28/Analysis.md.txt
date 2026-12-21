@@ -1,0 +1,11 @@
+# Experiment analysis
+
+| Profile | OK / runs | Mean t/s | Final answers |
+|---|---:|---:|---:|
+| D175 | 16/16 | 99.85 | 0 |
+| C150 | 16/16 | 97.07 | 0 |
+| B125 | 16/16 | 89.48 | 0 |
+| A100 | 16/16 | 65.90 | 0 |
+
+OK denotes performance-run status, not code correctness.
+GPU sample counts are recorded in Analysis.json; incomplete sampling must not be treated as full energy measurement.

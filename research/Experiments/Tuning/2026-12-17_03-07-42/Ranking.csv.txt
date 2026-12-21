@@ -1,0 +1,4 @@
+"Profile","Runs","Average","Minimum","Maximum"
+"text-draft1-chain0","3","58.78","57.01","60.98"
+"text-draft2-chain0","3","29.62","29.16","29.94"
+"text-draft3-chain0","3","5.45","5.44","5.47"

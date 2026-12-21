@@ -1,0 +1,7 @@
+# V20 — minimal timing probe
+
+Gate34 only; matched large Control3 launch. No Rows2 comparison or spill counters.
+
+Duration: 972896.0 ns
+Reported replay passes: [1]
+This is diagnostic profiler timing, not native throughput.

@@ -1,0 +1,11 @@
+# Experiment analysis
+
+| Profile | OK / runs | Mean t/s | Final answers |
+|---|---:|---:|---:|
+| vision-ctx8192-draft1-chain0 | 3/3 | 59.17 | 0 |
+| vision-ctx16384-draft1-chain0 | 3/3 | 55.90 | 0 |
+| vision-ctx32768-draft1-chain0 | 3/3 | 55.61 | 0 |
+| vision-ctx24576-draft1-chain0 | 3/3 | 55.36 | 0 |
+
+OK denotes performance-run status, not code correctness.
+GPU sample counts are recorded in Analysis.json; incomplete sampling must not be treated as full energy measurement.

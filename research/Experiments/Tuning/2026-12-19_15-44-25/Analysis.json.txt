@@ -1,0 +1,74 @@
+{
+  "schema": 28,
+  "kind": "control3-microbenchmark",
+  "sessions": {
+    "gate34": "2026-12-18_12-21-36",
+    "rows2": "2026-12-17_23-58-52"
+  },
+  "dimensions": [
+    [
+      3,
+      5120,
+      6144
+    ],
+    [
+      3,
+      5120,
+      17408
+    ]
+  ],
+  "production_changes": false,
+  "dispatch_verified": false,
+  "rows": [
+    {
+      "runtime": "gate34",
+      "k": 6144,
+      "runs": 647010,
+      "us": 1.55
+    },
+    {
+      "runtime": "gate34",
+      "k": 17408,
+      "runs": 630630,
+      "us": 1.59
+    },
+    {
+      "runtime": "rows2",
+      "k": 6144,
+      "runs": 655200,
+      "us": 1.53
+    },
+    {
+      "runtime": "rows2",
+      "k": 17408,
+      "runs": 655200,
+      "us": 1.53
+    },
+    {
+      "runtime": "rows2",
+      "k": 6144,
+      "runs": 597870,
+      "us": 1.68
+    },
+    {
+      "runtime": "rows2",
+      "k": 17408,
+      "runs": 655200,
+      "us": 1.54
+    },
+    {
+      "runtime": "gate34",
+      "k": 6144,
+      "runs": 655200,
+      "us": 1.53
+    },
+    {
+      "runtime": "gate34",
+      "k": 17408,
+      "runs": 655200,
+      "us": 1.53
+    }
+  ],
+  "backend_status": "PASS",
+  "decision": "GRAPH_TIMING_ONLY_DISPATCH_UNVERIFIED"
+}

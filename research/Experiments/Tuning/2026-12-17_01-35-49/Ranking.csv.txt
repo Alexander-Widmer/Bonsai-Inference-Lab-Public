@@ -1,0 +1,7 @@
+"Profile","Runs","Average","Minimum","Maximum"
+"text-draft2-chain0","3","52.97","50.89","55.27"
+"vision-draft2-chain0","3","49.6","49.33","49.84"
+"vision-draft3-chain0","3","37.31","37.14","37.54"
+"vision-draft4-chain0","3","36.42","35.87","37.48"
+"text-draft3-chain0","3","33.21","33.11","33.38"
+"text-draft4-chain0","3","32.57","32.5","32.62"

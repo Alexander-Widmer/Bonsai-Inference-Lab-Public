@@ -1,0 +1,11 @@
+{
+  "task_runs": 1,
+  "first_pass": 0,
+  "final_pass": 0,
+  "first_compile": 0,
+  "final_compile": 0,
+  "repaired": 0,
+  "final_checks_passed": 0,
+  "final_checks_total": 4,
+  "mean_generation_tps": 54.74468538573722
+}

@@ -1,0 +1,109 @@
+{
+  "schema": 20,
+  "kind": "gate34-large-control3-timing-probe-v20",
+  "data": [
+    {
+      "target": "control3",
+      "launch": {
+        "gridX": 640,
+        "gridY": 1,
+        "gridZ": 1,
+        "blockX": 128,
+        "blockY": 1,
+        "blockZ": 1,
+        "registersPerThread": 168,
+        "staticSharedMemory": 0,
+        "dynamicSharedMemory": 13152
+      },
+      "binary_symbol_sha256": "59e3b43704d9f67d07d36ab0643ae9e7eb7b0363d68481494cf7d76280c5f3f8",
+      "metrics": {
+        "gpu__time_duration.sum": {
+          "value": 972896.0,
+          "unit": "ns"
+        }
+      },
+      "run": 1,
+      "request_status": "INTERRUPTED_BY_PROFILER_OR_TRANSPORT",
+      "reported_replay_pass_counts": [
+        1
+      ],
+      "profiler_warning_count": 2,
+      "report_format": ".ncu-repz",
+      "raw_encoding": "cp1252",
+      "report_sha256": "350f4d6f6fca4e17aa648b5d2e9e2a65e6d1e5f663a8da147db8cedc54d3218f",
+      "raw_sha256": "f25be1e3d0efa4fba2a6bcbc435b66f258e677ec3db4eb864c83d945df66bc30",
+      "runtime": "reference",
+      "possible_shapes": [
+        {
+          "blocks_per_row": 273,
+          "rows_per_cta": 4,
+          "min_rows": 2557,
+          "max_rows": 2560
+        },
+        {
+          "blocks_per_row": 136,
+          "rows_per_cta": 8,
+          "min_rows": 5113,
+          "max_rows": 5120
+        }
+      ],
+      "module_check": {
+        "verified_modules": [
+          "cublas64_13.dll",
+          "cublaslt64_13.dll",
+          "ggml-base.dll",
+          "ggml-cpu.dll",
+          "ggml-cuda.dll",
+          "ggml.dll",
+          "llama-common.dll",
+          "llama-server-impl.dll",
+          "llama-server.exe",
+          "llama.dll",
+          "mtmd.dll"
+        ],
+        "cuda_dependencies": {
+          "cublas64_13.dll": {
+            "bytes": 55212656,
+            "sha256": "db5a1d5a0ed0ef126e005fc7449d3584353aaeb8739a18d716fe74be1254a3da"
+          },
+          "cublaslt64_13.dll": {
+            "bytes": 499102832,
+            "sha256": "ca478e1ea932f883ef4fc284f8f33d910079df4e77f9a2ec38d9b4387795f96f"
+          }
+        }
+      }
+    }
+  ],
+  "pairs": [],
+  "ordinal_evidence": {
+    "launch_skip": 1,
+    "startup_matching_launches": 0,
+    "per_request_matching_launches": [
+      12160,
+      12160,
+      0,
+      6016,
+      6016,
+      0
+    ],
+    "per_request_large_launches": [
+      6080,
+      6080,
+      0,
+      3008,
+      3008,
+      0
+    ],
+    "per_request_first_large_ordinal": [
+      1,
+      1,
+      null,
+      1,
+      1,
+      null
+    ],
+    "v19_summary_sha256": "b8ba5bffcd8eb70d9a3b2b882f23ae60a060f91a3b4ed2d1d298e291ee21df21",
+    "v18_sqlite_sha256": "9a86ee43d125661b2382cc5f47d6ffefb6bb154c2f1bb797221a1f476c4d7d9b"
+  },
+  "deploy": false
+}

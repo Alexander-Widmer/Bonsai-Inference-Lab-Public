@@ -1,0 +1,5 @@
+{
+  "complete": true,
+  "tool": "offline-sqlite",
+  "profiled": false
+}

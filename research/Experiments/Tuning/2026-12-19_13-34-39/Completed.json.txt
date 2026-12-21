@@ -1,0 +1,8 @@
+{
+  "schema": 23,
+  "complete": true,
+  "kind": "gate34-context-headroom-v23",
+  "rows": 24,
+  "decision": "EQUIVALENCE_FAILED",
+  "deploy": false
+}

@@ -1,0 +1,29 @@
+# Offline CUDA memory and scheduling audit (V8)
+
+V7 source session: 2026-12-17_20-22-27. Fast: 2026-12-17_20-08-38; slow: 2026-12-17_20-10-24.
+No new GPU execution. All timings include the recorded full trace, including initialization.
+
+| Evidence table | Fast rows/status | Slow rows/status |
+|---|---:|---:|
+| CUDA_GPU_MEMORY_USAGE_EVENTS | not recorded/exported | not recorded/exported |
+| CUDA_UM_CPU_PAGE_FAULT_EVENTS | not recorded/exported | not recorded/exported |
+| CUDA_UM_GPU_PAGE_FAULT_EVENTS | not recorded/exported | not recorded/exported |
+| CUPTI_ACTIVITY_KIND_DRIVER | not recorded/exported | not recorded/exported |
+| CUPTI_ACTIVITY_KIND_MEMCPY | 5488 | 5488 |
+| CUPTI_ACTIVITY_KIND_MEMSET | 5 | 5 |
+| CUPTI_ACTIVITY_KIND_RUNTIME | 38633 | 38633 |
+| CUPTI_ACTIVITY_KIND_SYNCHRONIZATION | 7051 | 7051 |
+| WDDM_DMA_PACKET_START_EVENTS | not recorded/exported | not recorded/exported |
+| WDDM_DMA_PACKET_STOP_EVENTS | not recorded/exported | not recorded/exported |
+| WDDM_HW_QUEUE_EVENTS | not recorded/exported | not recorded/exported |
+
+| Recorded event category | Fast | Slow |
+|---|---:|---:|
+| memcpy | 5488 calls / 1365.193 ms | 5488 calls / 1377.798 ms |
+| memset | 5 calls / 5.329 ms | 5 calls / 5.012 ms |
+| synchronization | 7051 calls / 4221.957 ms | 7051 calls / 5864.801 ms |
+| runtime_api | 13956 calls / 6016.211 ms | 13956 calls / 7681.114 ms |
+| driver_api | NOT_RECORDED_OR_EXPORTED | NOT_RECORDED_OR_EXPORTED |
+
+Per-category durations, bytes, numeric CUDA enum codes and target-kernel time intersections are in PerformanceSummary.json. API/event sums can overlap and are not wall-clock time.
+Target overlap is temporal only; neither attribution nor causation is established. No WDDM event interpretation is attempted. Missing or empty tables cannot rule out paging, migration, residency pressure or scheduling delays. Kernel gaps are not GPU-idle measurements. No hardware counters or memory addresses are inferred. Raw reports remain private.

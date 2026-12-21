@@ -1,0 +1,7 @@
+{
+  "collectOnly": false,
+  "sampleDelaySeconds": 3,
+  "end": "2026-12-17T02:01:55.0568411Z",
+  "start": "2026-12-17T01:15:30.7985487Z",
+  "completed": true
+}

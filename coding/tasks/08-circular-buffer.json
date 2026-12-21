@@ -1,0 +1,14 @@
+{
+  "id": "08-circular-buffer",
+  "category": "OOP",
+  "description": "Implement public sealed class Solution with constructor(int capacity), void Add(int value), int[] Snapshot() oldest first, int Count. Overwrite oldest when full; capacity <=0 throws ArgumentOutOfRangeException. Snapshot is independent.",
+  "signature": "public sealed class Solution",
+  "reference": "public sealed class Solution { private readonly Queue<int> _values=new(); private readonly int _capacity; public Solution(int capacity){if(capacity<=0)throw new ArgumentOutOfRangeException(nameof(capacity));_capacity=capacity;} public int Count=>_values.Count; public void Add(int value){if(Count==_capacity)_values.Dequeue();_values.Enqueue(value);} public int[] Snapshot()=>_values.ToArray(); }",
+  "checks": [
+    "Throws<ArgumentOutOfRangeException>(()=>new Solution(0))",
+    "new Solution(2).Count==0",
+    "Check(()=>{var x=new Solution(2);x.Add(1);x.Add(2);x.Add(3);return x.Count==2&&Seq(x.Snapshot(),new[]{2,3});})",
+    "Check(()=>{var x=new Solution(1);x.Add(4);var a=x.Snapshot();a[0]=9;return x.Snapshot()[0]==4;})"
+  ],
+  "starter": null
+}

@@ -1,0 +1,16 @@
+{
+  "id": "05-bank-account",
+  "category": "OOP",
+  "description": "Implement public sealed class Solution: constructor(decimal initialBalance), get-only decimal Balance, void Deposit(decimal amount), bool TryWithdraw(decimal amount). Negative initial or nonpositive transaction throws ArgumentOutOfRangeException; insufficient funds returns false without mutation.",
+  "signature": "public sealed class Solution",
+  "reference": "public sealed class Solution\n{\n    public decimal Balance { get; private set; }\n    public Solution(decimal initialBalance) { if(initialBalance<0) throw new ArgumentOutOfRangeException(nameof(initialBalance)); Balance=initialBalance; }\n    public void Deposit(decimal amount) { if(amount<=0) throw new ArgumentOutOfRangeException(nameof(amount)); Balance+=amount; }\n    public bool TryWithdraw(decimal amount) { if(amount<=0) throw new ArgumentOutOfRangeException(nameof(amount)); if(amount>Balance) return false; Balance-=amount; return true; }\n}",
+  "checks": [
+    "new Solution(10m).Balance==10m",
+    "Check(()=>{var x=new Solution(10m);x.Deposit(2.5m);return x.TryWithdraw(4m)&&x.Balance==8.5m;})",
+    "Check(()=>{var x=new Solution(1m);return !x.TryWithdraw(2m)&&x.Balance==1m;})",
+    "Throws<ArgumentOutOfRangeException>(()=>new Solution(-1m))",
+    "Throws<ArgumentOutOfRangeException>(()=>new Solution(0m).Deposit(0m))",
+    "Throws<ArgumentOutOfRangeException>(()=>new Solution(0m).TryWithdraw(-1m))"
+  ],
+  "starter": null
+}

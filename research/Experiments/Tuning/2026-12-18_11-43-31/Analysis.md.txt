@@ -1,0 +1,13 @@
+# V13 — V12 row-tile counter comparison
+
+One matching native-text launch per fresh server; replay timings are not throughput. 
+Geometry is inferred from the pinned launcher and dynamic shared memory, not actual arguments. 
+Compatible geometry does not prove identical tensor or phase. No vision-specific causality or deployment.
+
+| Target | Repeat | Runtime | Grid X | Dynamic shared B | Local reads | Local writes | Kernel duration |
+|---|---:|---|---:|---:|---:|---:|---:|
+| gate3 | 1 | reference | 1451 | 11808 | 544125.0 | 391770.0 | 123840.0 ns |
+| gate3 | 1 | rows2 | 2902 | 5904 | 0.0 | 0.0 | 106944.0 ns |
+
+Geometry-compatible pairs: 1/1.
+Read the JSON for possible work bounds, raw counters and conditional descriptive deltas.

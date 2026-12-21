@@ -1,0 +1,14 @@
+{
+  "id": "11-async-limit",
+  "category": "Async",
+  "description": "Apply async operation to all inputs, at most limit operations concurrently, return results in input order. Validate positive limit; propagate cancellation and exceptions.",
+  "signature": "public static async Task<int[]> Solve(int[] values,int limit,Func<int,CancellationToken,Task<int>> operation,CancellationToken token)",
+  "reference": "if(limit<=0)throw new ArgumentOutOfRangeException(nameof(limit));using var semaphore=new SemaphoreSlim(limit);return await Task.WhenAll(values.Select(async value=>{await semaphore.WaitAsync(token);try{return await operation(value,token);}finally{semaphore.Release();}}));",
+  "checks": [
+    "Seq(Solution.Solve(new[]{3,1,2},2,async (x,ct)=>{await Task.Delay(x*5,ct);return x*2;},CancellationToken.None).GetAwaiter().GetResult(),new[]{6,2,4})",
+    "Check(()=>{int active=0,peak=0;object sync=new();var values=Solution.Solve(Enumerable.Range(0,8).ToArray(),2,async (x,ct)=>{lock(sync){active++;peak=Math.Max(peak,active);}await Task.Delay(20,ct);lock(sync){active--;}return x;},CancellationToken.None).GetAwaiter().GetResult();return peak==2&&values.Length==8;})",
+    "Throws<ArgumentOutOfRangeException>(()=>Solution.Solve(new[]{1},0,(x,ct)=>Task.FromResult(x),CancellationToken.None).GetAwaiter().GetResult())",
+    "Throws<OperationCanceledException>(()=>Solution.Solve(new[]{1},1,(x,ct)=>Task.FromResult(x),new CancellationToken(true)).GetAwaiter().GetResult())"
+  ],
+  "starter": null
+}

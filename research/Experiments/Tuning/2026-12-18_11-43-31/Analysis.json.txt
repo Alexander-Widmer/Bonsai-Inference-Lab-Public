@@ -1,0 +1,298 @@
+{
+  "kind": "cuda-rows2-counters-v13",
+  "data": [
+    {
+      "target": "gate3",
+      "launch": {
+        "gridX": 1451,
+        "gridY": 1,
+        "gridZ": 1,
+        "blockX": 128,
+        "blockY": 1,
+        "blockZ": 1,
+        "registersPerThread": 168,
+        "staticSharedMemory": 0,
+        "dynamicSharedMemory": 11808
+      },
+      "binary_symbol_sha256": "4dc1f1d77d87fde1c89a6641287633b3b7224230480e3640ecb1f8aba0650d71",
+      "metrics": {
+        "l1tex__t_sectors_pipe_lsu_mem_local_op_ld.sum": {
+          "value": 544125.0,
+          "unit": "sector"
+        },
+        "l1tex__t_sectors_pipe_lsu_mem_local_op_st.sum": {
+          "value": 391770.0,
+          "unit": "sector"
+        },
+        "gpu__time_duration.sum": {
+          "value": 123840.0,
+          "unit": "ns"
+        },
+        "sm__warps_active.avg.pct_of_peak_sustained_active": {
+          "value": 23.49,
+          "unit": "%"
+        },
+        "sm__throughput.avg.pct_of_peak_sustained_elapsed": {
+          "value": 51.4,
+          "unit": "%"
+        },
+        "dram__throughput.avg.pct_of_peak_sustained_elapsed": {
+          "value": 85.61,
+          "unit": "%"
+        },
+        "dram__bytes_read.sum": {
+          "value": 39250688.0,
+          "unit": "byte"
+        },
+        "dram__bytes_write.sum": {
+          "value": 6840832.0,
+          "unit": "byte"
+        },
+        "l1tex__t_sector_hit_rate.pct": {
+          "value": 80.96,
+          "unit": "%"
+        },
+        "lts__t_sector_hit_rate.pct": {
+          "value": 50.44,
+          "unit": "%"
+        },
+        "smsp__warp_issue_stalled_long_scoreboard_per_warp_active.pct": {
+          "value": 38.81,
+          "unit": "%"
+        },
+        "smsp__warp_issue_stalled_short_scoreboard_per_warp_active.pct": {
+          "value": 0.89,
+          "unit": "%"
+        },
+        "smsp__warp_issue_stalled_wait_per_warp_active.pct": {
+          "value": 12.88,
+          "unit": "%"
+        }
+      },
+      "run": 1,
+      "request_status": "INTERRUPTED_BY_PROFILER_OR_TRANSPORT",
+      "reported_replay_pass_counts": [
+        8
+      ],
+      "profiler_warning_count": 3,
+      "report_format": ".ncu-repz",
+      "raw_encoding": "cp1252",
+      "report_sha256": "67d2fdaa94f344849c9f8b14765727d2f4022844c6f76ef1a6a1bc3fe03a4217",
+      "raw_sha256": "5b9f6204992e328d3b3733eda94a36667f21c477578fe8861b4d08cc26675426",
+      "runtime": "reference",
+      "possible_shapes": [
+        {
+          "blocks_per_row": 122,
+          "rows_per_cta": 4,
+          "min_rows": 5801,
+          "max_rows": 5804
+        },
+        {
+          "blocks_per_row": 40,
+          "rows_per_cta": 12,
+          "min_rows": 17401,
+          "max_rows": 17412
+        }
+      ],
+      "module_check": {
+        "verified_modules": [
+          "cublas64_13.dll",
+          "cublaslt64_13.dll",
+          "ggml-base.dll",
+          "ggml-cpu.dll",
+          "ggml-cuda.dll",
+          "ggml.dll",
+          "llama-common.dll",
+          "llama-server-impl.dll",
+          "llama-server.exe",
+          "llama.dll",
+          "mtmd.dll"
+        ],
+        "cuda_dependencies": {
+          "cublas64_13.dll": {
+            "bytes": 55212656,
+            "sha256": "db5a1d5a0ed0ef126e005fc7449d3584353aaeb8739a18d716fe74be1254a3da"
+          },
+          "cublaslt64_13.dll": {
+            "bytes": 499102832,
+            "sha256": "ca478e1ea932f883ef4fc284f8f33d910079df4e77f9a2ec38d9b4387795f96f"
+          }
+        }
+      }
+    },
+    {
+      "target": "gate3",
+      "launch": {
+        "gridX": 2902,
+        "gridY": 1,
+        "gridZ": 1,
+        "blockX": 128,
+        "blockY": 1,
+        "blockZ": 1,
+        "registersPerThread": 163,
+        "staticSharedMemory": 0,
+        "dynamicSharedMemory": 5904
+      },
+      "binary_symbol_sha256": "81634f48fc396ec676f2a6a7d4412438183cb4eafb2ea9036682ec8a7657ab9b",
+      "metrics": {
+        "l1tex__t_sectors_pipe_lsu_mem_local_op_ld.sum": {
+          "value": 0.0,
+          "unit": "sector"
+        },
+        "l1tex__t_sectors_pipe_lsu_mem_local_op_st.sum": {
+          "value": 0.0,
+          "unit": "sector"
+        },
+        "gpu__time_duration.sum": {
+          "value": 106944.0,
+          "unit": "ns"
+        },
+        "sm__warps_active.avg.pct_of_peak_sustained_active": {
+          "value": 20.56,
+          "unit": "%"
+        },
+        "sm__throughput.avg.pct_of_peak_sustained_elapsed": {
+          "value": 60.03,
+          "unit": "%"
+        },
+        "dram__throughput.avg.pct_of_peak_sustained_elapsed": {
+          "value": 87.33,
+          "unit": "%"
+        },
+        "dram__bytes_read.sum": {
+          "value": 40247424.0,
+          "unit": "byte"
+        },
+        "dram__bytes_write.sum": {
+          "value": 338176.0,
+          "unit": "byte"
+        },
+        "l1tex__t_sector_hit_rate.pct": {
+          "value": 89.94,
+          "unit": "%"
+        },
+        "lts__t_sector_hit_rate.pct": {
+          "value": 17.17,
+          "unit": "%"
+        },
+        "smsp__warp_issue_stalled_long_scoreboard_per_warp_active.pct": {
+          "value": 22.83,
+          "unit": "%"
+        },
+        "smsp__warp_issue_stalled_short_scoreboard_per_warp_active.pct": {
+          "value": 1.32,
+          "unit": "%"
+        },
+        "smsp__warp_issue_stalled_wait_per_warp_active.pct": {
+          "value": 19.04,
+          "unit": "%"
+        }
+      },
+      "run": 1,
+      "request_status": "INTERRUPTED_BY_PROFILER_OR_TRANSPORT",
+      "reported_replay_pass_counts": [
+        8
+      ],
+      "profiler_warning_count": 3,
+      "report_format": ".ncu-repz",
+      "raw_encoding": "cp1252",
+      "report_sha256": "b06881b824a25770001e03124377050846786cc5f2e2560451de61416de4abcc",
+      "raw_sha256": "f9eaac6e7f9f9795c13cfc951524faa3336fd4ebdaa2d328ec7b39dcce74cd32",
+      "runtime": "rows2",
+      "possible_shapes": [
+        {
+          "blocks_per_row": 122,
+          "rows_per_cta": 2,
+          "min_rows": 5803,
+          "max_rows": 5804
+        },
+        {
+          "blocks_per_row": 40,
+          "rows_per_cta": 6,
+          "min_rows": 17407,
+          "max_rows": 17412
+        }
+      ],
+      "module_check": {
+        "verified_modules": [
+          "cublas64_13.dll",
+          "cublaslt64_13.dll",
+          "ggml-base.dll",
+          "ggml-cpu.dll",
+          "ggml-cuda.dll",
+          "ggml.dll",
+          "llama-common.dll",
+          "llama-server-impl.dll",
+          "llama-server.exe",
+          "llama.dll",
+          "mtmd.dll"
+        ],
+        "cuda_dependencies": {
+          "cublas64_13.dll": {
+            "bytes": 55212656,
+            "sha256": "db5a1d5a0ed0ef126e005fc7449d3584353aaeb8739a18d716fe74be1254a3da"
+          },
+          "cublaslt64_13.dll": {
+            "bytes": 499102832,
+            "sha256": "ca478e1ea932f883ef4fc284f8f33d910079df4e77f9a2ec38d9b4387795f96f"
+          }
+        }
+      }
+    }
+  ],
+  "pairs": [
+    {
+      "target": "gate3",
+      "run": 1,
+      "compatible_geometry": true,
+      "common_possible_shapes": [
+        {
+          "blocks_per_row": 122,
+          "min_rows": 5803,
+          "max_rows": 5804
+        },
+        {
+          "blocks_per_row": 40,
+          "min_rows": 17407,
+          "max_rows": 17412
+        }
+      ],
+      "proven_same_tensor": false,
+      "observations": {
+        "l1tex__t_sectors_pipe_lsu_mem_local_op_ld.sum": {
+          "reference": {
+            "value": 544125.0,
+            "unit": "sector"
+          },
+          "rows2": {
+            "value": 0.0,
+            "unit": "sector"
+          },
+          "descriptive_percent": -100.0
+        },
+        "l1tex__t_sectors_pipe_lsu_mem_local_op_st.sum": {
+          "reference": {
+            "value": 391770.0,
+            "unit": "sector"
+          },
+          "rows2": {
+            "value": 0.0,
+            "unit": "sector"
+          },
+          "descriptive_percent": -100.0
+        },
+        "gpu__time_duration.sum": {
+          "reference": {
+            "value": 123840.0,
+            "unit": "ns"
+          },
+          "rows2": {
+            "value": 106944.0,
+            "unit": "ns"
+          },
+          "descriptive_percent": -13.643410852713178
+        }
+      }
+    }
+  ]
+}

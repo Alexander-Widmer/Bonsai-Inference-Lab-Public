@@ -1,0 +1,9 @@
+{
+  "schema": 36,
+  "complete": true,
+  "kind": "cuda-prefix3-comparison-v36",
+  "rows": 24,
+  "equivalence_pass": true,
+  "decision": "NO_CLEAR_IMPROVEMENT",
+  "deploy": false
+}

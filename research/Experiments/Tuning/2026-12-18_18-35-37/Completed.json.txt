@@ -1,0 +1,9 @@
+{
+  "schema": 20,
+  "kind": "gate34-large-control3-timing-probe-v20",
+  "complete": true,
+  "profiled": true,
+  "tool": "compute",
+  "captures": 1,
+  "deploy": false
+}

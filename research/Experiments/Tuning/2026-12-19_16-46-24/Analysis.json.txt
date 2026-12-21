@@ -1,0 +1,459 @@
+{
+  "schema": 30,
+  "kind": "cuda-control3minb4-build-v30",
+  "revision": "ba8becbe83fc7026ead9775f9f9696b576f64417",
+  "reference_session": "2026-12-17_22-31-12",
+  "evidence_session": "2026-12-18_19-09-25",
+  "evidence_commit": "07f7b5a309fd593183dac63a7a96e2d7d950fded",
+  "patch": {
+    "variant": "gate34control3minb4",
+    "original_blobs": {
+      "ggml/src/ggml-cuda/mmvq-ptq1_0.cuh": "577ac774bef1fba836c064c764314bcc477d0d72",
+      "ggml/src/ggml-cuda/mmvq.cu": "c38d961fcf8a0a426b5888e69aaa517a9ea8493f"
+    },
+    "gate34_blobs": {
+      "ggml/src/ggml-cuda/mmvq-ptq1_0.cuh": "838bd32092839b17416d712a5bc761eb8ea7469a",
+      "ggml/src/ggml-cuda/mmvq.cu": "06b933b257bcab7b9854f6a88d877e32838220d1"
+    },
+    "gate34_base_blobs": {
+      "ggml/src/ggml-cuda/mmvq-ptq1_0.cuh": "838bd32092839b17416d712a5bc761eb8ea7469a",
+      "ggml/src/ggml-cuda/mmvq.cu": "06b933b257bcab7b9854f6a88d877e32838220d1"
+    },
+    "launch_bounds_old": "__launch_bounds__(PTQ1_0_PT_THREADS, (ncols <= 2 ? 4 : (ncols <= 4 ? PTQ1_0_PT_MINB_34 : 2)))",
+    "launch_bounds_new": "__launch_bounds__(PTQ1_0_PT_THREADS, ((ncols == 3 && ROWS == 4 && has_fusion && !has_gate) ? 4 : (ncols <= 2 ? 4 : (ncols <= 4 ? PTQ1_0_PT_MINB_34 : 2))))",
+    "expected_templates": [
+      [
+        3,
+        2,
+        1,
+        1
+      ],
+      [
+        3,
+        4,
+        0,
+        0
+      ],
+      [
+        3,
+        4,
+        1,
+        0
+      ],
+      [
+        4,
+        2,
+        1,
+        1
+      ],
+      [
+        4,
+        4,
+        0,
+        0
+      ],
+      [
+        4,
+        4,
+        1,
+        0
+      ]
+    ]
+  },
+  "options": {
+    "CMAKE_BUILD_TYPE": "Release",
+    "CMAKE_CUDA_ARCHITECTURES": "86-real",
+    "CMAKE_EXPORT_COMPILE_COMMANDS": "ON",
+    "CMAKE_CUDA_FLAGS": "-Xptxas=-v",
+    "BUILD_SHARED_LIBS": "ON",
+    "GGML_BACKEND_DL": "ON",
+    "GGML_CPU": "ON",
+    "GGML_CPU_ALL_VARIANTS": "OFF",
+    "GGML_NATIVE": "OFF",
+    "GGML_CUDA": "ON",
+    "GGML_CUDA_GRAPHS": "ON",
+    "GGML_CUDA_FA": "ON",
+    "GGML_CUDA_NCCL": "OFF",
+    "GGML_CUDA_CCCL_VERSION": "",
+    "LLAMA_USE_SYSTEM_GGML": "OFF",
+    "LLAMA_BUILD_COMMON": "ON",
+    "LLAMA_BUILD_TOOLS": "ON",
+    "LLAMA_BUILD_SERVER": "ON",
+    "LLAMA_BUILD_TESTS": "ON",
+    "LLAMA_BUILD_EXAMPLES": "OFF",
+    "LLAMA_BUILD_APP": "OFF",
+    "LLAMA_BUILD_UI": "OFF",
+    "LLAMA_USE_PREBUILT_UI": "OFF",
+    "LLAMA_OPENSSL": "OFF",
+    "LLAMA_CONNECT": "OFF",
+    "LLAMA_LLGUIDANCE": "OFF",
+    "FETCHCONTENT_FULLY_DISCONNECTED": "ON"
+  },
+  "jobs": 2,
+  "tool_versions": {
+    "git": "git version 2.55.0.windows.3",
+    "cmake": "cmake version 4.4.4\n\nCMake suite maintained and supported by Kitware (kitware.com/cmake).",
+    "ninja": "1.13.0.git.kitware.jobserver-pipe-1",
+    "nvcc": "nvcc: NVIDIA (R) Cuda compiler driver\r\nCopyright (c) 2005-2026 NVIDIA Corporation\r\nBuilt on Sun_Oct_12_19:25:36_Pacific_Standard_Time_2026\r\nCuda compilation tools, release 13.5, V13.5.37\r\nBuild cuda_13.5.r13.5/compiler.39125733_0",
+    "cuobjdump": "cuobjdump: NVIDIA (R) fat binary listing tool\r\nCopyright (c) 2005-2026 NVIDIA Corporation\r\nBuilt on Sun_Oct_12_19:25:36_Pacific_Standard_Time_2026\r\nCuda compilation tools, release 13.5, V13.5.37\r\nBuild cuda_13.5.r13.5/compiler.39125733_0"
+  },
+  "removed_environment_keys": [],
+  "production_changes": false,
+  "deploy": false,
+  "variant": "gate34control3minb4",
+  "seconds": 1296.0,
+  "compiler_versions": {
+    "CXX": "19.52.37029.0",
+    "CUDA": "13.5.37"
+  },
+  "cuda_compile_commands": 186,
+  "compile_commands_match": true,
+  "elf_records": 185,
+  "resource_delta": [
+    {
+      "columns": 3,
+      "fusion": false,
+      "gate": false,
+      "reference": {
+        "REG": 166,
+        "STACK": 0,
+        "SHARED": 0,
+        "LOCAL": 0
+      },
+      "candidate": {
+        "REG": 166,
+        "STACK": 0,
+        "SHARED": 0,
+        "LOCAL": 0
+      }
+    },
+    {
+      "columns": 3,
+      "fusion": true,
+      "gate": false,
+      "reference": {
+        "REG": 168,
+        "STACK": 0,
+        "SHARED": 0,
+        "LOCAL": 0
+      },
+      "candidate": {
+        "REG": 128,
+        "STACK": 0,
+        "SHARED": 0,
+        "LOCAL": 0
+      }
+    },
+    {
+      "columns": 3,
+      "fusion": true,
+      "gate": true,
+      "reference": {
+        "REG": 168,
+        "STACK": 72,
+        "SHARED": 0,
+        "LOCAL": 0
+      },
+      "candidate": {
+        "REG": 163,
+        "STACK": 0,
+        "SHARED": 0,
+        "LOCAL": 0
+      }
+    },
+    {
+      "columns": 4,
+      "fusion": false,
+      "gate": false,
+      "reference": {
+        "REG": 164,
+        "STACK": 0,
+        "SHARED": 0,
+        "LOCAL": 0
+      },
+      "candidate": {
+        "REG": 164,
+        "STACK": 0,
+        "SHARED": 0,
+        "LOCAL": 0
+      }
+    },
+    {
+      "columns": 4,
+      "fusion": true,
+      "gate": false,
+      "reference": {
+        "REG": 168,
+        "STACK": 0,
+        "SHARED": 0,
+        "LOCAL": 0
+      },
+      "candidate": {
+        "REG": 168,
+        "STACK": 0,
+        "SHARED": 0,
+        "LOCAL": 0
+      }
+    },
+    {
+      "columns": 4,
+      "fusion": true,
+      "gate": true,
+      "reference": {
+        "REG": 168,
+        "STACK": 608,
+        "SHARED": 0,
+        "LOCAL": 0
+      },
+      "candidate": {
+        "REG": 168,
+        "STACK": 0,
+        "SHARED": 0,
+        "LOCAL": 0
+      }
+    }
+  ],
+  "variants": [
+    {
+      "template": [
+        3,
+        2,
+        1,
+        1
+      ],
+      "variant": "ptq3-2-true-true",
+      "candidates": [
+        {
+          "symbol": "_Z21mul_mat_vec_ptq1_0_ptILi3ELi2ELb1ELb1EEvPKvS1_31ggml_cuda_mm_fusion_args_devicePfiiiiii5uint3S4_bPKcii",
+          "resources": {
+            "REG": 163,
+            "STACK": 0,
+            "SHARED": 0,
+            "LOCAL": 0,
+            "CONSTANT[2]": 48,
+            "CONSTANT[0]": 528,
+            "TEXTURE": 0,
+            "SURFACE": 0,
+            "SAMPLER": 0
+          },
+          "occurrences": 2
+        }
+      ]
+    },
+    {
+      "template": [
+        3,
+        4,
+        0,
+        0
+      ],
+      "variant": "ptq3-4-false-false",
+      "candidates": [
+        {
+          "symbol": "_Z21mul_mat_vec_ptq1_0_ptILi3ELi4ELb0ELb0EEvPKvS1_31ggml_cuda_mm_fusion_args_devicePfiiiiii5uint3S4_bPKcii",
+          "resources": {
+            "REG": 166,
+            "STACK": 0,
+            "SHARED": 0,
+            "LOCAL": 0,
+            "CONSTANT[0]": 528,
+            "TEXTURE": 0,
+            "SURFACE": 0,
+            "SAMPLER": 0
+          },
+          "occurrences": 2
+        }
+      ]
+    },
+    {
+      "template": [
+        3,
+        4,
+        1,
+        0
+      ],
+      "variant": "ptq3-4-true-false",
+      "candidates": [
+        {
+          "symbol": "_Z21mul_mat_vec_ptq1_0_ptILi3ELi4ELb1ELb0EEvPKvS1_31ggml_cuda_mm_fusion_args_devicePfiiiiii5uint3S4_bPKcii",
+          "resources": {
+            "REG": 128,
+            "STACK": 0,
+            "SHARED": 0,
+            "LOCAL": 0,
+            "CONSTANT[0]": 528,
+            "TEXTURE": 0,
+            "SURFACE": 0,
+            "SAMPLER": 0
+          },
+          "occurrences": 2
+        }
+      ]
+    },
+    {
+      "template": [
+        4,
+        2,
+        1,
+        1
+      ],
+      "variant": "ptq4-2-true-true",
+      "candidates": [
+        {
+          "symbol": "_Z21mul_mat_vec_ptq1_0_ptILi4ELi2ELb1ELb1EEvPKvS1_31ggml_cuda_mm_fusion_args_devicePfiiiiii5uint3S4_bPKcii",
+          "resources": {
+            "REG": 168,
+            "STACK": 0,
+            "SHARED": 0,
+            "LOCAL": 0,
+            "CONSTANT[2]": 48,
+            "CONSTANT[0]": 528,
+            "TEXTURE": 0,
+            "SURFACE": 0,
+            "SAMPLER": 0
+          },
+          "occurrences": 2
+        }
+      ]
+    },
+    {
+      "template": [
+        4,
+        4,
+        0,
+        0
+      ],
+      "variant": "ptq4-4-false-false",
+      "candidates": [
+        {
+          "symbol": "_Z21mul_mat_vec_ptq1_0_ptILi4ELi4ELb0ELb0EEvPKvS1_31ggml_cuda_mm_fusion_args_devicePfiiiiii5uint3S4_bPKcii",
+          "resources": {
+            "REG": 164,
+            "STACK": 0,
+            "SHARED": 0,
+            "LOCAL": 0,
+            "CONSTANT[0]": 528,
+            "TEXTURE": 0,
+            "SURFACE": 0,
+            "SAMPLER": 0
+          },
+          "occurrences": 2
+        }
+      ]
+    },
+    {
+      "template": [
+        4,
+        4,
+        1,
+        0
+      ],
+      "variant": "ptq4-4-true-false",
+      "candidates": [
+        {
+          "symbol": "_Z21mul_mat_vec_ptq1_0_ptILi4ELi4ELb1ELb0EEvPKvS1_31ggml_cuda_mm_fusion_args_devicePfiiiiii5uint3S4_bPKcii",
+          "resources": {
+            "REG": 168,
+            "STACK": 0,
+            "SHARED": 0,
+            "LOCAL": 0,
+            "CONSTANT[0]": 528,
+            "TEXTURE": 0,
+            "SURFACE": 0,
+            "SAMPLER": 0
+          },
+          "occurrences": 2
+        }
+      ]
+    }
+  ],
+  "reference_runtime": {
+    "ggml-base.dll": {
+      "bytes": 749056,
+      "sha256": "d93b244d1f6e5e518b9ea48ea8c9d724a290bf6e84ce5939c01f6541e8b6ea1a"
+    },
+    "ggml-cpu.dll": {
+      "bytes": 1211392,
+      "sha256": "8eee8f54e90e89da38d33d68458a924a0acb824a1d57e902b5b49775c662c03e"
+    },
+    "ggml-cuda.dll": {
+      "bytes": 44040704,
+      "sha256": "cb9d1c44eb2cf526ececaeba135dfc5fce4105896ba94bbe1680c051a716c851"
+    },
+    "ggml.dll": {
+      "bytes": 62464,
+      "sha256": "ab5d8aa8f3813a24b2ad2681b310998c26c86c48e503ada3f4224227baac47d4"
+    },
+    "llama-common.dll": {
+      "bytes": 9150464,
+      "sha256": "c9803d686ad39d97693241ab9e2df883446a410e34c1666f2379c029c77f195b"
+    },
+    "llama-server-impl.dll": {
+      "bytes": 3768320,
+      "sha256": "d62ba79d4056f94947af035508b9470aa489eec7798aa0e5e788c1d56142b603"
+    },
+    "llama-server.exe": {
+      "bytes": 10240,
+      "sha256": "3a4ce45c30aeedf51f8f022c8e72044c9095c9e2ed30621f992eeb22927cce45"
+    },
+    "llama.dll": {
+      "bytes": 3183616,
+      "sha256": "f80ff1c63e60f149fc4b58c258c049c71c6dc64a6c1d87cb11259100eebb3b03"
+    },
+    "mtmd.dll": {
+      "bytes": 2733056,
+      "sha256": "f69b58726d48944553cfe19146b9d6a40a9c5b9257ec5c8b33515e5883df90ee"
+    },
+    "test-backend-ops.exe": {
+      "bytes": 1546240,
+      "sha256": "133c9e49c80537cc1225f1414580b227132fd2dce0d8ca354005486b7948a847"
+    }
+  },
+  "runtime_artifacts": {
+    "ggml-base.dll": {
+      "bytes": 749056,
+      "sha256": "d93b244d1f6e5e518b9ea48ea8c9d724a290bf6e84ce5939c01f6541e8b6ea1a"
+    },
+    "ggml-cpu.dll": {
+      "bytes": 1211392,
+      "sha256": "8eee8f54e90e89da38d33d68458a924a0acb824a1d57e902b5b49775c662c03e"
+    },
+    "ggml-cuda.dll": {
+      "bytes": 44006912,
+      "sha256": "56dffb9eae9b79ecb7fcfed2724c8e535a1378cfb1041fa6db4d7e99ea5e222f"
+    },
+    "ggml.dll": {
+      "bytes": 62464,
+      "sha256": "ab5d8aa8f3813a24b2ad2681b310998c26c86c48e503ada3f4224227baac47d4"
+    },
+    "llama-common.dll": {
+      "bytes": 9150464,
+      "sha256": "c9803d686ad39d97693241ab9e2df883446a410e34c1666f2379c029c77f195b"
+    },
+    "llama-server-impl.dll": {
+      "bytes": 3768320,
+      "sha256": "d62ba79d4056f94947af035508b9470aa489eec7798aa0e5e788c1d56142b603"
+    },
+    "llama-server.exe": {
+      "bytes": 10240,
+      "sha256": "3a4ce45c30aeedf51f8f022c8e72044c9095c9e2ed30621f992eeb22927cce45"
+    },
+    "llama.dll": {
+      "bytes": 3183616,
+      "sha256": "f80ff1c63e60f149fc4b58c258c049c71c6dc64a6c1d87cb11259100eebb3b03"
+    },
+    "mtmd.dll": {
+      "bytes": 2733056,
+      "sha256": "f69b58726d48944553cfe19146b9d6a40a9c5b9257ec5c8b33515e5883df90ee"
+    },
+    "test-backend-ops.exe": {
+      "bytes": 1546240,
+      "sha256": "133c9e49c80537cc1225f1414580b227132fd2dce0d8ca354005486b7948a847"
+    }
+  },
+  "cmake_cache_sha256": "42c74ce1b8d87f28cbe559b6d6ac21d51ad198316346ff28f0b99b65a202f6dc",
+  "compile_commands_sha256": "5b49bb215808a7ce7fe77ef897f0b3f5c0040365e2988ba85f800aa6b14c5e10",
+  "build_status": "PASS",
+  "correctness_status": "NOT_RUN",
+  "performance_status": "NOT_RUN"
+}

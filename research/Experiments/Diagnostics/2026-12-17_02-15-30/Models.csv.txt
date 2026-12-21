@@ -1,0 +1,5 @@
+"Name","Length","LastWriteTimeUtc"
+"Ternary-Bonsai-2-27B-PTQ1_0.gguf","5946648928","07.12.2026 20:32:20"
+"Ternary-Bonsai-2.5-27B-mmproj-BF16.gguf","931145856","16.12.2026 22:06:26"
+"Ternary-Bonsai-2.5-27B-PTQ1_0-mtp.gguf","6232818944","16.12.2026 22:09:16"
+"Ternary-Bonsai-2.5-27B-PTQ1_0.gguf","5993834848","16.12.2026 22:06:41"
