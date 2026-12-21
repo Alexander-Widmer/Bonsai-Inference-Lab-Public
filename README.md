@@ -134,3 +134,5 @@ See the [V12 experiment report](research/Experiments/Tuning/2026-12-18_00-22-09/
 See the [roadmap](ROADMAP.md) for outstanding work. Full installation documentation and release-readiness checks remain open.
 
 Private keys, model weights and unsanitized diagnostic data must not be committed to this repository.
+
+<sub>Contact: [widmer.opensource@proton.me](mailto:widmer.opensource@proton.me)</sub>
