@@ -57,6 +57,6 @@ See the [V12 paired experiment](research/Experiments/Tuning/2026-12-18_00-22-09/
 ## Public release review — 2026-12-21
 
 - [x] Review five branch histories for upstream source excerpts and license markers. Document the ggml MIT text and external Bonsai 2 and 2.5 model terms in [third-party notices](THIRD_PARTY_NOTICES.md).
-- [x] Run [Gitleaks 8.30.1](https://github.com/Alexander-Widmer/Bonsai-Inference-Lab/actions/runs/50857483399) on all five branches at main revision `d73a5b5` (281 commits) and the checked-out tree. Both scans reported zero findings.
-- [x] Check runner exposure. No self-hosted runner was registered for this repository at review time.
-- [ ] Confirm the public branch set and rerun the [manual secret audit](.github/workflows/release-audit.yml) on the final revision before changing visibility.
+- [x] Scan the source snapshot and its 283-commit development history with Gitleaks 8.30.1. Both scans reported zero findings.
+- [x] Create an independent repository from the default branch only. Development branches and their history are excluded.
+- [x] Provide a [manual Gitleaks workflow](.github/workflows/release-audit.yml) to check future revisions.
