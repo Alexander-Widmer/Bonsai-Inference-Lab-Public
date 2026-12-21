@@ -2,6 +2,8 @@
 
 An independent research and development project focused on local LLM inference on older consumer hardware, energy-efficient CUDA optimization, and hybrid AI-assisted software development.
 
+**Bo is our local AI coding agent.** We use Bo to review code, spot edge cases and draft tests. In our lab, Bo runs on Bonsai 2.5 27B with the Gate34 CUDA runtime on an RTX 3060 Ti.
+
 **[Bo quick start](#bo-quick-start)** · [Windows runtime and models](#downloads-and-gate34-source) · [WSL2 build](docs/Gate34-WSL.md) · [CUDA architecture](#architecture)
 
 ## Gate34 CUDA comparison · V42
@@ -22,7 +24,13 @@ All 54 runs used one long prompt and generated 1,024 tokens each. Both tuned pro
 
 ## Bo quick start
 
-Use a local language model as a coding assistant from an MCP client. Bo forwards selected text to a local OpenAI-compatible chat endpoint. Try asking it to review a small function or suggest an edge case. It has no shell, file access tools or repository write permissions.
+Bonsai is the model that generates answers. Gate34 runs it on the GPU. The **Bo adapter** connects your coding assistant to that model through the Model Context Protocol (MCP). You can also use a different local model with an OpenAI-compatible chat endpoint.
+
+For example, select a function in your editor and ask your MCP client:
+
+> Ask Bo to review this function. Find one input that could break it and write a unit test for that case.
+
+The public adapter passes along only the text the client sends. It cannot open files, run commands or change your repository. You decide which suggestions to apply and test. Model inference runs locally. If you use a hosted client, that service also receives the prompts and replies.
 
 ![Bo forwards scoped prompts to a local model and returns suggestions for review.](docs/architecture/bo-mcp.svg)
 

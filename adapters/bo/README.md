@@ -1,6 +1,8 @@
-# Bo Local — a text adapter for MCP clients
+# Bo Local — MCP adapter for our local AI coding agent
 
-Bo connects a local OpenAI-compatible chat completion server to an MCP client over stdio. Use it to ask a local model to review a snippet or draft a test. The client decides what text to send. Bo cannot read a repository, run commands or apply patches.
+**Bo** is the name we give our local AI coding agent. In the [Bonsai Inference Lab](../../README.md#bo-quick-start), we use Bonsai 2.5 27B with Gate34 to review code and draft tests. You can connect your own local model instead.
+
+This adapter exposes three tools through the Model Context Protocol (MCP) over stdio. Your client chooses the text to send. The adapter forwards it to a local OpenAI-compatible chat server and returns the model’s reply. It has no tools to read files, execute commands or apply patches.
 
 ## Repository launcher
 
