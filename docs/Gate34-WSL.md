@@ -49,3 +49,41 @@ printf 'Authorization: Bearer %s\n' "$(cat ~/.local/share/bonsai-gate34/api.key)
 ```
 
 Stop with Ctrl+C. This endpoint uses HTTP on loopback. Windows may reach it through WSL localhost forwarding. Do not forward the port, expose it publicly or share the key. No MCP connection is configured. The Windows HTTPS router remains separate.
+
+## Using the runtime with ChatGPT
+
+The server provides a local OpenAI-compatible HTTP API. It does not implement
+the Model Context Protocol (MCP). A hosted ChatGPT session cannot reach the
+WSL loopback address directly. This repository supplies the runtime build
+instructions only. Bring your own MCP adapter and credentials.
+
+1. Start the server as described above. Confirm the authenticated model list,
+   then test a short completion in the same WSL distribution.
+
+   ```bash
+   printf 'Authorization: Bearer %s\n' "$(cat ~/.local/share/bonsai-gate34/api.key)" |
+     curl -fsS -H @- -H 'Content-Type: application/json' \
+       --max-time 120 http://127.0.0.1:18080/v1/chat/completions \
+       --data '{"model":"Bonsai-2.5-27B-MTP-Vision","messages":[{"role":"user","content":"Reply with OK."}],"max_tokens":256,"stream":false}'
+   ```
+
+   Check for a nonempty assistant response in `choices[0].message.content`.
+   A valid model list alone does not establish that generation works.
+
+2. Configure your local MCP adapter to expose one bounded text-generation
+   tool. Fix the destination to the loopback endpoint above. Read the local
+   key from its file in the adapter process. Keep model credentials separate
+   from tunnel credentials. Do not give callers control over URLs, files,
+   shell commands or authentication headers.
+3. For an eligible workspace, follow the [OpenAI Secure MCP Tunnel guide](https://developers.openai.com/api/docs/guides/secure-mcp-tunnels).
+   Check workspace eligibility and admin permissions first. Configure the
+   tunnel client to launch the adapter over stdio or reach its local MCP
+   endpoint. Never point the tunnel directly at the completion endpoint.
+4. Associate the tunnel with the intended workspace, connect the private
+   MCP app and verify its tool list. Send a synthetic prompt and confirm
+   the call reaches the local server. Stop the tunnel client when finished.
+
+The tunnel uses outbound HTTPS. No inbound port forwarding is required.
+Prompts and replies pass through the hosted service. Keep private files,
+tokens and personal data out of test requests. This is a private connection
+pattern, not a public plugin submission or a bundled ChatGPT integration.
