@@ -1,0 +1,92 @@
+{
+  "official": {
+    "tag": "prism-b12387-38ae4ab",
+    "archives": {
+      "llama-prism-b12387-38ae4ab-bin-win-cuda-13.3-x64.zip": {
+        "url": "https://github.com/PrismML-Eng/llama.cpp/releases/download/prism-b12387-38ae4ab/llama-prism-b12387-38ae4ab-bin-win-cuda-13.3-x64.zip",
+        "sha256": "6c435b14561eb0c7e4ebe3d85eef52b171f1a89ad6c82127749b36de8861aa20",
+        "bytes": 224693925
+      },
+      "cudart-llama-bin-win-cuda-13.3-x64.zip": {
+        "url": "https://github.com/PrismML-Eng/llama.cpp/releases/download/prism-b12387-38ae4ab/cudart-llama-bin-win-cuda-13.3-x64.zip",
+        "sha256": "1462a050eb4c684921ba51dcc4cc488a036674c3e73e9945ee705b854808d03e",
+        "bytes": 390970417
+      }
+    }
+  },
+  "gate34": {
+    "ggml-base.dll": {
+      "bytes": 749056,
+      "sha256": "394545e2086678080b20c094fba629caf22738eb0025f4799d9cfe8aaad3730c"
+    },
+    "ggml-cpu.dll": {
+      "bytes": 1211392,
+      "sha256": "39259f45ef981aefa2965fd6693df2e16651d88ab34480d4225abdb44bb32bb3"
+    },
+    "ggml-cuda.dll": {
+      "bytes": 44163584,
+      "sha256": "a6e9b3403593f41870f6ae4f42d8be36a030cc95b2ddb24ab0089a6af8620aea"
+    },
+    "ggml.dll": {
+      "bytes": 62464,
+      "sha256": "f1f10817deb41f3f6b4ff19b276b7e09de8b236c6ceedc189e8c38b9cb7b24ef"
+    },
+    "llama-common.dll": {
+      "bytes": 9151488,
+      "sha256": "227a7bbad9d9f6ef7cd5f4890791ae91e32b11e1be414f9f3cab3a171d216b80"
+    },
+    "llama-server-impl.dll": {
+      "bytes": 3768320,
+      "sha256": "7298360d5ef6414777fda7a480d76354dce708206934f8666bd033bb6541baea"
+    },
+    "llama-server.exe": {
+      "bytes": 10240,
+      "sha256": "13a208bec96bc6e3b8cd91a0120c4daa949e514105d639ba9b9f16726a931e15"
+    },
+    "llama.dll": {
+      "bytes": 3186176,
+      "sha256": "c2b4a1ca459a788ff5e6bb88081320b1345a24df7953022b5461b1538873a1db"
+    },
+    "mtmd.dll": {
+      "bytes": 2732544,
+      "sha256": "c5843cb0630f98cf7fc536d613f641668f35b6085bef2f1aa09fd9ef2c78f3d9"
+    },
+    "test-backend-ops.exe": {
+      "bytes": 1562624,
+      "sha256": "8d6b9136ffb5d84d8e89e2534756e2d939d0c375e528095453aed6728274ca77"
+    }
+  },
+  "model": {
+    "bytes": 6232818944,
+    "sha256": "e0fc5f3d47b9c926d52677d303b19df356a2376614b3e1cb9973865fc04ca431"
+  },
+  "flags": {
+    "--n-gpu-layers": "99",
+    "--parallel": "1",
+    "--flash-attn": "on",
+    "--cache-type-k": "q8_0",
+    "--cache-type-v": "q8_0",
+    "--spec-type": "draft-mtp",
+    "--spec-draft-type-k": "q4_0",
+    "--spec-draft-type-v": "q4_0",
+    "--ctx-size": "16384",
+    "--spec-draft-n-max": "2",
+    "--spec-draft-window": "2048",
+    "--spec-draft-p-min": "0.25"
+  },
+  "sampling": {
+    "temperature": 0,
+    "seed": 42,
+    "top_k": 20,
+    "top_p": 0.95,
+    "min_p": 0,
+    "cache_prompt": false
+  },
+  "prompt_sha256": "bf27debad95b9bf29f951b9768d161a900a78e87ea56f5cbbf44207d72107850",
+  "text_tokens": 1024,
+  "profiles": {
+    "A": "official server defaults",
+    "B": "official tuned",
+    "C": "Gate34 tuned"
+  }
+}

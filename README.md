@@ -4,6 +4,16 @@ An independent research and development project focused on local LLM inference o
 
 **[Bo quick start](#bo-quick-start)** · [Windows runtime and models](#downloads-and-gate34-source) · [WSL2 build](docs/Gate34-WSL.md) · [CUDA architecture](#architecture)
 
+## V43 benchmark · Bonsai 2.5 27B on an RTX 3060 Ti
+
+At a 200 W cap, tuned Gate34 averaged **99.15 tokens/s** versus **24.00 tokens/s** with PrismML server defaults. The same official binary reached **92.74 tokens/s** with tuning alone. The 4.13× overall speedup includes configuration and build differences.
+
+![Mean decode throughput for PrismML defaults, PrismML tuned and Gate34 tuned at three power limits](research/V43/throughput.svg)
+
+All 54 runs used one long prompt and generated 1,024 tokens each. Both tuned profiles produced identical text in every pair. The default profile produced different text, so answer quality remains unverified.
+
+[Benchmark details and GPU logs](research/V43/) · [All 54 measurements](research/V43/results.csv) · [Configuration](research/V43/configuration.json)
+
 ## Bo quick start
 
 Use a local language model as a coding assistant from an MCP client. Bo forwards selected text to a local OpenAI-compatible chat endpoint. Try asking it to review a small function or suggest an edge case. It has no shell, file access tools or repository write permissions.
