@@ -2,6 +2,54 @@
 
 An independent research and development project focused on local LLM inference on older consumer hardware, energy-efficient CUDA optimization, and hybrid AI-assisted software development.
 
+**[Bo quick start](#bo-quick-start)** · [Windows runtime and models](#downloads-and-gate34-source) · [WSL2 build](docs/Gate34-WSL.md) · [CUDA architecture](#architecture)
+
+## Bo quick start
+
+Use a local language model as a coding assistant from an MCP client. Bo forwards selected text to a local OpenAI-compatible chat endpoint. Try asking it to review a small function or suggest an edge case. It has no shell, file access tools or repository write permissions.
+
+![Bo forwards scoped prompts to a local model and returns suggestions for review.](docs/architecture/bo-mcp.svg)
+
+### 1. Install and test on Linux or WSL2
+
+Use Bash and Python 3.11+ with `venv`. On Ubuntu, install `git` and `python3-venv` if needed. If you already cloned the repository, run the last command from its root.
+
+```bash
+git clone https://github.com/Alexander-Widmer/Bonsai-Inference-Lab-Public.git
+cd Bonsai-Inference-Lab-Public
+bash bo.sh setup
+```
+
+Setup creates an isolated Python environment and runs an offline MCP test. No GPU, model or account is needed for this test. The initial dependency installation needs internet access.
+
+### 2. Connect a running model
+
+Start [Gate34 in WSL2](docs/Gate34-WSL.md) in another terminal, or use your own authenticated runtime in the same Linux environment. Keep the API on `127.0.0.1`.
+
+| Your setup | Run from the repository root |
+| --- | --- |
+| Gate34 with default settings | `bash bo.sh check` |
+| Another model or port | `bash bo.sh configure`, then `bash bo.sh check` |
+| Repeat the offline test | `bash bo.sh test` |
+
+The live check sends one synthetic prompt. Configuration stores the model alias, port and path to your local key file outside Git. Never enter the key itself in the configuration wizard.
+
+### 3. Choose an MCP client
+
+**Local client:** set the command to `/bin/bash` and pass the absolute path to [bo.sh](bo.sh) and `run` as two arguments. The server uses stdin and stdout.
+
+**ChatGPT:** follow the [private tunnel setup](adapters/bo/README.md#3-optional-private-chatgpt-connection) for eligible workspaces. After installing the official tunnel client and provisioning your tunnel, run `bash bo.sh tunnel init`, `bash bo.sh tunnel doctor` and `bash bo.sh tunnel run`. Hosted clients receive prompts and responses. Keep sensitive material out of requests.
+
+| Tool | Purpose |
+| --- | --- |
+| `ask_bonsai` | Get a short answer directly. |
+| `start_bonsai_reasoning` | Start a longer task and receive a private ticket. |
+| `get_bonsai_result` | Poll the ticket in the same running process. |
+
+One generation runs at a time per process. Results expire ten minutes after completion and disappear on restart. Review generated code and run tests before merging.
+
+[Adapter guide and limits](adapters/bo/README.md) · [Source](adapters/bo/server.py) · [Connection checks](adapters/bo/check.py)
+
 ## Reference system
 
 - Windows, NVIDIA GeForce RTX 3060 Ti (8 GB VRAM), 64 GB RAM
@@ -64,18 +112,6 @@ For example, a gated operation with three destination columns takes the two-row 
 Four valid pairs per workload; MTP draft length 2, p-min 0.25, 100 W GPU power limit. The vision improvement did not establish an overall improvement: text throughput regressed, and the candidate did not pass the promotion screening criteria. Exact output matches are equivalence diagnostics, not comprehensive model-quality validation.
 
 See the [V12 experiment report](research/Experiments/Tuning/2026-12-18_00-22-09/Analysis.md.txt) and [initial baseline measurements](research/Baseline.md).
-
-## Optional integration: Bo and MCP
-
-Bo is the name we use for a local Bonsai model acting as a coding assistant. The [public Bo adapter](adapters/bo/README.md) connects a local OpenAI-compatible runtime to an MCP client over stdio. It includes installation scripts, an offline test, a live check and an optional tunnel launcher. Supply your own credentials. The private collaboration service stays separate.
-
-![A hosted MCP client delegates a scoped task to a local tool server. Bo returns a draft for review and testing.](docs/architecture/bo-mcp.svg)
-
-1. **Scope the task.** The lead assistant sends selected code and acceptance criteria through the Model Context Protocol (MCP). For example, ask Bo to draft a test for the ungated three-column case.
-2. **Run locally.** A local tunnel client opens an outbound connection. The adapter forwards a bounded request to the local model. Short tasks return directly. Longer tasks return a ticket for polling in the same running process.
-3. **Review the result.** The lead assistant checks the draft against the source and runs the relevant tests before accepting a change. Bo needs no direct repository write access for this workflow.
-
-Local inference still involves a hosted client. Prompts and answers travel through that service. Share only the minimum required context, keep credentials outside prompts and version control, and keep the inference endpoint local.
 
 ## Goals
 

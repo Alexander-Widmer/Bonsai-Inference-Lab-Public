@@ -72,12 +72,11 @@ WSL loopback address directly. The [public Bo adapter](../adapters/bo/README.md)
 2. In a second WSL terminal, run the following from the public repository root. The default settings use the Gate34 alias, local port and key file.
 
    ```bash
-   cd adapters/bo
-   bash setup.sh
-   ~/.local/share/bo-public/venv/bin/python check.py
+   bash bo.sh setup
+   bash bo.sh check
    ```
 
-   Setup runs the offline test. The second command after changing directories checks the live runtime. See the [adapter guide](../adapters/bo/README.md) for other model aliases, the three tools and the optional tunnel commands.
+   Setup runs the offline test. The second command checks the live runtime. See the [adapter guide](../adapters/bo/README.md) for other model aliases, the three tools and the optional tunnel commands.
 3. For an eligible workspace, follow the [OpenAI Secure MCP Tunnel guide](https://developers.openai.com/api/docs/guides/secure-mcp-tunnels).
    Check workspace eligibility and admin permissions first. Configure the
    tunnel client to launch the adapter over stdio or reach its local MCP

@@ -14,9 +14,18 @@ from pydantic import Field
 
 # Never pass tunnel credentials through to inference.
 os.environ.pop("CONTROL_PLANE_API_KEY", None)
-PORT = int(os.getenv("BO_PORT", "18080"))
-MODEL = os.getenv("BO_MODEL", "Bonsai-2.5-27B-MTP-Vision")
-KEY = Path(os.getenv("BO_KEY_FILE", "~/.local/share/bonsai-gate34/api.key")).expanduser()
+config_file = Path.home() / ".config" / "bo-public" / "runtime.json"
+config = {}
+if not all(name in os.environ for name in ("BO_PORT", "BO_MODEL", "BO_KEY_FILE")) and config_file.exists():
+    try:
+        config = json.loads(config_file.read_text(encoding="utf-8"))
+        if not isinstance(config, dict):
+            raise ValueError
+    except (OSError, ValueError):
+        raise SystemExit("Invalid Bo settings. Run bash bo.sh configure.") from None
+PORT = int(os.getenv("BO_PORT", config.get("port", 18080)))
+MODEL = os.getenv("BO_MODEL", config.get("model", "Bonsai-2.5-27B-MTP-Vision"))
+KEY = Path(os.getenv("BO_KEY_FILE", config.get("key_file", "~/.local/share/bonsai-gate34/api.key"))).expanduser()
 if not 1 <= PORT <= 65535 or not MODEL.strip():
     raise ValueError("Invalid BO_PORT or BO_MODEL")
 

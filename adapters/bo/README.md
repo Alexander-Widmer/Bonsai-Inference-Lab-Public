@@ -2,6 +2,25 @@
 
 Bo connects a local OpenAI-compatible chat completion server to an MCP client over stdio. Use it to ask a local model to review a snippet or draft a test. The client decides what text to send. Bo cannot read a repository, run commands or apply patches.
 
+## Repository launcher
+
+Run `bash bo.sh help` at the repository root to see all commands. The steps below also work directly from this folder. Use `bash bo.sh setup` before configuring a custom model.
+
+For persistent settings, run `bash bo.sh configure` from the repository root. The wizard checks the port and key file permissions. It writes only the model alias, port and key file path to `~/.config/bo-public/runtime.json` with mode 600. The key must already exist. Restart the MCP client after changes. Environment overrides take priority over saved values, then Gate34 defaults apply. To restore defaults, move the settings file aside and unset the overrides.
+
+For a stdio client, replace the example path with the output of `realpath bo.sh` at the repository root.
+
+```json
+{
+  "mcpServers": {
+    "bo": {
+      "command": "/bin/bash",
+      "args": ["/absolute/path/to/bo.sh", "run"]
+    }
+  }
+}
+```
+
 ## 1. Install and test without a GPU
 
 Run in Ubuntu on WSL2 with Python 3.11 or newer. Use a Linux directory with a simple path. The commands assume you are at the root of this repository.
@@ -50,7 +69,7 @@ bash tunnel.sh doctor
 bash tunnel.sh run
 ```
 
-Use a dedicated tunnel ID. Init stores a profile named `bo-public` pointing at the absolute launcher path. Use a fresh profile name in the script if that name is already taken. Each invocation prompts privately for the tunnel runtime key (Tunnels Read + Use). It is separate from the inference key. Never paste either key into a chat. Reinitialize after moving the checkout.
+Use a dedicated tunnel ID. Init stores a profile named `bo-public` pointing at the absolute launcher path. If that name is already taken, set a unique name with `export BO_TUNNEL_PROFILE=bo-lab` before all three commands. Each invocation prompts privately for the tunnel runtime key (Tunnels Read + Use). It is separate from the inference key. Never paste either key into a chat. Reinitialize after moving the checkout.
 
 Keep the client running. In the authorized ChatGPT workspace connect a private MCP app through this tunnel. Refresh tools and verify the three names below. Start with a synthetic test such as “Use ask_bonsai to suggest one edge case for an empty list.” Verify that your local server receives the request. Stop the tunnel with Ctrl+C.
 
