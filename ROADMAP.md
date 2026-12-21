@@ -54,6 +54,16 @@ See the [V12 paired experiment](research/Experiments/Tuning/2026-12-18_00-22-09/
 - [x] Record [four profiles on 2026-12-20](research/Experiments/Tuning/2026-12-20_01-34-28/Analysis.md.txt) with 16 successful performance runs per profile. This measures throughput only.
 - [ ] Validate the remaining power profiles, sustained throughput, energy coverage and output correctness independently.
 
+## Windows benchmark evidence
+
+- [x] Publish [V42](research/V42/) with matched runtime inventories, 30 pairs and GPU traces at three caps.
+- [x] Publish [V43](research/V43/) with stock and tuned controls, 54 requests and the official release fingerprints.
+- [x] Provide [offline verification and a standalone timing replay](research/Replay.md).
+- [ ] Check the replay on a clean Windows SM86 system.
+- [ ] Evaluate output quality on multiple independent tasks with reference answers. Stock and tuned V43 output hashes differ.
+- [ ] Verify the packaged e288839 runtime on a second machine.
+- [ ] Submit the isolated SM86 header change upstream after release review.
+
 ## Public release review — 2026-12-21
 
 - [x] Review five branch histories for upstream source excerpts and license markers. Document the ggml MIT text and external Bonsai 2 and 2.5 model terms in [third-party notices](THIRD_PARTY_NOTICES.md).

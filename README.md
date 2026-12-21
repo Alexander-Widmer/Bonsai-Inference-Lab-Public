@@ -4,6 +4,12 @@ An independent research and development project focused on local LLM inference o
 
 **[Bo quick start](#bo-quick-start)** · [Windows runtime and models](#downloads-and-gate34-source) · [WSL2 build](docs/Gate34-WSL.md) · [CUDA architecture](#architecture)
 
+## Gate34 CUDA comparison · V42
+
+On one RTX 3060 Ti, the [SM86 change at e288839](https://github.com/Alexander-Widmer/llama.cpp/commit/e2888392b4bacba381fca9846a67fe56316062fd) improved mean paired decode throughput by **2.75% at 100 W, 2.77% at 150 W and 3.19% at 200 W**. Gate34 was faster in 28 of 30 pairs. Output hashes matched within all pairs. Only the CUDA DLL differed between the two runtime inventories.
+
+[V42 measurements and GPU logs](research/V42/) · [Recompute the results or replay timed requests](research/Replay.md)
+
 ## V43 benchmark · Bonsai 2.5 27B on an RTX 3060 Ti
 
 At a 200 W cap, tuned Gate34 averaged **99.15 tokens/s** versus **24.00 tokens/s** with PrismML server defaults. The same official binary reached **92.74 tokens/s** with tuning alone. The 4.13× overall speedup includes configuration and build differences.
@@ -63,10 +69,12 @@ One generation runs at a time per process. Results expire ten minutes after comp
 ## Reference system
 
 - Windows, NVIDIA GeForce RTX 3060 Ti (8 GB VRAM), 64 GB RAM
-- GPU power limit of 50% (100 W) and undervolting
+- The original workstation baseline used 100 W and undervolting. V42 and V43 tested 100, 150 and 200 W power limits.
 - llama.cpp, PrismML Bonsai 2.0/2.5 27B, MTP and vision
 
 ## Downloads and Gate34 source
+
+**Build identification.** The Windows v0.1.0 archive below uses the earlier e2f035b revision. V42 and V43 used e288839. Check the [measured binary hashes](research/V42/configuration.json) before comparing results.
 
 **[Download Gate34 for Windows x64 (SM86)](https://github.com/Alexander-Widmer/Bonsai-Inference-Lab-Public/releases/download/v0.1.0-gate34-win-sm86/Gate34-Windows-x64-SM86.zip)** · [Release notes](https://github.com/Alexander-Widmer/Bonsai-Inference-Lab-Public/releases/tag/v0.1.0-gate34-win-sm86) · [SHA-256](https://github.com/Alexander-Widmer/Bonsai-Inference-Lab-Public/releases/download/v0.1.0-gate34-win-sm86/SHA256SUMS.txt)
 
@@ -84,7 +92,7 @@ All three files match the SHA-256 values in [InstallationManifest.json](Installa
 
 **Gate34 is a CUDA backend change in llama.cpp.** It uses the original GGUF weights. The manifest describes the earlier Windows baseline and its runtime hashes do not identify a Gate34 build.
 
-- [Gate34 source at e2f035b](https://github.com/Alexander-Widmer/llama.cpp/tree/e2f035b9211265f6e58a13156f2ba2855bf1d4d5) · [Two-file CUDA diff](https://github.com/Alexander-Widmer/llama.cpp/commit/e2f035b9211265f6e58a13156f2ba2855bf1d4d5)
+- [Earlier v0.1.0 source at e2f035b](https://github.com/Alexander-Widmer/llama.cpp/tree/e2f035b9211265f6e58a13156f2ba2855bf1d4d5) · [Two-file CUDA diff](https://github.com/Alexander-Widmer/llama.cpp/commit/e2f035b9211265f6e58a13156f2ba2855bf1d4d5)
 - [WSL2 build guide](docs/Gate34-WSL.md) · [Build script](scripts/Gate34-Wsl.py) — the script checks out the upstream baseline and applies the changes itself. Do not apply the patch twice.
 - [Lab releases](https://github.com/Alexander-Widmer/Bonsai-Inference-Lab-Public/releases) — check for packaged builds. The source archive alone requires compilation.
 
@@ -100,7 +108,7 @@ The harness runs the same prompts against a reference and a candidate. The sampl
 
 ![Gate34 selects two rows only for gated operations with three or four destination columns. Other operations retain their original row count.](docs/architecture/gate34.svg)
 
-The [V14 experiment](scripts/Experiment-CudaV14.py) changes how the CUDA backend divides matrix work among GPU threads. In the PrismML fork, `mmvq.cu` passes the gate state to the PTQ1_0 row selector in `mmvq-ptq1_0.cuh`. Gate34 selects two rows per work item for gated operations with three or four destination columns. The launch configuration and shared-memory calculations must use the same selection.
+The current [SM86 patch](https://github.com/Alexander-Widmer/llama.cpp/commit/e2888392b4bacba381fca9846a67fe56316062fd) changes only the PTQ1_0 header. The parent already passes the gate state. The earlier [V14 experiment](scripts/Experiment-CudaV14.py) changes how the CUDA backend divides matrix work among GPU threads. In the PrismML fork, `mmvq.cu` passes the gate state to the PTQ1_0 row selector in `mmvq-ptq1_0.cuh`. Gate34 selects two rows per work item for gated operations with three or four destination columns. The launch configuration and shared-memory calculations must use the same selection.
 
 For example, a gated operation with three destination columns takes the two-row path. The same shape without a gate keeps the baseline policy. The model weights are unchanged. The [V22 experiment](scripts/Experiment-CudaV22.py) separately explores the ungated three-column case. The V12 results below come from an earlier, broader experiment.
 

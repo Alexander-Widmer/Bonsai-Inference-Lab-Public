@@ -1,0 +1,158 @@
+{
+  "reference_session": "751851bfd6e0cb217eadcb5d086b5affc391db66",
+  "candidate_session": "e2888392b4bacba381fca9846a67fe56316062fd",
+  "runtime_artifacts": {
+    "reference": {
+      "ggml-base.dll": {
+        "bytes": 749056,
+        "sha256": "394545e2086678080b20c094fba629caf22738eb0025f4799d9cfe8aaad3730c"
+      },
+      "ggml-cpu.dll": {
+        "bytes": 1211392,
+        "sha256": "39259f45ef981aefa2965fd6693df2e16651d88ab34480d4225abdb44bb32bb3"
+      },
+      "ggml-cuda.dll": {
+        "bytes": 44091392,
+        "sha256": "d72c30a70f1008681c54e4e5e210e84208ea11960e4c48d1f98fb45dc7ab92a3"
+      },
+      "ggml.dll": {
+        "bytes": 62464,
+        "sha256": "f1f10817deb41f3f6b4ff19b276b7e09de8b236c6ceedc189e8c38b9cb7b24ef"
+      },
+      "llama-common.dll": {
+        "bytes": 9151488,
+        "sha256": "227a7bbad9d9f6ef7cd5f4890791ae91e32b11e1be414f9f3cab3a171d216b80"
+      },
+      "llama-server-impl.dll": {
+        "bytes": 3768320,
+        "sha256": "7298360d5ef6414777fda7a480d76354dce708206934f8666bd033bb6541baea"
+      },
+      "llama-server.exe": {
+        "bytes": 10240,
+        "sha256": "13a208bec96bc6e3b8cd91a0120c4daa949e514105d639ba9b9f16726a931e15"
+      },
+      "llama.dll": {
+        "bytes": 3186176,
+        "sha256": "c2b4a1ca459a788ff5e6bb88081320b1345a24df7953022b5461b1538873a1db"
+      },
+      "mtmd.dll": {
+        "bytes": 2732544,
+        "sha256": "c5843cb0630f98cf7fc536d613f641668f35b6085bef2f1aa09fd9ef2c78f3d9"
+      },
+      "test-backend-ops.exe": {
+        "bytes": 1562624,
+        "sha256": "8d6b9136ffb5d84d8e89e2534756e2d939d0c375e528095453aed6728274ca77"
+      }
+    },
+    "gate34": {
+      "ggml-base.dll": {
+        "bytes": 749056,
+        "sha256": "394545e2086678080b20c094fba629caf22738eb0025f4799d9cfe8aaad3730c"
+      },
+      "ggml-cpu.dll": {
+        "bytes": 1211392,
+        "sha256": "39259f45ef981aefa2965fd6693df2e16651d88ab34480d4225abdb44bb32bb3"
+      },
+      "ggml-cuda.dll": {
+        "bytes": 44163584,
+        "sha256": "a6e9b3403593f41870f6ae4f42d8be36a030cc95b2ddb24ab0089a6af8620aea"
+      },
+      "ggml.dll": {
+        "bytes": 62464,
+        "sha256": "f1f10817deb41f3f6b4ff19b276b7e09de8b236c6ceedc189e8c38b9cb7b24ef"
+      },
+      "llama-common.dll": {
+        "bytes": 9151488,
+        "sha256": "227a7bbad9d9f6ef7cd5f4890791ae91e32b11e1be414f9f3cab3a171d216b80"
+      },
+      "llama-server-impl.dll": {
+        "bytes": 3768320,
+        "sha256": "7298360d5ef6414777fda7a480d76354dce708206934f8666bd033bb6541baea"
+      },
+      "llama-server.exe": {
+        "bytes": 10240,
+        "sha256": "13a208bec96bc6e3b8cd91a0120c4daa949e514105d639ba9b9f16726a931e15"
+      },
+      "llama.dll": {
+        "bytes": 3186176,
+        "sha256": "c2b4a1ca459a788ff5e6bb88081320b1345a24df7953022b5461b1538873a1db"
+      },
+      "mtmd.dll": {
+        "bytes": 2732544,
+        "sha256": "c5843cb0630f98cf7fc536d613f641668f35b6085bef2f1aa09fd9ef2c78f3d9"
+      },
+      "test-backend-ops.exe": {
+        "bytes": 1562624,
+        "sha256": "8d6b9136ffb5d84d8e89e2534756e2d939d0c375e528095453aed6728274ca77"
+      }
+    }
+  },
+  "options": {
+    "CMAKE_BUILD_TYPE": "Release",
+    "CMAKE_CUDA_ARCHITECTURES": "86-real",
+    "CMAKE_EXPORT_COMPILE_COMMANDS": "ON",
+    "CMAKE_CUDA_FLAGS": "-Xptxas=-v",
+    "BUILD_SHARED_LIBS": "ON",
+    "GGML_BACKEND_DL": "ON",
+    "GGML_CPU": "ON",
+    "GGML_CPU_ALL_VARIANTS": "OFF",
+    "GGML_NATIVE": "OFF",
+    "GGML_CUDA": "ON",
+    "GGML_CUDA_GRAPHS": "ON",
+    "GGML_CUDA_FA": "ON",
+    "GGML_CUDA_NCCL": "OFF",
+    "GGML_CUDA_CCCL_VERSION": "",
+    "LLAMA_USE_SYSTEM_GGML": "OFF",
+    "LLAMA_BUILD_COMMON": "ON",
+    "LLAMA_BUILD_TOOLS": "ON",
+    "LLAMA_BUILD_SERVER": "ON",
+    "LLAMA_BUILD_TESTS": "ON",
+    "LLAMA_BUILD_EXAMPLES": "OFF",
+    "LLAMA_BUILD_APP": "OFF",
+    "LLAMA_BUILD_UI": "OFF",
+    "LLAMA_USE_PREBUILT_UI": "OFF",
+    "LLAMA_OPENSSL": "OFF",
+    "LLAMA_CONNECT": "OFF",
+    "LLAMA_LLGUIDANCE": "OFF",
+    "FETCHCONTENT_FULLY_DISCONNECTED": "ON"
+  },
+  "backend_args": [
+    "test",
+    "-b",
+    "CUDA0",
+    "-o",
+    "MUL_MAT,MUL_MAT_VEC_FUSION",
+    "-p",
+    "^type_a=ptq1_0,type_b=f32,m=67,n=[34],k=(1024|5120|17408),bs=\\[1,1\\],nr=\\[1,1\\],|^type=ptq1_0,glu_op=2,m=[34],n=(100|17408|5120),k=(512|5120|17408),use_id=0,n_mats=1,n_used=1,b=0,with_bias=0,with_gate=1,with_lane_scale=0,batch_dims=\\[1,1\\],skip=0$",
+    "-j",
+    "1"
+  ],
+  "text_tokens": 2048,
+  "sampling": {
+    "temperature": 0,
+    "seed": 42,
+    "top_k": 20,
+    "top_p": 0.95,
+    "min_p": 0,
+    "cache_prompt": false
+  },
+  "flags": {
+    "--n-gpu-layers": "99",
+    "--parallel": "1",
+    "--flash-attn": "on",
+    "--cache-type-k": "q8_0",
+    "--cache-type-v": "q8_0",
+    "--spec-type": "draft-mtp",
+    "--spec-draft-type-k": "q4_0",
+    "--spec-draft-type-v": "q4_0",
+    "--ctx-size": "16384",
+    "--spec-draft-n-max": "2",
+    "--spec-draft-window": "2048",
+    "--spec-draft-p-min": "0.25"
+  },
+  "text_prompt_sha256": {
+    "short": "3f75598b43c115e7ff7b12f29cd044854747dce4e8894bf1a04e4d37e43b5fc5",
+    "long": "bf27debad95b9bf29f951b9768d161a900a78e87ea56f5cbbf44207d72107850"
+  },
+  "nvcc_version": "nvcc: NVIDIA (R) Cuda compiler driver\nCopyright (c) 2005-2026 NVIDIA Corporation\nBuilt on Sun_Oct_12_19:25:36_Pacific_Standard_Time_2026\nCuda compilation tools, release 13.5, V13.5.37\nBuild cuda_13.5.r13.5/compiler.39125733_0"
+}

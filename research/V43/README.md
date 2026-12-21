@@ -52,3 +52,7 @@ prompt = "\n".join(
     for i in range(96)
 ) + "\nExplain these records in a detailed C# engineering tutorial.\n"
 ```
+
+## Build identity
+
+Profile C used [e288839](https://github.com/Alexander-Widmer/llama.cpp/commit/e2888392b4bacba381fca9846a67fe56316062fd), the exact candidate inventory in [V42](../V42/). The older v0.1.0 package uses a different revision. See [verification and replay instructions](../Replay.md). The matched V42 comparison uses 2,048 output tokens and the same tuning on both sides. Keep those results separate from V43.
