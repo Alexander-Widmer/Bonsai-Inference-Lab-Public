@@ -8,6 +8,24 @@ An independent research and development project focused on local LLM inference o
 - GPU power limit of 50% (100 W) and undervolting
 - llama.cpp, PrismML Bonsai 2.0/2.5 27B, MTP and vision
 
+## Downloads and Gate34 source
+
+For the MTP setup, download the first file. Add the BF16 projector for image inputs. Choose the third file instead of the first for standard text inference.
+
+| Component | Official Prism ML download | Size |
+|---|---|---:|
+| Text with MTP | [Ternary-Bonsai-2.5-27B-PTQ1_0-mtp.gguf](https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF/resolve/main/Ternary-Bonsai-2.5-27B-PTQ1_0-mtp.gguf?download=true) | 6.23 GB |
+| Vision projector (optional) | [Ternary-Bonsai-2.5-27B-mmproj-BF16.gguf](https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF/resolve/main/Ternary-Bonsai-2.5-27B-mmproj-BF16.gguf?download=true) | 0.93 GB |
+| Text without MTP (alternative) | [Ternary-Bonsai-2.5-27B-PTQ1_0.gguf](https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF/resolve/main/Ternary-Bonsai-2.5-27B-PTQ1_0.gguf?download=true) | 5.99 GB |
+
+All three files match the SHA-256 values in [InstallationManifest.json](InstallationManifest.json). Verify downloads with `Get-FileHash -Algorithm SHA256 <file>` or `sha256sum <file>`. The links track the [upstream model repository](https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF), so check for revisions if any hash differs. See [third-party notices](THIRD_PARTY_NOTICES.md).
+
+**Gate34 is a CUDA backend change in llama.cpp.** It uses the original GGUF weights. The manifest describes the earlier Windows baseline and its runtime hashes do not identify a Gate34 build.
+
+- [Gate34 source at e2f035b](https://github.com/Alexander-Widmer/llama.cpp/tree/e2f035b9211265f6e58a13156f2ba2855bf1d4d5) · [Two-file CUDA diff](https://github.com/Alexander-Widmer/llama.cpp/commit/e2f035b9211265f6e58a13156f2ba2855bf1d4d5)
+- [WSL2 build guide](docs/Gate34-WSL.md) · [Build script](scripts/Gate34-Wsl.py) — the script checks out the upstream baseline and applies the changes itself. Do not apply the patch twice.
+- [Lab releases](https://github.com/Alexander-Widmer/Bonsai-Inference-Lab-Public/releases) — check for packaged builds. The source archive alone requires compilation.
+
 ## Architecture
 
 ### From a workload to a measurement
