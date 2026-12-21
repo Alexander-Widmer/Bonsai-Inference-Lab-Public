@@ -67,12 +67,12 @@ See the [V12 experiment report](research/Experiments/Tuning/2026-12-18_00-22-09/
 
 ## Optional integration: Bo and MCP
 
-Bo is the name we use for a local Bonsai model acting as a coding assistant. This diagram describes an optional setup. The public repository contains the inference experiments and benchmarks. It does not include the private adapter, queue or tunnel configuration.
+Bo is the name we use for a local Bonsai model acting as a coding assistant. The [public Bo adapter](adapters/bo/README.md) connects a local OpenAI-compatible runtime to an MCP client over stdio. It includes installation scripts, an offline test, a live check and an optional tunnel launcher. Supply your own credentials. The private collaboration service stays separate.
 
 ![A hosted MCP client delegates a scoped task to a local tool server. Bo returns a draft for review and testing.](docs/architecture/bo-mcp.svg)
 
 1. **Scope the task.** The lead assistant sends selected code and acceptance criteria through the Model Context Protocol (MCP). For example, ask Bo to draft a test for the ungated three-column case.
-2. **Run locally.** A local tunnel client opens an outbound connection. The adapter forwards a bounded request to the local model. Short tasks return directly. Longer tasks can be queued and retrieved later.
+2. **Run locally.** A local tunnel client opens an outbound connection. The adapter forwards a bounded request to the local model. Short tasks return directly. Longer tasks return a ticket for polling in the same running process.
 3. **Review the result.** The lead assistant checks the draft against the source and runs the relevant tests before accepting a change. Bo needs no direct repository write access for this workflow.
 
 Local inference still involves a hosted client. Prompts and answers travel through that service. Share only the minimum required context, keep credentials outside prompts and version control, and keep the inference endpoint local.

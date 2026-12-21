@@ -48,14 +48,13 @@ Alternatively place the model and projector named by the plan in `~/.local/share
 printf 'Authorization: Bearer %s\n' "$(cat ~/.local/share/bonsai-gate34/api.key)" | curl -fsS -H @- http://127.0.0.1:18080/v1/models
 ```
 
-Stop with Ctrl+C. This endpoint uses HTTP on loopback. Windows may reach it through WSL localhost forwarding. Do not forward the port, expose it publicly or share the key. No MCP connection is configured. The Windows HTTPS router remains separate.
+Stop with Ctrl+C. This endpoint uses HTTP on loopback. Windows may reach it through WSL localhost forwarding. Do not forward the port, expose it publicly or share the key. MCP is optional and configured separately. The Windows HTTPS router remains separate.
 
 ## Using the runtime with ChatGPT
 
 The server provides a local OpenAI-compatible HTTP API. It does not implement
 the Model Context Protocol (MCP). A hosted ChatGPT session cannot reach the
-WSL loopback address directly. This repository supplies the runtime build
-instructions only. Bring your own MCP adapter and credentials.
+WSL loopback address directly. The [public Bo adapter](../adapters/bo/README.md) provides the MCP layer. Bring your own credentials.
 
 1. Start the server as described above. Confirm the authenticated model list,
    then test a short completion in the same WSL distribution.
@@ -70,11 +69,15 @@ instructions only. Bring your own MCP adapter and credentials.
    Check for a nonempty assistant response in `choices[0].message.content`.
    A valid model list alone does not establish that generation works.
 
-2. Configure your local MCP adapter to expose one bounded text-generation
-   tool. Fix the destination to the loopback endpoint above. Read the local
-   key from its file in the adapter process. Keep model credentials separate
-   from tunnel credentials. Do not give callers control over URLs, files,
-   shell commands or authentication headers.
+2. In a second WSL terminal, run the following from the public repository root. The default settings use the Gate34 alias, local port and key file.
+
+   ```bash
+   cd adapters/bo
+   bash setup.sh
+   ~/.local/share/bo-public/venv/bin/python check.py
+   ```
+
+   Setup runs the offline test. The second command after changing directories checks the live runtime. See the [adapter guide](../adapters/bo/README.md) for other model aliases, the three tools and the optional tunnel commands.
 3. For an eligible workspace, follow the [OpenAI Secure MCP Tunnel guide](https://developers.openai.com/api/docs/guides/secure-mcp-tunnels).
    Check workspace eligibility and admin permissions first. Configure the
    tunnel client to launch the adapter over stdio or reach its local MCP
@@ -86,4 +89,4 @@ instructions only. Bring your own MCP adapter and credentials.
 The tunnel uses outbound HTTPS. No inbound port forwarding is required.
 Prompts and replies pass through the hosted service. Keep private files,
 tokens and personal data out of test requests. This is a private connection
-pattern, not a public plugin submission or a bundled ChatGPT integration.
+pattern, not a public plugin submission or automatic ChatGPT account provisioning.
