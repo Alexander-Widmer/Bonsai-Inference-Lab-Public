@@ -1,10 +1,10 @@
 # Gate34 on WSL2
 
-Experimental Linux port for an RTX 3060 Ti. Finish V39, including publication, before updating the Windows checkout, installing software or running workloads. Stop the Windows router before GPU testing. No Windows files are replaced. This is a local inference endpoint only.
+Experimental Linux port for an RTX 3060 Ti. Stop the Windows router before GPU testing. No Windows files are replaced. This is a local inference endpoint only.
 
 ## Check the host
 
-In Windows PowerShell, run `wsl --list --verbose`. Use a version 2 distribution. If Ubuntu 24.04 is absent and you want a new distribution, run `wsl --install -d Ubuntu-24.04` as administrator after the benchmark. Restart if Windows requests it. Create a normal Linux user.
+In Windows PowerShell, run `wsl --list --verbose`. Use a version 2 distribution. If Ubuntu 24.04 is absent and you want a new distribution, run `wsl --install -d Ubuntu-24.04` as administrator when no benchmark is running. Restart if Windows requests it. Create a normal Linux user.
 
 ## Prepare Ubuntu 24.04 x86-64
 
@@ -26,8 +26,8 @@ nvcc --version
 Use a Linux-native checkout as an ordinary user. If already cloned, update with `git pull --ff-only` inside the checkout instead of cloning again.
 
 ```bash
-git clone https://github.com/Alexander-Widmer/Bonsai-Inference-Lab.git ~/Bonsai-Inference-Lab
-cd ~/Bonsai-Inference-Lab
+git clone https://github.com/Alexander-Widmer/Bonsai-Inference-Lab-Public.git ~/Bonsai-Inference-Lab-Public
+cd ~/Bonsai-Inference-Lab-Public
 python3 scripts/Gate34-Wsl.py plan
 python3 scripts/Gate34-Wsl.py build
 ```
